@@ -1,70 +1,70 @@
 {
-  "date": "2026.11.30",
+  "date": "2026.12.02",
   "title": "南恩新聞報報",
-  "date_label": "2026.11.30",
+  "date_label": "2026.12.02",
   "headlines": [
     {
-      "url": "https://www.ctee.com.tw/news/20261130700039-439901",
-      "title": "輝達GTC華府大會12/1登場 黃仁勳將赴國會 行程撞期",
+      "url": "https://www.ctee.com.tw/news/20261202700035-439901",
+      "title": "GTC大會：輝達AI算力上太空",
       "source": "工商時報",
-      "time": "2026/11/30"
+      "time": "2026/12/02"
     },
     {
-      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
-      "title": "台股選後動向　投顧：聚焦黃仁勳聽證會、美利率決策",
-      "source": "中央社",
-      "time": "2026/11/29"
-    },
-    {
-      "url": "https://www.cna.com.tw/news/afe/202611290107.aspx",
-      "title": "金融三業前10月獲利衝1.3兆　全年有望創新高",
-      "source": "中央社",
-      "time": "2026/11/29"
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261129700654-430702",
-      "title": "美國兩年多來最大宗銀行倒閉案 聯合富達銀行遭接管",
+      "url": "https://www.ctee.com.tw/news/20261201701377-430201",
+      "title": "台股爆量收漲420點！玻纖布、低軌衛星股點火 這3檔連飆4根漲停",
       "source": "工商時報",
-      "time": "2026/11/29"
+      "time": "2026/12/01"
     },
     {
-      "url": "https://www.cna.com.tw/news/ahel/202611290029.aspx",
-      "title": "選後別刷淚崩影片　心理師籲減少刺激資訊、走出家門",
+      "url": "https://www.cw.com.tw/article/5145465",
+      "title": "黃仁勳遭7小時閉門拷問，輝達帝國迎來國安大考",
+      "source": "天下雜誌",
+      "time": "2026/12/02"
+    },
+    {
+      "url": "https://www.ctee.com.tw/news/20261201702263-430301",
+      "title": "拚明年上路！TISA退休金帳戶最高免稅2.4萬  證期局提醒「這幾點」",
+      "source": "工商時報",
+      "time": "2026/12/01"
+    },
+    {
+      "url": "https://www.cna.com.tw/news/afe/202612010297.aspx",
+      "title": "玉山金：三商美邦人壽更名玉山人壽　不影響保戶權益",
       "source": "中央社",
-      "time": "2026/11/29"
+      "time": "2026/12/01"
     }
   ],
   "indices": [
     {
       "name": "道瓊",
-      "value": "50,774.94",
+      "value": "50,935.33",
       "dir": "up",
-      "change": "+591.99（+1.18%）"
+      "change": "+111.60（+0.22%）"
     },
     {
       "name": "標普500",
-      "value": "7,297.49",
+      "value": "7,404.20",
       "dir": "up",
-      "change": "+114.71（+1.60%）"
+      "change": "+59.47（+0.81%）"
     },
     {
       "name": "那斯達克",
-      "value": "24,129.50",
+      "value": "24,800.05",
       "dir": "up",
-      "change": "+543.70（+2.31%）"
+      "change": "+320.84（+1.31%）"
     },
     {
       "name": "台股加權",
-      "value": "39,308.08",
+      "value": "41,540.04",
       "dir": "up",
-      "change": "+156.27（+0.40%）"
+      "change": "+420.49（+1.02%）"
     }
   ],
-  "indices_note": "美股為美東 11/27（週五，感恩節翌日）收盤（中央社）；台股為 11/27（週五）收盤（中央社），11/30（週一）尚未開盤",
+  "indices_note": "美股為美東 12/1（週二）收盤（中央社）；台股為 12/1（週二）收盤（中央社），12/2（週三）尚未開盤",
   "posters": [
     {
-      "caption": "每日報報 2026.11.30（五大頭條）",
-      "download": "20261130-每日報報-五大頭條.png",
+      "caption": "每日報報 2026.12.02（五大頭條）",
+      "download": "20261202-每日報報-五大頭條.png",
       "thumb": "daily-news/thumb/poster-1-headlines.jpg",
       "full": "daily-news/img/poster-1-headlines.png",
       "download_path": "daily-news/img/poster-1-headlines.png"
@@ -72,143 +72,143 @@
   ],
   "clips": [
     {
-      "caption": "GTC華府登場　黃仁勳赴國會撞期",
-      "download": "20261130-剪報-GTC華府登場.png",
-      "source_url": "https://www.ctee.com.tw/news/20261130700039-439901",
-      "source": "工商時報 2026/11/30",
-      "thumb": "daily-news/thumb/clip-gtcdc.jpg",
-      "full": "daily-news/img/cards/gtcdc.png",
-      "download_path": "daily-news/img/cards/gtcdc.png"
+      "caption": "輝達AI算力上太空　台廠搶商機",
+      "download": "20261202-剪報-輝達AI算力上太空.png",
+      "source_url": "https://www.ctee.com.tw/news/20261202700035-439901",
+      "source": "工商時報 2026/12/02",
+      "thumb": "daily-news/thumb/clip-gtcspace.jpg",
+      "full": "daily-news/img/cards/gtcspace.png",
+      "download_path": "daily-news/img/cards/gtcspace.png"
     },
     {
-      "caption": "台股選後　聚焦黃仁勳聽證會",
-      "download": "20261130-剪報-台股選後.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
-      "source": "中央社 2026/11/29",
-      "thumb": "daily-news/thumb/clip-twpostelect.jpg",
-      "full": "daily-news/img/cards/twpostelect.png",
-      "download_path": "daily-news/img/cards/twpostelect.png"
+      "caption": "台股爆量收漲420點　玻纖布衛星股點火",
+      "download": "20261202-剪報-台股爆量收漲420點.png",
+      "source_url": "https://www.ctee.com.tw/news/20261201701377-430201",
+      "source": "工商時報 2026/12/01",
+      "thumb": "daily-news/thumb/clip-twse420.jpg",
+      "full": "daily-news/img/cards/twse420.png",
+      "download_path": "daily-news/img/cards/twse420.png"
     },
     {
-      "caption": "先進晶片若流入中國　白宮：收緊管制",
-      "download": "20261130-剪報-先進晶片若流入中國.png",
-      "source_url": "https://www.cna.com.tw/news/aopl/202611303001.aspx",
-      "source": "中央社 2026/11/30",
-      "thumb": "daily-news/thumb/clip-hassett.jpg",
-      "full": "daily-news/img/cards/hassett.png",
-      "download_path": "daily-news/img/cards/hassett.png"
+      "caption": "黃仁勳國會閉門7小時　輝達迎國安大考",
+      "download": "20261202-剪報-黃仁勳國會閉門7小時.png",
+      "source_url": "https://www.cw.com.tw/article/5145465",
+      "source": "天下雜誌 2026/12/02",
+      "thumb": "daily-news/thumb/clip-jensen7h.jpg",
+      "full": "daily-news/img/cards/jensen7h.png",
+      "download_path": "daily-news/img/cards/jensen7h.png"
     },
     {
-      "caption": "選後三強股出列　台達電華通飆逾2成",
-      "download": "20261130-剪報-選後三強股出列.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202611290010/",
-      "source": "今周刊 2026/11/29",
-      "thumb": "daily-news/thumb/clip-top3stocks.jpg",
-      "full": "daily-news/img/cards/top3stocks.png",
-      "download_path": "daily-news/img/cards/top3stocks.png"
+      "caption": "台積電反彈18%　謝金河：外資任務告段落",
+      "download": "20261202-剪報-台積電反彈18%.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202612010005/",
+      "source": "今周刊 2026/12/01",
+      "thumb": "daily-news/thumb/clip-tsmcforeign.jpg",
+      "full": "daily-news/img/cards/tsmcforeign.png",
+      "download_path": "daily-news/img/cards/tsmcforeign.png"
     },
     {
-      "caption": "美光勞資爭議百日　分潤僵局未解",
-      "download": "20261130-剪報-美光勞資爭議百日.png",
-      "source_url": "https://www.cw.com.tw/article/5143923",
-      "source": "天下雜誌 2026/11/27",
-      "thumb": "daily-news/thumb/clip-micron100.jpg",
-      "full": "daily-news/img/cards/micron100.png",
-      "download_path": "daily-news/img/cards/micron100.png"
+      "caption": "年薪中位數60.2萬　近7成不到平均",
+      "download": "20261202-剪報-年薪中位數60.2萬.png",
+      "source_url": "https://www.cw.com.tw/article/5145450",
+      "source": "天下雜誌 2026/12/01",
+      "thumb": "daily-news/thumb/clip-salary602.jpg",
+      "full": "daily-news/img/cards/salary602.png",
+      "download_path": "daily-news/img/cards/salary602.png"
     },
     {
-      "caption": "金融三業前10月賺1.34兆　年增59％",
-      "download": "20261130-剪報-金融三業前10月賺1.34兆.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202611290107.aspx",
-      "source": "中央社 2026/11/29",
-      "thumb": "daily-news/thumb/clip-fin3profit.jpg",
-      "full": "daily-news/img/cards/fin3profit.png",
-      "download_path": "daily-news/img/cards/fin3profit.png"
+      "caption": "TISA每年最高免稅2.4萬　拚明年上路",
+      "download": "20261202-剪報-TISA每年最高免稅2.4萬.png",
+      "source_url": "https://www.ctee.com.tw/news/20261201702263-430301",
+      "source": "工商時報 2026/12/01",
+      "thumb": "daily-news/thumb/clip-tisatax.jpg",
+      "full": "daily-news/img/cards/tisatax.png",
+      "download_path": "daily-news/img/cards/tisatax.png"
     },
     {
-      "caption": "美最大宗銀行倒閉案　聯合富達遭接管",
-      "download": "20261130-剪報-美最大宗銀行倒閉案.png",
-      "source_url": "https://www.ctee.com.tw/news/20261129700654-430702",
-      "source": "工商時報 2026/11/29",
-      "thumb": "daily-news/thumb/clip-ufbank.jpg",
-      "full": "daily-news/img/cards/ufbank.png",
-      "download_path": "daily-news/img/cards/ufbank.png"
+      "caption": "三商美邦人壽更名玉山人壽　保戶權益不變",
+      "download": "20261202-剪報-三商美邦人壽更名玉山人壽.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612010297.aspx",
+      "source": "中央社 2026/12/01",
+      "thumb": "daily-news/thumb/clip-esunlife.jpg",
+      "full": "daily-news/img/cards/esunlife.png",
+      "download_path": "daily-news/img/cards/esunlife.png"
     },
     {
-      "caption": "定期定額四金律　助退休族逆轉勝",
-      "download": "20261130-剪報-定期定額四金律.png",
-      "source_url": "https://www.ctee.com.tw/news/20261129700179-430401",
-      "source": "工商時報 2026/11/29",
-      "thumb": "daily-news/thumb/clip-ddca4.jpg",
-      "full": "daily-news/img/cards/ddca4.png",
-      "download_path": "daily-news/img/cards/ddca4.png"
+      "caption": "新制勞退前10月賺1.5兆　平均多11.8萬",
+      "download": "20261202-剪報-新制勞退前10月賺1.5兆.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183023/post/202612010008/",
+      "source": "今周刊 2026/12/01",
+      "thumb": "daily-news/thumb/clip-laborpension.jpg",
+      "full": "daily-news/img/cards/laborpension.png",
+      "download_path": "daily-news/img/cards/laborpension.png"
     },
     {
-      "caption": "台股選後勝率77％　名師點3族群",
-      "download": "20261130-剪報-台股選後勝率77％.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202611290001/",
-      "source": "今周刊 2026/11/29",
-      "thumb": "daily-news/thumb/clip-electwin77.jpg",
-      "full": "daily-news/img/cards/electwin77.png",
-      "download_path": "daily-news/img/cards/electwin77.png"
+      "caption": "股市劇震　5招保護資產",
+      "download": "20261202-剪報-股市劇震.png",
+      "source_url": "https://www.cw.com.tw/article/5145440",
+      "source": "天下雜誌 2026/11/30",
+      "thumb": "daily-news/thumb/clip-defense5.jpg",
+      "full": "daily-news/img/cards/defense5.png",
+      "download_path": "daily-news/img/cards/defense5.png"
     },
     {
-      "caption": "海外買房不踩坑　置產7步驟",
-      "download": "20261130-剪報-海外買房不踩坑.png",
-      "source_url": "https://www.cw.com.tw/article/5143731",
-      "source": "天下雜誌 2026/11/25",
-      "thumb": "daily-news/thumb/clip-mybuyhouse.jpg",
-      "full": "daily-news/img/cards/mybuyhouse.png",
-      "download_path": "daily-news/img/cards/mybuyhouse.png"
+      "caption": "遺產稅免稅額升至1492萬　明年適用",
+      "download": "20261202-剪報-遺產稅免稅額升至1492萬.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612010256.aspx",
+      "source": "中央社 2026/12/01",
+      "thumb": "daily-news/thumb/clip-estatetax.jpg",
+      "full": "daily-news/img/cards/estatetax.png",
+      "download_path": "daily-news/img/cards/estatetax.png"
     },
     {
-      "caption": "選後別刷淚崩影片　心理師籲出門走走",
-      "download": "20261130-剪報-選後別刷淚崩影片.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202611290029.aspx",
-      "source": "中央社 2026/11/29",
-      "thumb": "daily-news/thumb/clip-postelectmood.jpg",
-      "full": "daily-news/img/cards/postelectmood.png",
-      "download_path": "daily-news/img/cards/postelectmood.png"
+      "caption": "流感脫離流行期　上週仍24死",
+      "download": "20261202-剪報-流感脫離流行期.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612010219.aspx",
+      "source": "中央社 2026/12/01",
+      "thumb": "daily-news/thumb/clip-fluend.jpg",
+      "full": "daily-news/img/cards/fluend.png",
+      "download_path": "daily-news/img/cards/fluend.png"
     },
     {
-      "caption": "一瓶指甲油　看見芬蘭人本長照",
-      "download": "20261130-剪報-一瓶指甲油.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202611290046.aspx",
-      "source": "中央社 2026/11/29",
-      "thumb": "daily-news/thumb/clip-finlandcare.jpg",
-      "full": "daily-news/img/cards/finlandcare.png",
-      "download_path": "daily-news/img/cards/finlandcare.png"
+      "caption": "國軍醫療48項創新　亮相醫療科技展",
+      "download": "20261202-剪報-國軍醫療48項創新.png",
+      "source_url": "https://www.ctee.com.tw/news/20261201702328-431204",
+      "source": "工商時報 2026/12/01",
+      "thumb": "daily-news/thumb/clip-milmed48.jpg",
+      "full": "daily-news/img/cards/milmed48.png",
+      "download_path": "daily-news/img/cards/milmed48.png"
     },
     {
-      "caption": "快樂回憶是良藥　正向記憶抗憂鬱",
-      "download": "20261130-剪報-快樂回憶是良藥.png",
-      "source_url": "https://www.ctee.com.tw/news/20261128700008-431001",
-      "source": "工商時報 2026/11/28",
-      "thumb": "daily-news/thumb/clip-posmemory.jpg",
-      "full": "daily-news/img/cards/posmemory.png",
-      "download_path": "daily-news/img/cards/posmemory.png"
+      "caption": "新光醫院桂蘭大樓啟用　調薪留才零關床",
+      "download": "20261202-剪報-新光醫院桂蘭大樓啟用.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612010053/",
+      "source": "今周刊 2026/12/01",
+      "thumb": "daily-news/thumb/clip-skhguilan.jpg",
+      "full": "daily-news/img/cards/skhguilan.png",
+      "download_path": "daily-news/img/cards/skhguilan.png"
     },
     {
-      "caption": "追求完美選擇　成功人士最常後悔",
-      "download": "20261130-剪報-追求完美選擇.png",
-      "source_url": "https://www.cw.com.tw/article/5143892",
-      "source": "天下雜誌 2026/11/25",
-      "thumb": "daily-news/thumb/clip-decision.jpg",
-      "full": "daily-news/img/cards/decision.png",
-      "download_path": "daily-news/img/cards/decision.png"
+      "caption": "65歲以上　4動作重建膝部肌力",
+      "download": "20261202-剪報-65歲以上.png",
+      "source_url": "https://www.cw.com.tw/article/5145462",
+      "source": "天下雜誌 2026/12/01",
+      "thumb": "daily-news/thumb/clip-knee65.jpg",
+      "full": "daily-news/img/cards/knee65.png",
+      "download_path": "daily-news/img/cards/knee65.png"
     },
     {
-      "caption": "冷空氣請假　日夜溫差恐達10度",
-      "download": "20261130-剪報-冷空氣請假.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183030/post/202611290014/",
-      "source": "今周刊 2026/11/29",
-      "thumb": "daily-news/thumb/clip-tempswing.jpg",
-      "full": "daily-news/img/cards/tempswing.png",
-      "download_path": "daily-news/img/cards/tempswing.png"
+      "caption": "世界愛滋日　衛福部拚「三零」目標",
+      "download": "20261202-剪報-世界愛滋日.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612010318.aspx",
+      "source": "中央社 2026/12/01",
+      "thumb": "daily-news/thumb/clip-aidsday.jpg",
+      "full": "daily-news/img/cards/aidsday.png",
+      "download_path": "daily-news/img/cards/aidsday.png"
     }
   ],
-  "zip": "daily-news/news-20261130-all.zip",
+  "zip": "daily-news/news-20261202-all.zip",
   "page": "daily-news/",
   "source_repo": "https://dashin-team.github.io/daily-news/",
-  "synced_at": "2026/12/01 08:02"
+  "synced_at": "2026/12/02 07:59"
 }
