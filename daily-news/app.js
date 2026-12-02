@@ -167,7 +167,7 @@ async function poster(ids){
   const fl=[];['T','H','S'].forEach(k=>['900','700','600','500'].forEach(w=>fl.push(`${w} 40px ${R[k]}`)));['800','700','600'].forEach(w=>fl.push(`${w} 40px ${INTER}`));
   fl.push(titleFont(40));
   try{await Promise.all(fl.map(f=>document.fonts.load(f,txt+ptitle())));await document.fonts.ready;}catch(e){}
-  const [bg,title,logo]=await Promise.all([img(`img/bg/${bgId()}.jpg`),img('img/title.png'),img('img/logo.png')]);
+  const [bg,title]=await Promise.all([img(`img/bg/${bgId()}.jpg`),img('img/title.png')]);
   const cv=document.createElement('canvas');cv.width=1080;cv.height=1920;const c=cv.getContext('2d');
   c.drawImage(bg,0,0,1080,1920);
   const PT=ptitle();
@@ -197,8 +197,9 @@ async function poster(ids){
     c.fillStyle=u==='up'?'#d4001a':u==='fl'?'#333333':'#078a32';fit(c,a,cardW-16,34,600,INTER);c.fillText(a,x+cardW/2,y+200);c.font=`600 34px ${INTER}`;c.fillText(`(${p})`,x+cardW/2,y+248);});
   c.fillStyle='#e8eeff';c.font=`500 24px ${F_('S')}`;const n2=D.idxnote+'　紅漲綠跌';c.fillText(n2,540,1762);
   c.fillStyle='rgba(6,16,45,.65)';rr(c,30,1800,1020,96,10);c.fill();
-  c.drawImage(logo,42,1803,90,90*logo.height/logo.width);
-  c.fillStyle='#e8eeff';const s1='資料來源：'+D.sources,s2=`資料截至 ${D.asof}（台北時間）`;fit(c,s1,860,22,500,F_('S'));c.fillText(s1,600,1840);c.font=`500 22px ${F_('S')}`;c.fillText(s2,600,1874);
+  c.fillStyle='#e8eeff';c.textAlign='center';
+  const s1='資料來源：'+D.sources,s2=`資料截至 ${D.asof}（台北時間）`;
+  fit(c,s1,980,22,500,F_('S'));c.fillText(s1,540,1840);c.font=`500 22px ${F_('S')}`;c.fillText(s2,540,1874);
   return cv;
 }
 $('#gen').onclick=async()=>{
