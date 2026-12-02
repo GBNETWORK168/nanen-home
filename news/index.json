@@ -1,6 +1,33 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "id": "wsj",
+          "name": "華爾街日報",
+          "pdf": "news/20261202/wsj_20261202.pdf",
+          "previews": [
+            "news/20261202/wsj_p1.png",
+            "news/20261202/wsj_p2.png",
+            "news/20261202/wsj_p3.png",
+            "news/20261202/wsj_p4.png"
+          ]
+        },
+        {
+          "id": "bloomberg",
+          "name": "Bloomberg",
+          "pdf": "news/20261202/bloomberg_20261202.pdf",
+          "previews": [
+            "news/20261202/bloomberg_p1.png",
+            "news/20261202/bloomberg_p2.png",
+            "news/20261202/bloomberg_p3.png",
+            "news/20261202/bloomberg_p4.png"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "items": [
         {
@@ -74,31 +101,6 @@
             "news/20261129/bloomberg_p1.png",
             "news/20261129/bloomberg_p2.png",
             "news/20261129/bloomberg_p3.png"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "id": "wsj",
-          "name": "華爾街日報",
-          "pdf": "news/20261128/wsj_20261128.pdf",
-          "previews": [
-            "news/20261128/wsj_p1.png",
-            "news/20261128/wsj_p2.png",
-            "news/20261128/wsj_p3.png"
-          ]
-        },
-        {
-          "id": "bloomberg",
-          "name": "Bloomberg",
-          "pdf": "news/20261128/bloomberg_20261128.pdf",
-          "previews": [
-            "news/20261128/bloomberg_p1.png",
-            "news/20261128/bloomberg_p2.png",
-            "news/20261128/bloomberg_p3.png"
           ]
         }
       ]
