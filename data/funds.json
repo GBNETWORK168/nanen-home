@@ -78,16 +78,16 @@
      "on_sale": false
     }
    ],
-   "nav": 35.4,
-   "nav_date": "2026-11-27",
+   "nav": 35.41,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.59,
    "dividend_date": "2026-11-03",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.2,
+   "annual_yield": 0.199944,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 7.08,
-   "return_1y": "0.36",
+   "return_1y": "0.32",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -170,16 +170,16 @@
      "on_sale": false
     }
    ],
-   "nav": 34.92,
-   "nav_date": "2026-11-27",
+   "nav": 34.93,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.51,
    "dividend_date": "2026-11-03",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.175258,
+   "annual_yield": 0.175208,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 6.12,
-   "return_1y": "-1.77",
+   "return_1y": "-1.95",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -262,16 +262,16 @@
      "on_sale": false
     }
    ],
-   "nav": 6.99,
-   "nav_date": "2026-11-27",
+   "nav": 6.94,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.0623,
    "dividend_date": "2026-10-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.106953,
+   "annual_yield": 0.107723,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.7225,
-   "return_1y": "-0.11",
+   "return_1y": "-0.93",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -394,16 +394,16 @@
      "on_sale": false
     }
    ],
-   "nav": 69.93,
-   "nav_date": "2026-11-27",
+   "nav": 70.44,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.597,
    "dividend_date": "2026-11-10",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.102445,
+   "annual_yield": 0.101704,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 8.085,
-   "return_1y": "4.48",
+   "return_1y": "4.89",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -506,16 +506,16 @@
      "on_sale": false
     }
    ],
-   "nav": 8.78,
-   "nav_date": "2026-11-27",
+   "nav": 8.75,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.075,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.102506,
+   "annual_yield": 0.102857,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.8957,
-   "return_1y": "2.74",
+   "return_1y": "3.15",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -583,16 +583,16 @@
      "on_sale": true
     }
    ],
-   "nav": 7.2137,
-   "nav_date": "2026-11-27",
+   "nav": 7.2434,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.0607,
    "dividend_date": "2026-11-02",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.100975,
+   "annual_yield": 0.100561,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
-   "dividend_12m_per_unit": 0.7284,
-   "return_1y": "0.28",
+   "dividend_12m_per_unit": 0.6677,
+   "return_1y": "0.69",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -660,16 +660,16 @@
      "on_sale": true
     }
    ],
-   "nav": 128.307,
-   "nav_date": "2026-11-27",
+   "nav": 129.1389,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 1.084531,
    "dividend_date": "2026-11-19",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.101432,
+   "annual_yield": 0.100778,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 13.927128,
-   "return_1y": "7.04",
+   "return_1y": "7.58",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -737,16 +737,16 @@
      "on_sale": true
     }
    ],
-   "nav": 11.05,
-   "nav_date": "2026-11-27",
+   "nav": 11.01,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.0928,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.100778,
+   "annual_yield": 0.101144,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 1.1136,
-   "return_1y": "-2.67",
+   "return_1y": "-2.46",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -869,16 +869,16 @@
      "on_sale": false
     }
    ],
-   "nav": 9.13,
-   "nav_date": "2026-11-27",
+   "nav": 9.06,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.0622,
    "dividend_date": "2026-10-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.081752,
+   "annual_yield": 0.082384,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.7024,
-   "return_1y": "3.19",
+   "return_1y": "2.38",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -946,16 +946,16 @@
      "on_sale": false
     }
    ],
-   "nav": 4.19,
-   "nav_date": "2026-11-27",
+   "nav": 4.2,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.034,
    "dividend_date": "2026-11-02",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.097375,
+   "annual_yield": 0.097143,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
-   "dividend_12m_per_unit": 0.405,
-   "return_1y": "5.13",
+   "dividend_12m_per_unit": 0.374,
+   "return_1y": "5.14",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1078,16 +1078,16 @@
      "on_sale": false
     }
    ],
-   "nav": 7.8548,
-   "nav_date": "2026-11-27",
+   "nav": 7.9273,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.06,
    "dividend_date": "2026-11-16",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.091664,
+   "annual_yield": 0.090825,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.67,
-   "return_1y": "0.27",
+   "return_1y": "0.66",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1175,16 +1175,16 @@
      "on_sale": false
     }
    ],
-   "nav": 6.11,
-   "nav_date": "2026-11-27",
+   "nav": 6.1,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.0432,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.084845,
+   "annual_yield": 0.084984,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.5126,
-   "return_1y": "3.82",
+   "return_1y": "4.10",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1252,16 +1252,16 @@
      "on_sale": false
     }
    ],
-   "nav": 100.3886,
-   "nav_date": "2026-11-27",
+   "nav": 100.9065,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.595563,
    "dividend_date": "2026-11-19",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.071191,
+   "annual_yield": 0.070826,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 7.494167,
-   "return_1y": "2.33",
+   "return_1y": "2.63",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1384,16 +1384,16 @@
      "on_sale": false
     }
    ],
-   "nav": 10.44,
-   "nav_date": "2026-11-27",
+   "nav": 10.43,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.06,
    "dividend_date": "2026-11-02",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.068966,
+   "annual_yield": 0.069032,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
-   "dividend_12m_per_unit": 0.684,
-   "return_1y": "2.30",
+   "dividend_12m_per_unit": 0.626,
+   "return_1y": "1.92",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1461,16 +1461,16 @@
      "on_sale": true
     }
    ],
-   "nav": 66.04,
-   "nav_date": "2026-11-27",
+   "nav": 66.05,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.8322,
    "dividend_date": "2026-10-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.151217,
+   "annual_yield": 0.151195,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 9.1542,
-   "return_1y": "-4.25",
+   "return_1y": "-4.66",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1533,16 +1533,16 @@
      "on_sale": true
     }
    ],
-   "nav": 10.84,
-   "nav_date": "2026-11-27",
+   "nav": 11.05,
+   "nav_date": "2026-11-30",
    "dividend_per_unit": 0.097,
    "dividend_date": "2026-11-27",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.10738,
+   "annual_yield": 0.105339,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 1.018,
-   "return_1y": "4.29",
+   "return_1y": "6.62",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1557,5 +1557,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T09:20:44+08:00"
+ "updated_at": "2026-12-02T09:18:35+08:00"
 }
