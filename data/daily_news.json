@@ -1,70 +1,70 @@
 {
-  "date": "2026.12.04",
+  "date": "2026.12.05",
   "title": "南恩新聞報報",
-  "date_label": "2026.12.04",
+  "date_label": "2026.12.05",
   "headlines": [
     {
-      "url": "https://www.cw.com.tw/article/5145505",
-      "title": "被罵騙子、被指出賣國家！黃仁勳國會聽證7大交鋒",
-      "source": "天下雜誌",
-      "time": "2026/12/03"
-    },
-    {
-      "url": "https://www.cna.com.tw/news/afe/202612030261.aspx",
-      "title": "台股攻高帶動熱錢回流　新台幣翻升收32.946元",
+      "url": "https://www.cna.com.tw/news/aopl/202612050010.aspx",
+      "title": "川普出席台積電擴廠典禮　魏哲家承諾在美打造最先進生態系",
       "source": "中央社",
-      "time": "2026/12/03"
+      "time": "2026/12/05"
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261203702276-430701",
-      "title": "黃仁勳難題再＋1... 輝達晶片涉助訓練中國衛星AI、伊朗用於鎖定美軍基地",
+      "url": "https://www.businesstoday.com.tw/article/category/183008/post/202612040016/",
+      "title": "台股大跌原因4禍首！高點下殺逾1500點測4萬關，大咖AI股又有事…台達電聯發科聯電台光電欣興…紅翻黑選誰好",
+      "source": "今周刊",
+      "time": "2026/12/04"
+    },
+    {
+      "url": "https://www.ctee.com.tw/news/20261204701738-430701",
+      "title": "輝達風暴衝擊外資台積電持股 持股比率降至21年新低",
       "source": "工商時報",
-      "time": "2026/12/03"
+      "time": "2026/12/04"
     },
     {
-      "url": "https://www.cna.com.tw/news/afe/202612030256.aspx",
-      "title": "金管會：新壽電子保單下載系統遭異常存取　500多人受影響",
+      "url": "https://www.cna.com.tw/news/afe/202612040179.aspx",
+      "title": "保發中心看好明年開放IUL、FIA　助攻業者搶退休傳承商機",
       "source": "中央社",
-      "time": "2026/12/03"
+      "time": "2026/12/04"
     },
     {
-      "url": "https://www.cna.com.tw/news/ahel/202612030200.aspx",
-      "title": "AI分析糞便看自閉症風險　台大醫團隊研發專屬益生菌",
+      "url": "https://www.cna.com.tw/news/ahel/202612040164.aspx",
+      "title": "預防中風藥普栓達健保價砍7成　2027年1月初恐缺藥",
       "source": "中央社",
-      "time": "2026/12/03"
+      "time": "2026/12/04"
     }
   ],
   "indices": [
     {
       "name": "道瓊",
-      "value": "51,156.87",
+      "value": "50,760.79",
       "dir": "dn",
-      "change": "-100.45（-0.20%）"
+      "change": "-396.08（-0.77%）"
     },
     {
       "name": "標普500",
-      "value": "7,405.98",
-      "dir": "up",
-      "change": "+4.72（+0.06%）"
+      "value": "7,297.07",
+      "dir": "dn",
+      "change": "-108.91（-1.47%）"
     },
     {
       "name": "那斯達克",
-      "value": "24,773.02",
-      "dir": "up",
-      "change": "+84.01（+0.34%）"
+      "value": "24,186.78",
+      "dir": "dn",
+      "change": "-586.24（-2.37%）"
     },
     {
       "name": "台股加權",
-      "value": "42,043.09",
-      "dir": "up",
-      "change": "+791.08（+1.92%）"
+      "value": "40,963.46",
+      "dir": "dn",
+      "change": "-1,079.63（-2.57%）"
     }
   ],
-  "indices_note": "美股為美東 12/3（週四）收盤（中央社，台北 12/4 05:59 報導）；台股為 12/3（週四）收盤（中央社），12/4（週五）尚未開盤",
+  "indices_note": "美股為美東 12/4（週五）收盤（中央社）；台股為 12/4（週五）收盤（證交所），12/5 休市",
   "posters": [
     {
-      "caption": "每日報報 2026.12.04（五大頭條）",
-      "download": "20261204-每日報報-五大頭條.png",
+      "caption": "每日報報 2026.12.05（五大頭條）",
+      "download": "20261205-每日報報-五大頭條.png",
       "thumb": "daily-news/thumb/poster-1-headlines.jpg",
       "full": "daily-news/img/poster-1-headlines.png",
       "download_path": "daily-news/img/poster-1-headlines.png"
@@ -72,143 +72,143 @@
   ],
   "clips": [
     {
-      "caption": "黃仁勳國會聽證　七大交鋒",
-      "download": "20261204-剪報-黃仁勳國會聽證.png",
-      "source_url": "https://www.cw.com.tw/article/5145505",
-      "source": "天下雜誌 2026/12/03",
-      "thumb": "daily-news/thumb/clip-jensen7.jpg",
-      "full": "daily-news/img/cards/jensen7.png",
-      "download_path": "daily-news/img/cards/jensen7.png"
+      "caption": "川普出席台積電擴廠典禮　魏哲家承諾在美建生態系",
+      "download": "20261205-剪報-川普出席台積電擴廠典禮.png",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612050010.aspx",
+      "source": "中央社 2026/12/05",
+      "thumb": "daily-news/thumb/clip-tsmcaz.jpg",
+      "full": "daily-news/img/cards/tsmcaz.png",
+      "download_path": "daily-news/img/cards/tsmcaz.png"
     },
     {
-      "caption": "台股漲791點　新台幣翻升收32.946元",
-      "download": "20261204-剪報-台股漲791點.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612030261.aspx",
-      "source": "中央社 2026/12/03",
-      "thumb": "daily-news/thumb/clip-twse42k.jpg",
-      "full": "daily-news/img/cards/twse42k.png",
-      "download_path": "daily-news/img/cards/twse42k.png"
+      "caption": "台股重挫1079點　收40963點",
+      "download": "20261205-剪報-台股重挫1079點.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202612040016/",
+      "source": "今周刊 2026/12/04",
+      "thumb": "daily-news/thumb/clip-twsedrop.jpg",
+      "full": "daily-news/img/cards/twsedrop.png",
+      "download_path": "daily-news/img/cards/twsedrop.png"
     },
     {
-      "caption": "輝達晶片涉助訓練中國衛星AI",
-      "download": "20261204-剪報-輝達晶片涉助訓練中國衛星AI.png",
-      "source_url": "https://www.ctee.com.tw/news/20261203702276-430701",
-      "source": "工商時報 2026/12/03",
-      "thumb": "daily-news/thumb/clip-nvsat.jpg",
-      "full": "daily-news/img/cards/nvsat.png",
-      "download_path": "daily-news/img/cards/nvsat.png"
+      "caption": "外資台積電持股　降至21年新低",
+      "download": "20261205-剪報-外資台積電持股.png",
+      "source_url": "https://www.ctee.com.tw/news/20261204701738-430701",
+      "source": "工商時報 2026/12/04",
+      "thumb": "daily-news/thumb/clip-tsmcfi.jpg",
+      "full": "daily-news/img/cards/tsmcfi.png",
+      "download_path": "daily-news/img/cards/tsmcfi.png"
     },
     {
-      "caption": "美股分歧　比特幣重挫近14%",
-      "download": "20261204-剪報-美股分歧.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612040017.aspx",
+      "caption": "科技股領跌美股　比特幣續挫10%",
+      "download": "20261205-剪報-科技股領跌美股.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612050011.aspx",
+      "source": "中央社 2026/12/05",
+      "thumb": "daily-news/thumb/clip-usclose1204.jpg",
+      "full": "daily-news/img/cards/usclose1204.png",
+      "download_path": "daily-news/img/cards/usclose1204.png"
+    },
+    {
+      "caption": "黃仁勳聽證遭兩黨圍剿　孤身面對參議員",
+      "download": "20261205-剪報-黃仁勳聽證遭兩黨圍剿.png",
+      "source_url": "https://www.cw.com.tw/article/5145508",
+      "source": "天下雜誌 2026/12/04",
+      "thumb": "daily-news/thumb/clip-lonely.jpg",
+      "full": "daily-news/img/cards/lonely.png",
+      "download_path": "daily-news/img/cards/lonely.png"
+    },
+    {
+      "caption": "明年可望開放IUL、FIA　搶退休傳承商機",
+      "download": "20261205-剪報-明年可望開放IUL、FIA.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612040179.aspx",
       "source": "中央社 2026/12/04",
-      "thumb": "daily-news/thumb/clip-usclose1203.jpg",
-      "full": "daily-news/img/cards/usclose1203.png",
-      "download_path": "daily-news/img/cards/usclose1203.png"
+      "thumb": "daily-news/thumb/clip-iulfia.jpg",
+      "full": "daily-news/img/cards/iulfia.png",
+      "download_path": "daily-news/img/cards/iulfia.png"
     },
     {
-      "caption": "日圓貶破161　美元指數創高",
-      "download": "20261204-剪報-日圓貶破161.png",
-      "source_url": "https://www.cw.com.tw/article/5145496",
-      "source": "天下雜誌 2026/12/03",
-      "thumb": "daily-news/thumb/clip-yen161.jpg",
-      "full": "daily-news/img/cards/yen161.png",
-      "download_path": "daily-news/img/cards/yen161.png"
+      "caption": "壽險投資上限　彭金隆：有擴大開放必要",
+      "download": "20261205-剪報-壽險投資上限.png",
+      "source_url": "https://www.ctee.com.tw/news/20261205700025-439901",
+      "source": "工商時報 2026/12/05",
+      "thumb": "daily-news/thumb/clip-lifeinv.jpg",
+      "full": "daily-news/img/cards/lifeinv.png",
+      "download_path": "daily-news/img/cards/lifeinv.png"
     },
     {
-      "caption": "聯電股價腰斬　營運卻穩健成長",
-      "download": "20261204-剪報-聯電股價腰斬.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183015/post/202612020007/",
-      "source": "今周刊 2026/12/02",
-      "thumb": "daily-news/thumb/clip-umc80.jpg",
-      "full": "daily-news/img/cards/umc80.png",
-      "download_path": "daily-news/img/cards/umc80.png"
+      "caption": "打詐綱領3.0上路　拚財損降3成",
+      "download": "20261205-剪報-打詐綱領3.0上路.png",
+      "source_url": "https://www.ctee.com.tw/news/20261204700084-430301",
+      "source": "工商時報 2026/12/04",
+      "thumb": "daily-news/thumb/clip-scam30.jpg",
+      "full": "daily-news/img/cards/scam30.png",
+      "download_path": "daily-news/img/cards/scam30.png"
     },
     {
-      "caption": "新壽電子保單遭異常存取　逾500人受影響",
-      "download": "20261204-剪報-新壽電子保單遭異常存取.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612030256.aspx",
-      "source": "中央社 2026/12/03",
-      "thumb": "daily-news/thumb/clip-skl_otp.jpg",
-      "full": "daily-news/img/cards/skl_otp.png",
-      "download_path": "daily-news/img/cards/skl_otp.png"
+      "caption": "0050、0056換股　名單出爐",
+      "download": "20261205-剪報-0050、0056換股.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612040033/",
+      "source": "今周刊 2026/12/04",
+      "thumb": "daily-news/thumb/clip-etf0050.jpg",
+      "full": "daily-news/img/cards/etf0050.png",
+      "download_path": "daily-news/img/cards/etf0050.png"
     },
     {
-      "caption": "美股23小時交易上路　四券商搶先開跑",
-      "download": "20261204-剪報-美股23小時交易上路.png",
-      "source_url": "https://www.ctee.com.tw/news/20261203702094-430301",
-      "source": "工商時報 2026/12/03",
-      "thumb": "daily-news/thumb/clip-us23h.jpg",
-      "full": "daily-news/img/cards/us23h.png",
-      "download_path": "daily-news/img/cards/us23h.png"
+      "caption": "壽險投資長看2027　牛市續、選股求性價比",
+      "download": "20261205-剪報-壽險投資長看2027.png",
+      "source_url": "https://www.cw.com.tw/article/5145481",
+      "source": "天下雜誌 2026/12/02",
+      "thumb": "daily-news/thumb/clip-lifecio.jpg",
+      "full": "daily-news/img/cards/lifecio.png",
+      "download_path": "daily-news/img/cards/lifecio.png"
     },
     {
-      "caption": "00952成份股大換血　台積電等20檔納入",
-      "download": "20261204-剪報-00952成份股大換血.png",
-      "source_url": "https://www.ctee.com.tw/news/20261203701847-430403",
-      "source": "工商時報 2026/12/03",
-      "thumb": "daily-news/thumb/clip-etf00952.jpg",
-      "full": "daily-news/img/cards/etf00952.png",
-      "download_path": "daily-news/img/cards/etf00952.png"
+      "caption": "普栓達健保價砍7成　藥師籲提早領藥",
+      "download": "20261205-剪報-普栓達健保價砍7成.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612040164.aspx",
+      "source": "中央社 2026/12/04",
+      "thumb": "daily-news/thumb/clip-pradaxa.jpg",
+      "full": "daily-news/img/cards/pradaxa.png",
+      "download_path": "daily-news/img/cards/pradaxa.png"
     },
     {
-      "caption": "009816績效勝0050　該換股嗎？",
-      "download": "20261204-剪報-009816績效勝0050.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612030001/",
-      "source": "今周刊 2026/12/03",
-      "thumb": "daily-news/thumb/clip-e009816.jpg",
-      "full": "daily-news/img/cards/e009816.png",
-      "download_path": "daily-news/img/cards/e009816.png"
+      "caption": "醫療科技展登場　生醫國家隊拚出海",
+      "download": "20261205-剪報-醫療科技展登場.png",
+      "source_url": "https://www.ctee.com.tw/news/20261204700054-430104",
+      "source": "工商時報 2026/12/04",
+      "thumb": "daily-news/thumb/clip-medtech.jpg",
+      "full": "daily-news/img/cards/medtech.png",
+      "download_path": "daily-news/img/cards/medtech.png"
     },
     {
-      "caption": "長輩拒絕斷崖式退休　6成想邊做邊退",
-      "download": "20261204-剪報-長輩拒絕斷崖式退休.png",
-      "source_url": "https://www.cw.com.tw/article/5145498",
-      "source": "天下雜誌 2026/12/03",
-      "thumb": "daily-news/thumb/clip-slowretire.jpg",
-      "full": "daily-news/img/cards/slowretire.png",
-      "download_path": "daily-news/img/cards/slowretire.png"
+      "caption": "新陳代謝變差　30天4階段調整吃法",
+      "download": "20261205-剪報-新陳代謝變差.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612030035/",
+      "source": "今周刊 2026/12/04",
+      "thumb": "daily-news/thumb/clip-metab30.jpg",
+      "full": "daily-news/img/cards/metab30.png",
+      "download_path": "daily-news/img/cards/metab30.png"
     },
     {
-      "caption": "AI分析糞便看自閉症風險　台大醫研發益生菌",
-      "download": "20261204-剪報-AI分析糞便看自閉症風險.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202612030200.aspx",
-      "source": "中央社 2026/12/03",
-      "thumb": "daily-news/thumb/clip-asdgut.jpg",
-      "full": "daily-news/img/cards/asdgut.png",
-      "download_path": "daily-news/img/cards/asdgut.png"
+      "caption": "醫學中心年底導入FHIR　跨院病歷更互通",
+      "download": "20261205-剪報-醫學中心年底導入FHIR.png",
+      "source_url": "https://www.cw.com.tw/article/5145516",
+      "source": "天下雜誌 2026/12/04",
+      "thumb": "daily-news/thumb/clip-fhir.jpg",
+      "full": "daily-news/img/cards/fhir.png",
+      "download_path": "daily-news/img/cards/fhir.png"
     },
     {
-      "caption": "冬季護心　中醫談心血管疾病預防",
-      "download": "20261204-剪報-冬季護心.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612020058/",
-      "source": "今周刊 2026/12/02",
-      "thumb": "daily-news/thumb/clip-angina.jpg",
-      "full": "daily-news/img/cards/angina.png",
-      "download_path": "daily-news/img/cards/angina.png"
-    },
-    {
-      "caption": "65歲後膝蓋痠痛　4個動作重建肌力",
-      "download": "20261204-剪報-65歲後膝蓋痠痛.png",
-      "source_url": "https://www.cw.com.tw/article/5145462",
-      "source": "天下雜誌 2026/12/01",
-      "thumb": "daily-news/thumb/clip-knee4.jpg",
-      "full": "daily-news/img/cards/knee4.png",
-      "download_path": "daily-news/img/cards/knee4.png"
-    },
-    {
-      "caption": "父親走錯熟悉50年的路　失智就醫說帖難奏效",
-      "download": "20261204-剪報-父親走錯熟悉50年的路.png",
-      "source_url": "https://www.cw.com.tw/article/5145460",
-      "source": "天下雜誌 2026/12/01",
-      "thumb": "daily-news/thumb/clip-dementia.jpg",
-      "full": "daily-news/img/cards/dementia.png",
-      "download_path": "daily-news/img/cards/dementia.png"
+      "caption": "日本居家醫療權威　談自在善終",
+      "download": "20261205-剪報-日本居家醫療權威.png",
+      "source_url": "https://www.cw.com.tw/article/5145515",
+      "source": "天下雜誌 2026/12/04",
+      "thumb": "daily-news/thumb/clip-goodend.jpg",
+      "full": "daily-news/img/cards/goodend.png",
+      "download_path": "daily-news/img/cards/goodend.png"
     }
   ],
-  "zip": "daily-news/news-20261204-all.zip",
+  "zip": "daily-news/news-20261205-all.zip",
   "page": "daily-news/",
   "source_repo": "https://dashin-team.github.io/daily-news/",
-  "synced_at": "2026/12/04 07:56"
+  "synced_at": "2026/12/05 07:58"
 }
