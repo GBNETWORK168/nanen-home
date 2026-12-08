@@ -119,26 +119,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 30.47,
-   "nav_date": "2026-12-04",
+   "nav": 28.95,
+   "nav_date": "2026-12-07",
    "risk_level": "RR5",
    "type": "資訊科技股",
    "region": "台灣",
    "company": "富邦投信",
    "benchmark": "ICE FactSet台灣核心半導體指數",
    "returns": {
-    "ytd": 66.81,
-    "m1": -4.6,
-    "m3": -15.85,
-    "m6": -17.89,
-    "y1": 72.65,
-    "y2": 116.38,
-    "y3": 181.66,
-    "y5": 149.54
+    "ytd": 58.41,
+    "m1": 1.76,
+    "m3": -22.95,
+    "m6": -20.59,
+    "y1": 62.8,
+    "y2": 103.49,
+    "y3": 171.08,
+    "y5": 138.69
    },
-   "std_dev": 49.87,
-   "sharpe": 0.38,
-   "beta": 0.85,
+   "std_dev": 52.44,
+   "sharpe": 0.33,
+   "beta": 0.81,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 4.0,
    "dividend_date": "2026-11-17",
@@ -147,8 +147,8 @@
    "periods_per_year": 2,
    "dividend_12m_per_unit": 6.46,
    "dividend_12m_count": 2,
-   "annual_yield": 0.262553,
-   "annual_yield_12m": 0.212012,
+   "annual_yield": 0.276339,
+   "annual_yield_12m": 0.223143,
    "status": "ok",
    "freq_check": null
   },
@@ -201,26 +201,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 71.8,
-   "nav_date": "2026-12-03",
+   "nav": 72.17,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "野村投信",
    "benchmark": "J.P. Morgan Emerging Market Bond (EMBI) Global Diversified",
    "returns": {
-    "ytd": -1.04,
-    "m1": -0.91,
-    "m3": -3.73,
-    "m6": -3.51,
-    "y1": -0.16,
-    "y2": 10.36,
-    "y3": 21.52,
-    "y5": 1.62
+    "ytd": -0.53,
+    "m1": -1.01,
+    "m3": -3.07,
+    "m6": -3.13,
+    "y1": 0.42,
+    "y2": 10.73,
+    "y3": 22.1,
+    "y5": 2.14
    },
-   "std_dev": 6.05,
-   "sharpe": -0.06,
-   "beta": 1.23,
+   "std_dev": 6.34,
+   "sharpe": -0.03,
+   "beta": 1.24,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 1.25,
    "dividend_date": "2026-12-02",
@@ -229,8 +229,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 15.0,
    "dividend_12m_count": 12,
-   "annual_yield": 0.208914,
-   "annual_yield_12m": 0.208914,
+   "annual_yield": 0.207843,
+   "annual_yield_12m": 0.207843,
    "status": "ok",
    "freq_check": null
   },
@@ -324,26 +324,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 57.2104,
-   "nav_date": "2026-12-03",
+   "nav": 57.2461,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "北美",
    "company": "野村投信",
    "benchmark": "ICE美國銀行美林美國非投資等級債券限制指數",
    "returns": {
-    "ytd": -1.71,
-    "m1": -0.88,
-    "m3": -3.33,
-    "m6": -2.69,
+    "ytd": -1.65,
+    "m1": -1.09,
+    "m3": -3.22,
+    "m6": -2.64,
     "y1": -1.28,
-    "y2": 4.87,
-    "y3": 16.35,
-    "y5": 12.8
+    "y2": 4.91,
+    "y3": 15.83,
+    "y5": 12.87
    },
-   "std_dev": 3.73,
+   "std_dev": 3.7,
    "sharpe": -0.19,
-   "beta": 1.0,
+   "beta": 1.01,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.69,
    "dividend_date": "2026-12-01",
@@ -352,8 +352,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 8.28,
    "dividend_12m_count": 12,
-   "annual_yield": 0.144729,
-   "annual_yield_12m": 0.144729,
+   "annual_yield": 0.144639,
+   "annual_yield_12m": 0.144639,
    "status": "ok",
    "freq_check": null
   },
@@ -715,26 +715,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 20.54,
-   "nav_date": "2026-12-03",
+   "nav": 20.69,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "債券型",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "CBOE TLT 2% OTM Buywrite Index",
    "returns": {
-    "ytd": -0.3,
-    "m1": -0.31,
-    "m3": 0.54,
-    "m6": -1.49,
-    "y1": -1.69,
-    "y2": 6.69,
-    "y3": 9.94,
+    "ytd": 0.47,
+    "m1": -0.26,
+    "m3": 1.08,
+    "m6": -0.95,
+    "y1": -0.5,
+    "y2": 7.14,
+    "y3": 10.65,
     "y5": null
    },
-   "std_dev": 9.16,
-   "sharpe": -0.16,
-   "beta": 0.93,
+   "std_dev": 9.61,
+   "sharpe": -0.12,
+   "beta": 0.94,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.190321,
    "dividend_date": "2026-12-02",
@@ -743,8 +743,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 2.266474,
    "dividend_12m_count": 12,
-   "annual_yield": 0.11119,
-   "annual_yield_12m": 0.110344,
+   "annual_yield": 0.110384,
+   "annual_yield_12m": 0.109544,
    "status": "ok",
    "freq_check": null
   },
@@ -797,26 +797,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 7.79,
-   "nav_date": "2026-12-03",
+   "nav": 7.75,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "全球組合型平衡型",
    "region": "",
    "company": "瀚亞投信",
    "benchmark": "道瓊全球指數",
    "returns": {
-    "ytd": 4.85,
-    "m1": -1.13,
-    "m3": -3.99,
-    "m6": -4.3,
-    "y1": 5.36,
-    "y2": 14.62,
-    "y3": 31.03,
-    "y5": 23.94
+    "ytd": 4.31,
+    "m1": -2.13,
+    "m3": -4.71,
+    "m6": -4.57,
+    "y1": 4.7,
+    "y2": 13.76,
+    "y3": 30.36,
+    "y5": 23.3
    },
-   "std_dev": 8.8,
-   "sharpe": 0.14,
-   "beta": 0.73,
+   "std_dev": 8.69,
+   "sharpe": 0.12,
+   "beta": 0.7,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.07,
    "dividend_date": "2026-12-01",
@@ -825,8 +825,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.84,
    "dividend_12m_count": 12,
-   "annual_yield": 0.107831,
-   "annual_yield_12m": 0.107831,
+   "annual_yield": 0.108387,
+   "annual_yield_12m": 0.108387,
    "status": "ok",
    "freq_check": null
   },
@@ -874,25 +874,25 @@
     }
    ],
    "currency": "USD",
-   "nav": 85.6224,
-   "nav_date": "2026-12-03",
+   "nav": 85.6476,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "債券型",
    "region": "全球",
    "company": "施羅德投信",
    "benchmark": "Bloomberg Multiverse ex Treasury A+ to B- USD Hedged Index；Bloomberg Global Aggregate Corporate USD Index；Bloomberg Global High Yield USD Index；JP Morgan EMBI Global Total Return Index",
    "returns": {
-    "ytd": -1.44,
-    "m1": -0.36,
+    "ytd": -1.41,
+    "m1": -0.39,
     "m3": -1.95,
-    "m6": -2.06,
-    "y1": -1.19,
-    "y2": 5.99,
+    "m6": -2.01,
+    "y1": -1.12,
+    "y2": 6.21,
     "y3": null,
     "y5": null
    },
-   "std_dev": 3.32,
-   "sharpe": -0.21,
+   "std_dev": 3.37,
+   "sharpe": -0.2,
    "beta": 0.03,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.75,
@@ -902,8 +902,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 9.0,
    "dividend_12m_count": 12,
-   "annual_yield": 0.105113,
-   "annual_yield_12m": 0.105113,
+   "annual_yield": 0.105082,
+   "annual_yield_12m": 0.105082,
    "status": "ok",
    "freq_check": null
   },
@@ -956,26 +956,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 6.0547,
-   "nav_date": "2026-12-03",
+   "nav": 6.0565,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "全球",
    "company": "富蘭克林華美投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -2.02,
-    "m1": -0.36,
-    "m3": -3.28,
-    "m6": -2.71,
-    "y1": -1.53,
-    "y2": 5.79,
-    "y3": 15.36,
-    "y5": 12.25
+    "ytd": -1.99,
+    "m1": -0.75,
+    "m3": -3.18,
+    "m6": -2.72,
+    "y1": -1.45,
+    "y2": 5.68,
+    "y3": 15.38,
+    "y5": 12.28
    },
-   "std_dev": 3.75,
-   "sharpe": -0.21,
-   "beta": 1.0,
+   "std_dev": 3.84,
+   "sharpe": -0.2,
+   "beta": 1.05,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.052,
    "dividend_date": "2026-12-01",
@@ -984,8 +984,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.6657,
    "dividend_12m_count": 12,
-   "annual_yield": 0.10306,
-   "annual_yield_12m": 0.109948,
+   "annual_yield": 0.10303,
+   "annual_yield_12m": 0.109915,
    "status": "ok",
    "freq_check": null
   },
@@ -1039,7 +1039,7 @@
    ],
    "currency": "USD",
    "nav": 70.14,
-   "nav_date": "2026-12-03",
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
@@ -1047,17 +1047,17 @@
    "benchmark": "ICE美銀美國高收益限制指數(總報酬總額)",
    "returns": {
     "ytd": -0.19,
-    "m1": -0.69,
-    "m3": -2.29,
-    "m6": -1.7,
-    "y1": 0.43,
-    "y2": 7.8,
-    "y3": 22.02,
+    "m1": -0.87,
+    "m3": -2.22,
+    "m6": -1.65,
+    "y1": 0.34,
+    "y2": 7.53,
+    "y3": 21.58,
     "y5": 18.35
    },
-   "std_dev": 3.13,
+   "std_dev": 3.25,
    "sharpe": -0.07,
-   "beta": 0.81,
+   "beta": 0.88,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.595,
    "dividend_date": "2026-11-10",
@@ -1100,26 +1100,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 7.85,
-   "nav_date": "2026-12-03",
+   "nav": 7.71,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "多重資產型",
    "region": "全球",
    "company": "富蘭克林華美投信",
    "benchmark": "道瓊全球指數",
    "returns": {
-    "ytd": 13.44,
-    "m1": -2.39,
-    "m3": -5.74,
-    "m6": -10.86,
-    "y1": 13.29,
-    "y2": 19.63,
-    "y3": 49.58,
-    "y5": 58.84
+    "ytd": 11.42,
+    "m1": -4.37,
+    "m3": -7.75,
+    "m6": -11.69,
+    "y1": 11.27,
+    "y2": 16.92,
+    "y3": 48.17,
+    "y5": 56.01
    },
-   "std_dev": 18.06,
-   "sharpe": 0.2,
-   "beta": 1.18,
+   "std_dev": 17.6,
+   "sharpe": 0.18,
+   "beta": 1.11,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.065,
    "dividend_date": "2026-12-01",
@@ -1128,8 +1128,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.835,
    "dividend_12m_count": 12,
-   "annual_yield": 0.099363,
-   "annual_yield_12m": 0.106369,
+   "annual_yield": 0.101167,
+   "annual_yield_12m": 0.108301,
    "status": "ok",
    "freq_check": null
   },
@@ -1217,26 +1217,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 6.05,
-   "nav_date": "2026-12-03",
+   "nav": 6.04,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "跨國投資股票型全球市場",
    "region": "全球",
    "company": "大都會投信",
    "benchmark": "道瓊全球指數",
    "returns": {
-    "ytd": -9.58,
-    "m1": -0.49,
-    "m3": -5.21,
-    "m6": -8.93,
-    "y1": -9.71,
-    "y2": -8.15,
-    "y3": -1.26,
-    "y5": -2.17
+    "ytd": -9.73,
+    "m1": -2.56,
+    "m3": -5.23,
+    "m6": -9.21,
+    "y1": -9.73,
+    "y2": -8.54,
+    "y3": -1.05,
+    "y5": -2.33
    },
-   "std_dev": 5.06,
-   "sharpe": -0.64,
-   "beta": 0.3,
+   "std_dev": 5.25,
+   "sharpe": -0.62,
+   "beta": 0.31,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.05,
    "dividend_date": "2026-12-01",
@@ -1245,8 +1245,125 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.6,
    "dividend_12m_count": 12,
-   "annual_yield": 0.099174,
-   "annual_yield_12m": 0.099174,
+   "annual_yield": 0.099338,
+   "annual_yield_12m": 0.099338,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "ACE16",
+   "name": "聯博美國傘型證券投資信託基金之聯博美國成長入息證券投資信託基金-AI類型(美元)",
+   "short_name": "聯博美國傘型基金之聯博美國成長入息基金-AI類型(美元)",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/20/ACE16",
+   "products": [
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 14.0,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR4",
+   "type": "跨國投資股票型單一國家",
+   "region": "美國",
+   "company": "聯博投信",
+   "benchmark": "道瓊工業",
+   "returns": {
+    "ytd": -2.85,
+    "m1": -5.89,
+    "m3": -5.96,
+    "m6": -6.77,
+    "y1": -3.68,
+    "y2": 4.53,
+    "y3": 39.97,
+    "y5": 30.29
+   },
+   "std_dev": 15.3,
+   "sharpe": -0.07,
+   "beta": 0.7,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.1155,
+   "dividend_date": "2026-11-30",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 1.4129,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.099,
+   "annual_yield_12m": 0.100921,
    "status": "ok",
    "freq_check": null
   },
@@ -1548,26 +1665,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 68.0077,
-   "nav_date": "2026-12-03",
+   "nav": 68.0535,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "全球",
    "company": "野村投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unh",
    "returns": {
-    "ytd": -0.02,
-    "m1": 0.27,
-    "m3": -0.93,
-    "m6": -1.02,
-    "y1": 0.13,
-    "y2": 8.66,
-    "y3": 17.89,
-    "y5": 3.28
+    "ytd": 0.05,
+    "m1": 0.09,
+    "m3": -0.94,
+    "m6": -1.03,
+    "y1": 0.06,
+    "y2": 8.74,
+    "y3": 17.47,
+    "y5": 3.35
    },
-   "std_dev": 4.25,
+   "std_dev": 4.32,
    "sharpe": -0.07,
-   "beta": 0.74,
+   "beta": 0.69,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.558,
    "dividend_date": "2026-12-01",
@@ -1576,125 +1693,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 6.696,
    "dividend_12m_count": 12,
-   "annual_yield": 0.098459,
-   "annual_yield_12m": 0.098459,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "ACE16",
-   "name": "聯博美國傘型證券投資信託基金之聯博美國成長入息證券投資信託基金-AI類型(美元)",
-   "short_name": "聯博美國傘型基金之聯博美國成長入息基金-AI類型(美元)",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/20/ACE16",
-   "products": [
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 14.3,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR4",
-   "type": "跨國投資股票型單一國家",
-   "region": "美國",
-   "company": "聯博投信",
-   "benchmark": "道瓊工業",
-   "returns": {
-    "ytd": -0.76,
-    "m1": -2.58,
-    "m3": -4.01,
-    "m6": -4.46,
-    "y1": -1.62,
-    "y2": 8.04,
-    "y3": 42.32,
-    "y5": 33.08
-   },
-   "std_dev": 13.68,
-   "sharpe": -0.04,
-   "beta": 0.69,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.1155,
-   "dividend_date": "2026-11-30",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 1.4129,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.096923,
-   "annual_yield_12m": 0.098804,
+   "annual_yield": 0.098393,
+   "annual_yield_12m": 0.098393,
    "status": "ok",
    "freq_check": null
   },
@@ -1747,26 +1747,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 7.83,
-   "nav_date": "2026-12-03",
+   "nav": 7.77,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "多重資產型",
    "region": "北美洲",
    "company": "安聯投信",
    "benchmark": "道瓊工業",
    "returns": {
-    "ytd": 4.1,
-    "m1": -2.06,
-    "m3": -3.35,
-    "m6": -5.17,
-    "y1": 4.04,
-    "y2": 8.22,
-    "y3": 21.44,
-    "y5": 7.08
+    "ytd": 3.3,
+    "m1": -3.64,
+    "m3": -3.86,
+    "m6": -6.12,
+    "y1": 2.99,
+    "y2": 7.01,
+    "y3": 20.96,
+    "y5": 6.26
    },
-   "std_dev": 8.28,
-   "sharpe": 0.11,
-   "beta": 0.48,
+   "std_dev": 9.55,
+   "sharpe": 0.06,
+   "beta": 0.53,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.063,
    "dividend_date": "2026-11-27",
@@ -1775,8 +1775,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.704,
    "dividend_12m_count": 12,
-   "annual_yield": 0.096552,
-   "annual_yield_12m": 0.089911,
+   "annual_yield": 0.097297,
+   "annual_yield_12m": 0.090605,
    "status": "ok",
    "freq_check": null
   },
@@ -1894,6 +1894,245 @@
    "dividend_12m_count": 12,
    "annual_yield": 0.095867,
    "annual_yield_12m": 0.080823,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "FBT8",
+   "name": "富邦台美雙星多重資產證券投資信託基金-B類型(美元)",
+   "short_name": "富邦台美雙星多重資產基金-B類型(美元)",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBT8",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 13.7828,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR4",
+   "type": "多重資產型",
+   "region": "台灣,美國",
+   "company": "富邦投信",
+   "benchmark": "道瓊工業",
+   "returns": {
+    "ytd": 13.75,
+    "m1": -5.0,
+    "m3": -11.53,
+    "m6": -17.08,
+    "y1": 14.56,
+    "y2": 32.02,
+    "y3": 68.76,
+    "y5": null
+   },
+   "std_dev": 23.67,
+   "sharpe": 0.18,
+   "beta": 0.58,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.11,
+   "dividend_date": "2026-11-10",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 1.3675,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.095772,
+   "annual_yield_12m": 0.099218,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "FBT9",
+   "name": "富邦台美雙星多重資產證券投資信託基金-B類型(新台幣)",
+   "short_name": "富邦台美雙星多重資產基金-B類型(新台幣)",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBT9",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 14.8018,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR4",
+   "type": "多重資產型",
+   "region": "台灣,美國",
+   "company": "富邦投信",
+   "benchmark": "道瓊工業",
+   "returns": {
+    "ytd": 19.34,
+    "m1": -4.54,
+    "m3": -7.75,
+    "m6": -13.07,
+    "y1": 20.57,
+    "y2": 34.19,
+    "y3": 77.18,
+    "y5": null
+   },
+   "std_dev": 20.71,
+   "sharpe": 0.27,
+   "beta": 0.59,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.118,
+   "dividend_date": "2026-11-10",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 1.4215,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.095664,
+   "annual_yield_12m": 0.096036,
    "status": "ok",
    "freq_check": null
   },
@@ -2090,26 +2329,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 10.43,
-   "nav_date": "2026-12-03",
+   "nav": 10.44,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "公司債券",
    "region": "新興市場",
    "company": "野村投信",
    "benchmark": "JP Morgan CEMBI Broad Diversified Index",
    "returns": {
-    "ytd": -3.6,
-    "m1": -1.3,
-    "m3": -4.65,
-    "m6": -4.47,
-    "y1": -3.21,
-    "y2": 0.76,
-    "y3": 10.45,
-    "y5": -7.49
+    "ytd": -3.51,
+    "m1": -1.48,
+    "m3": -4.56,
+    "m6": -4.46,
+    "y1": -3.12,
+    "y2": 0.68,
+    "y3": 10.66,
+    "y5": -7.4
    },
-   "std_dev": 5.27,
-   "sharpe": -0.24,
-   "beta": 0.79,
+   "std_dev": 5.28,
+   "sharpe": -0.23,
+   "beta": 0.69,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0819,
    "dividend_date": "2026-11-30",
@@ -2118,247 +2357,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.8227,
    "dividend_12m_count": 12,
-   "annual_yield": 0.094228,
-   "annual_yield_12m": 0.078878,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "FBT8",
-   "name": "富邦台美雙星多重資產證券投資信託基金-B類型(美元)",
-   "short_name": "富邦台美雙星多重資產基金-B類型(美元)",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBT8",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 14.0113,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR4",
-   "type": "多重資產型",
-   "region": "台灣,美國",
-   "company": "富邦投信",
-   "benchmark": "道瓊工業",
-   "returns": {
-    "ytd": 15.64,
-    "m1": -3.38,
-    "m3": -8.95,
-    "m6": -16.55,
-    "y1": 16.83,
-    "y2": 36.1,
-    "y3": 70.79,
-    "y5": null
-   },
-   "std_dev": 24.91,
-   "sharpe": 0.2,
-   "beta": 0.74,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.11,
-   "dividend_date": "2026-11-10",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 1.3675,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.09421,
-   "annual_yield_12m": 0.0976,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "FBT9",
-   "name": "富邦台美雙星多重資產證券投資信託基金-B類型(新台幣)",
-   "short_name": "富邦台美雙星多重資產基金-B類型(新台幣)",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBT9",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 15.0313,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR4",
-   "type": "多重資產型",
-   "region": "台灣,美國",
-   "company": "富邦投信",
-   "benchmark": "道瓊工業",
-   "returns": {
-    "ytd": 21.19,
-    "m1": -2.83,
-    "m3": -5.53,
-    "m6": -12.56,
-    "y1": 22.8,
-    "y2": 37.81,
-    "y3": 78.77,
-    "y5": null
-   },
-   "std_dev": 21.88,
-   "sharpe": 0.29,
-   "beta": 0.66,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.118,
-   "dividend_date": "2026-11-10",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 1.4215,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.094203,
-   "annual_yield_12m": 0.094569,
+   "annual_yield": 0.094138,
+   "annual_yield_12m": 0.078803,
    "status": "ok",
    "freq_check": null
   },
@@ -2488,26 +2488,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 71.92,
-   "nav_date": "2026-12-03",
+   "nav": 71.94,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "霸菱投顧",
    "benchmark": "ICE BofA BB-B Global High Yield Secured Bond Index",
    "returns": {
-    "ytd": 0.35,
-    "m1": 0.22,
-    "m3": -1.65,
-    "m6": -0.71,
-    "y1": 0.8,
-    "y2": 7.34,
-    "y3": 19.36,
-    "y5": 18.82
+    "ytd": 0.38,
+    "m1": -0.22,
+    "m3": -1.62,
+    "m6": -0.75,
+    "y1": 0.84,
+    "y2": 7.2,
+    "y3": 19.24,
+    "y5": 18.86
    },
-   "std_dev": 2.73,
+   "std_dev": 2.77,
    "sharpe": -0.04,
-   "beta": 0.71,
+   "beta": 0.75,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.561544,
    "dividend_date": "2026-12-01",
@@ -2516,8 +2516,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 6.738528,
    "dividend_12m_count": 12,
-   "annual_yield": 0.093695,
-   "annual_yield_12m": 0.093695,
+   "annual_yield": 0.093669,
+   "annual_yield_12m": 0.093669,
    "status": "ok",
    "freq_check": null
   },
@@ -2659,6 +2659,88 @@
    "freq_check": null
   },
   {
+   "code": "UBB6",
+   "name": "瑞銀(盧森堡)新興市場債券基金(美元)(月配息)",
+   "short_name": "瑞銀(盧森堡)新興市場債券基金(美元)(月配息)",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/37/UBB6",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 45.39,
+   "nav_date": "2026-12-03",
+   "risk_level": "RR3",
+   "type": "債券型",
+   "region": "新興市場",
+   "company": "瑞銀投信",
+   "benchmark": "JPM EMBI Global Diversified (USD) Index",
+   "returns": {
+    "ytd": -3.02,
+    "m1": -1.96,
+    "m3": -5.91,
+    "m6": -6.48,
+    "y1": -2.45,
+    "y2": 12.28,
+    "y3": 29.45,
+    "y5": 12.13
+   },
+   "std_dev": 7.18,
+   "sharpe": -0.14,
+   "beta": 1.26,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.3503,
+   "dividend_date": "2026-11-16",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 4.4786,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.092611,
+   "annual_yield_12m": 0.098669,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "IGB5",
    "name": "景順環球高評級企業債券基金 E-穩定月配息股 美元",
    "short_name": "景順環球高評級企業債券基金 E-穩定月配息股 美元",
@@ -2796,88 +2878,6 @@
    "freq_check": null
   },
   {
-   "code": "UBB6",
-   "name": "瑞銀(盧森堡)新興市場債券基金(美元)(月配息)",
-   "short_name": "瑞銀(盧森堡)新興市場債券基金(美元)(月配息)",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/37/UBB6",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 45.51,
-   "nav_date": "2026-12-02",
-   "risk_level": "RR3",
-   "type": "債券型",
-   "region": "新興市場",
-   "company": "瑞銀投信",
-   "benchmark": "JPM EMBI Global Diversified (USD) Index",
-   "returns": {
-    "ytd": -2.76,
-    "m1": -2.06,
-    "m3": -5.38,
-    "m6": -6.29,
-    "y1": -1.88,
-    "y2": 12.6,
-    "y3": 29.79,
-    "y5": 12.6
-   },
-   "std_dev": 7.5,
-   "sharpe": -0.11,
-   "beta": 1.32,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.3503,
-   "dividend_date": "2026-11-16",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 4.4786,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.092367,
-   "annual_yield_12m": 0.098409,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "DSP15",
    "name": "安聯收益成長基金-AMi穩定月收類股(日圓避險)",
    "short_name": "安聯收益成長基金-AMi穩定月收類股(日圓避險)",
@@ -2951,88 +2951,6 @@
    "dividend_12m_count": 12,
    "annual_yield": 0.091562,
    "annual_yield_12m": 0.090977,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "BRB4",
-   "name": "霸菱成熟及新興市場非投資等級債券基金-G類澳幣避險月配息型",
-   "short_name": "霸菱成熟及新興市場非投資等級債券基金-G類澳幣避險月配息型",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/42/BRB4",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "AUD",
-   "nav": 7.29,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "非投資等級債券",
-   "region": "全球",
-   "company": "霸菱投顧",
-   "benchmark": "ICE BofA Global High Yield Index",
-   "returns": {
-    "ytd": 0.23,
-    "m1": -0.2,
-    "m3": -2.56,
-    "m6": -1.59,
-    "y1": 0.61,
-    "y2": 5.38,
-    "y3": 16.95,
-    "y5": 5.94
-   },
-   "std_dev": 3.33,
-   "sharpe": -0.05,
-   "beta": 0.88,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.055297,
-   "dividend_date": "2026-12-01",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.664608,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.091024,
-   "annual_yield_12m": 0.091167,
    "status": "ok",
    "freq_check": null
   },
@@ -3174,6 +3092,215 @@
    "freq_check": null
   },
   {
+   "code": "F0900",
+   "name": "富邦特選台灣高股息30ETF證券投資信託基金",
+   "short_name": "富邦特選台灣高股息30ETF基金",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0900",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 16.5,
+   "nav_date": "2026-12-07",
+   "risk_level": "RR4",
+   "type": "股票型",
+   "region": "台灣",
+   "company": "富邦投信",
+   "benchmark": "臺灣指數公司特選臺灣上市上櫃高股息30指數",
+   "returns": {
+    "ytd": 25.65,
+    "m1": -7.55,
+    "m3": -14.93,
+    "m6": -14.75,
+    "y1": 30.92,
+    "y2": 32.4,
+    "y3": 53.77,
+    "y5": null
+   },
+   "std_dev": 32.73,
+   "sharpe": 0.27,
+   "beta": 0.84,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.125,
+   "dividend_date": "2026-12-16",
+   "frequency": "月配",
+   "frequency_source": "依近12個月實際配息次數推算",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 1.025,
+   "dividend_12m_count": 13,
+   "annual_yield": 0.090909,
+   "annual_yield_12m": 0.062121,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "BRB4",
+   "name": "霸菱成熟及新興市場非投資等級債券基金-G類澳幣避險月配息型",
+   "short_name": "霸菱成熟及新興市場非投資等級債券基金-G類澳幣避險月配息型",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/42/BRB4",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "AUD",
+   "nav": 7.3,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "非投資等級債券",
+   "region": "全球",
+   "company": "霸菱投顧",
+   "benchmark": "ICE BofA Global High Yield Index",
+   "returns": {
+    "ytd": 0.37,
+    "m1": -0.6,
+    "m3": -2.56,
+    "m6": -1.58,
+    "y1": 0.88,
+    "y2": 5.26,
+    "y3": 16.96,
+    "y5": 6.08
+   },
+   "std_dev": 3.57,
+   "sharpe": -0.02,
+   "beta": 0.97,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.055297,
+   "dividend_date": "2026-12-01",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.664608,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.090899,
+   "annual_yield_12m": 0.091042,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "JFT1",
    "name": "摩根大美國領先收成多重資產證券投資信託基金-月配息型(新臺幣)",
    "short_name": "摩根大美國領先收成多重資產基金-月配息型(新臺幣)",
@@ -3202,26 +3329,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 9.04,
-   "nav_date": "2026-12-03",
+   "nav": 8.98,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "多重資產型",
    "region": "美國",
    "company": "摩根投信",
    "benchmark": "道瓊工業",
    "returns": {
-    "ytd": 3.81,
-    "m1": -1.31,
-    "m3": -3.34,
-    "m6": -1.78,
-    "y1": 4.01,
-    "y2": 3.67,
+    "ytd": 3.12,
+    "m1": -2.17,
+    "m3": -3.98,
+    "m6": -2.83,
+    "y1": 3.32,
+    "y2": 2.39,
     "y3": null,
     "y5": null
    },
-   "std_dev": 5.42,
-   "sharpe": 0.15,
-   "beta": 0.32,
+   "std_dev": 6.74,
+   "sharpe": 0.1,
+   "beta": 0.31,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.068,
    "dividend_date": "2026-11-09",
@@ -3230,8 +3357,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.816,
    "dividend_12m_count": 12,
-   "annual_yield": 0.090265,
-   "annual_yield_12m": 0.090265,
+   "annual_yield": 0.090869,
+   "annual_yield_12m": 0.090869,
    "status": "ok",
    "freq_check": null
   },
@@ -3401,26 +3528,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 3.79,
-   "nav_date": "2026-12-03",
+   "nav": 3.77,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "摩根投信",
    "benchmark": "摩根政府債券指數-新興市場全球多元化指數(總報酬總額)避險為澳幣",
    "returns": {
-    "ytd": -2.06,
-    "m1": -1.36,
-    "m3": -4.89,
-    "m6": -2.53,
-    "y1": -1.2,
-    "y2": 13.98,
-    "y3": 12.93,
-    "y5": 10.35
+    "ytd": -2.57,
+    "m1": -2.39,
+    "m3": -5.62,
+    "m6": -3.04,
+    "y1": -1.96,
+    "y2": 13.38,
+    "y3": 12.33,
+    "y5": 9.76
    },
-   "std_dev": 6.82,
-   "sharpe": -0.09,
-   "beta": 0.6,
+   "std_dev": 7.38,
+   "sharpe": -0.12,
+   "beta": 0.73,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.028,
    "dividend_date": "2026-11-10",
@@ -3429,135 +3556,70 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.319,
    "dividend_12m_count": 12,
-   "annual_yield": 0.088654,
-   "annual_yield_12m": 0.084169,
+   "annual_yield": 0.089125,
+   "annual_yield_12m": 0.084615,
    "status": "ok",
    "freq_check": null
   },
   {
-   "code": "F0900",
-   "name": "富邦特選台灣高股息30ETF證券投資信託基金",
-   "short_name": "富邦特選台灣高股息30ETF基金",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0900",
+   "code": "DST2",
+   "name": "安聯收益成長多重資產證券投資信託基金-B類型(月配息)-人民幣",
+   "short_name": "安聯收益成長多重資產基金-B類型(月配息)-人民幣",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/10/DST2",
    "products": [
     {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
+     "code": "VABC",
+     "name": "人民幣計價真多利變額年金保險",
      "on_sale": false
     },
     {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
+     "code": "VACC",
+     "name": "人民幣計價真有利變額年金保險",
      "on_sale": false
     },
     {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
+     "code": "VBBC",
+     "name": "人民幣計價真多利變額年金保險",
      "on_sale": false
     },
     {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
+     "code": "VBCC",
+     "name": "人民幣計價真有利變額年金保險",
      "on_sale": false
     }
    ],
-   "currency": "TWD",
-   "nav": 17.0,
+   "currency": "CNY",
+   "nav": 7.27,
    "nav_date": "2026-12-04",
-   "risk_level": "RR4",
-   "type": "股票型",
-   "region": "台灣",
-   "company": "富邦投信",
-   "benchmark": "臺灣指數公司特選臺灣上市上櫃高股息30指數",
+   "risk_level": "RR3",
+   "type": "多重資產型",
+   "region": "北美洲",
+   "company": "安聯投信",
+   "benchmark": "道瓊工業",
    "returns": {
-    "ytd": 29.46,
-    "m1": -9.02,
-    "m3": -13.06,
-    "m6": -12.42,
-    "y1": 35.4,
-    "y2": 36.8,
-    "y3": 58.09,
-    "y5": null
+    "ytd": -0.89,
+    "m1": -4.01,
+    "m3": -6.5,
+    "m6": -9.41,
+    "y1": -1.85,
+    "y2": 3.17,
+    "y3": 17.36,
+    "y5": 6.5
    },
-   "std_dev": 34.37,
-   "sharpe": 0.29,
-   "beta": 0.98,
+   "std_dev": 10.13,
+   "sharpe": -0.07,
+   "beta": 0.51,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.125,
-   "dividend_date": "2026-12-16",
+   "dividend_per_unit": 0.053,
+   "dividend_date": "2026-11-27",
    "frequency": "月配",
-   "frequency_source": "依近12個月實際配息次數推算",
+   "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 1.025,
-   "dividend_12m_count": 13,
-   "annual_yield": 0.088235,
-   "annual_yield_12m": 0.060294,
+   "dividend_12m_per_unit": 0.636,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.087483,
+   "annual_yield_12m": 0.087483,
    "status": "ok",
    "freq_check": null
   },
@@ -3699,68 +3761,6 @@
    "freq_check": null
   },
   {
-   "code": "DST2",
-   "name": "安聯收益成長多重資產證券投資信託基金-B類型(月配息)-人民幣",
-   "short_name": "安聯收益成長多重資產基金-B類型(月配息)-人民幣",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/10/DST2",
-   "products": [
-    {
-     "code": "VABC",
-     "name": "人民幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACC",
-     "name": "人民幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBC",
-     "name": "人民幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCC",
-     "name": "人民幣計價真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "CNY",
-   "nav": 7.34,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "多重資產型",
-   "region": "北美洲",
-   "company": "安聯投信",
-   "benchmark": "道瓊工業",
-   "returns": {
-    "ytd": 0.06,
-    "m1": -2.32,
-    "m3": -5.72,
-    "m6": -8.32,
-    "y1": -0.53,
-    "y2": 4.67,
-    "y3": 18.03,
-    "y5": 7.53
-   },
-   "std_dev": 9.42,
-   "sharpe": -0.04,
-   "beta": 0.53,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.053,
-   "dividend_date": "2026-11-27",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.636,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.086649,
-   "annual_yield_12m": 0.086649,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "JFP5",
    "name": "摩根投資基金－多重收益基金 - JPM多重收益(澳幣對沖) - A股(利率入息)",
    "short_name": "摩根投資基金－多重收益基金 - JPM多重收益(澳幣對沖) - A股(利率入息)",
@@ -3844,25 +3844,25 @@
     }
    ],
    "currency": "AUD",
-   "nav": 8.89,
-   "nav_date": "2026-12-03",
+   "nav": 8.88,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "40%彭博美國高收益率2%發行者限制指數(總報酬總額)避險為澳幣/35%摩根士丹利資本國際世界指數(總報酬淨額)避險為澳幣/25%彭博全球信用指數(總報酬總額)避險為澳幣",
    "returns": {
-    "ytd": 4.75,
-    "m1": -0.4,
-    "m3": -2.65,
-    "m6": -1.94,
-    "y1": 5.52,
-    "y2": 13.32,
-    "y3": 28.03,
-    "y5": 16.41
+    "ytd": 4.63,
+    "m1": -1.17,
+    "m3": -3.07,
+    "m6": -1.74,
+    "y1": 5.29,
+    "y2": 13.19,
+    "y3": 27.3,
+    "y5": 16.28
    },
-   "std_dev": 5.64,
-   "sharpe": 0.22,
+   "std_dev": 5.88,
+   "sharpe": 0.2,
    "beta": 0.45,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.064,
@@ -3872,8 +3872,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.728,
    "dividend_12m_count": 12,
-   "annual_yield": 0.086389,
-   "annual_yield_12m": 0.08189,
+   "annual_yield": 0.086486,
+   "annual_yield_12m": 0.081982,
    "status": "ok",
    "freq_check": null
   },
@@ -4064,7 +4064,7 @@
    ],
    "currency": "USD",
    "nav": 7.02,
-   "nav_date": "2026-12-03",
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
@@ -4072,17 +4072,17 @@
    "benchmark": "ICE BofA Global High Yield Index",
    "returns": {
     "ytd": -0.07,
-    "m1": -0.28,
+    "m1": -0.7,
     "m3": -2.71,
-    "m6": -1.78,
+    "m6": -1.92,
     "y1": 0.46,
-    "y2": 5.84,
-    "y3": 18.84,
+    "y2": 5.57,
+    "y3": 18.68,
     "y5": 10.28
    },
-   "std_dev": 3.5,
+   "std_dev": 3.62,
    "sharpe": -0.06,
-   "beta": 0.93,
+   "beta": 0.98,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.050133,
    "dividend_date": "2026-12-01",
@@ -4262,26 +4262,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 4.0814,
-   "nav_date": "2026-12-03",
+   "nav": 4.0741,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "債券型非投資等級債券型",
    "region": "台灣,韓國,大陸,香港,菲律賓,馬來西亞,印尼,泰國,新加坡",
    "company": "野村投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": 0.18,
-    "m1": -1.18,
-    "m3": -2.34,
-    "m6": -1.08,
-    "y1": 1.07,
-    "y2": 2.81,
-    "y3": 25.85,
-    "y5": 11.9
+    "ytd": 0.0,
+    "m1": -1.58,
+    "m3": -2.33,
+    "m6": -1.19,
+    "y1": 0.87,
+    "y2": 2.77,
+    "y3": 25.65,
+    "y5": 11.7
    },
-   "std_dev": 4.1,
-   "sharpe": -0.01,
-   "beta": 0.62,
+   "std_dev": 4.19,
+   "sharpe": -0.02,
+   "beta": 0.79,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.029,
    "dividend_date": "2026-11-06",
@@ -4290,8 +4290,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.322,
    "dividend_12m_count": 11,
-   "annual_yield": 0.085265,
-   "annual_yield_12m": 0.078894,
+   "annual_yield": 0.085418,
+   "annual_yield_12m": 0.079036,
    "status": "ok",
    "freq_check": null
   },
@@ -4407,7 +4407,7 @@
    ],
    "currency": "TWD",
    "nav": 4.49,
-   "nav_date": "2026-12-03",
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "",
@@ -4415,17 +4415,17 @@
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
     "ytd": 0.59,
-    "m1": -0.18,
-    "m3": -1.39,
-    "m6": -0.23,
+    "m1": -0.84,
+    "m3": -1.18,
+    "m6": -0.44,
     "y1": 0.91,
-    "y2": 4.02,
-    "y3": 14.23,
+    "y2": 3.81,
+    "y3": 14.45,
     "y5": 14.33
    },
-   "std_dev": 3.78,
+   "std_dev": 4.19,
    "sharpe": -0.02,
-   "beta": 0.65,
+   "beta": 0.78,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0317,
    "dividend_date": "2026-11-30",
@@ -4436,6 +4436,63 @@
    "dividend_12m_count": 12,
    "annual_yield": 0.084722,
    "annual_yield_12m": 0.085546,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "BRB7",
+   "name": "霸菱成熟及新興市場非投資等級債券基金-G類美元季配息型",
+   "short_name": "霸菱成熟及新興市場非投資等級債券基金-G類美元季配息型",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/42/BRB7",
+   "products": [
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 6.92,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "非投資等級債券",
+   "region": "全球",
+   "company": "霸菱投顧",
+   "benchmark": "ICE BofA Global High Yield Index",
+   "returns": {
+    "ytd": -0.03,
+    "m1": -0.72,
+    "m3": -2.69,
+    "m6": -1.94,
+    "y1": 0.51,
+    "y2": 5.61,
+    "y3": 18.7,
+    "y5": 10.36
+   },
+   "std_dev": 3.66,
+   "sharpe": -0.05,
+   "beta": 0.99,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.1454,
+   "dividend_date": "2026-10-01",
+   "frequency": "季配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 4,
+   "dividend_12m_per_unit": 0.5816,
+   "dividend_12m_count": 4,
+   "annual_yield": 0.084046,
+   "annual_yield_12m": 0.084046,
    "status": "ok",
    "freq_check": null
   },
@@ -4533,26 +4590,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 6.91,
-   "nav_date": "2026-12-03",
+   "nav": 6.92,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "霸菱投顧",
    "benchmark": "ICE BofA Global High Yield Index",
    "returns": {
-    "ytd": -0.17,
-    "m1": -0.29,
-    "m3": -2.83,
-    "m6": -1.95,
-    "y1": 0.36,
-    "y2": 5.73,
-    "y3": 18.69,
-    "y5": 10.2
+    "ytd": -0.03,
+    "m1": -0.72,
+    "m3": -2.69,
+    "m6": -1.94,
+    "y1": 0.51,
+    "y2": 5.61,
+    "y3": 18.7,
+    "y5": 10.36
    },
-   "std_dev": 3.59,
-   "sharpe": -0.06,
-   "beta": 0.94,
+   "std_dev": 3.66,
+   "sharpe": -0.05,
+   "beta": 0.99,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.1454,
    "dividend_date": "2026-10-01",
@@ -4561,65 +4618,8 @@
    "periods_per_year": 4,
    "dividend_12m_per_unit": 0.5816,
    "dividend_12m_count": 4,
-   "annual_yield": 0.084168,
-   "annual_yield_12m": 0.084168,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "BRB7",
-   "name": "霸菱成熟及新興市場非投資等級債券基金-G類美元季配息型",
-   "short_name": "霸菱成熟及新興市場非投資等級債券基金-G類美元季配息型",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/42/BRB7",
-   "products": [
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 6.91,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "非投資等級債券",
-   "region": "全球",
-   "company": "霸菱投顧",
-   "benchmark": "ICE BofA Global High Yield Index",
-   "returns": {
-    "ytd": -0.17,
-    "m1": -0.29,
-    "m3": -2.83,
-    "m6": -1.95,
-    "y1": 0.36,
-    "y2": 5.73,
-    "y3": 18.69,
-    "y5": 10.2
-   },
-   "std_dev": 3.59,
-   "sharpe": -0.06,
-   "beta": 0.94,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.1454,
-   "dividend_date": "2026-10-01",
-   "frequency": "季配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 4,
-   "dividend_12m_per_unit": 0.5816,
-   "dividend_12m_count": 4,
-   "annual_yield": 0.084168,
-   "annual_yield_12m": 0.084168,
+   "annual_yield": 0.084046,
+   "annual_yield_12m": 0.084046,
    "status": "ok",
    "freq_check": null
   },
@@ -5199,6 +5199,88 @@
    "freq_check": null
   },
   {
+   "code": "JFB4",
+   "name": "摩根基金－新興市場本地貨幣債券基金 - JPM 新興市場本地貨幣債券(美元)－ A股(每月派息)",
+   "short_name": "摩根基金－新興市場本地貨幣債券基金 - JPM 新興市場本地貨幣債券(美元)－ A股(每月派息)",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/39/JFB4",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 5.82,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "債券型",
+   "region": "新興市場",
+   "company": "摩根投信",
+   "benchmark": "摩根政府債券指數-新興市場全球多元化指數(總報酬總額)",
+   "returns": {
+    "ytd": -2.6,
+    "m1": -2.35,
+    "m3": -5.79,
+    "m6": -3.31,
+    "y1": -1.97,
+    "y2": 14.13,
+    "y3": 14.79,
+    "y5": 16.37
+   },
+   "std_dev": 7.17,
+   "sharpe": -0.12,
+   "beta": 0.65,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.04,
+   "dividend_date": "2026-11-10",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.47,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.082474,
+   "annual_yield_12m": 0.080756,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "DSB12",
    "name": "安聯美國收益基金-AMg穩定月收總收益類股(美元)",
    "short_name": "安聯美國收益基金-AMg穩定月收總收益類股(美元)",
@@ -5281,12 +5363,47 @@
    "freq_check": null
   },
   {
-   "code": "JFB4",
-   "name": "摩根基金－新興市場本地貨幣債券基金 - JPM 新興市場本地貨幣債券(美元)－ A股(每月派息)",
-   "short_name": "摩根基金－新興市場本地貨幣債券基金 - JPM 新興市場本地貨幣債券(美元)－ A股(每月派息)",
+   "code": "NGE8",
+   "name": "高盛基金III - 高盛美國高股息基金X股美元(月配息)",
+   "short_name": "高盛基金III - 高盛美國高股息基金X股美元(月配息)",
    "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/39/JFB4",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/32/NGE8",
    "products": [
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
     {
      "code": "VABF",
      "name": "外幣計價真多利變額年金保險",
@@ -5329,118 +5446,36 @@
     }
    ],
    "currency": "USD",
-   "nav": 5.85,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "債券型",
-   "region": "新興市場",
-   "company": "摩根投信",
-   "benchmark": "摩根政府債券指數-新興市場全球多元化指數(總報酬總額)",
-   "returns": {
-    "ytd": -2.1,
-    "m1": -1.52,
-    "m3": -5.15,
-    "m6": -2.82,
-    "y1": -1.16,
-    "y2": 14.72,
-    "y3": 15.75,
-    "y5": 16.97
-   },
-   "std_dev": 6.74,
-   "sharpe": -0.09,
-   "beta": 0.55,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.04,
-   "dividend_date": "2026-11-10",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.47,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.082051,
-   "annual_yield_12m": 0.080342,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "DSP11",
-   "name": "安聯全球收益成長基金-AMg穩定月收總收益類股(美元)",
-   "short_name": "安聯全球收益成長基金-AMg穩定月收總收益類股(美元)",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/25/DSP11",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    }
-   ],
-   "currency": "USD",
-   "nav": 8.5971,
+   "nav": 505.99,
    "nav_date": "2026-12-04",
-   "risk_level": "RR3",
-   "type": "平衡型",
-   "region": "全球",
-   "company": "安聯投信",
-   "benchmark": "道瓊全球指數",
+   "risk_level": "RR4",
+   "type": "股票型",
+   "region": "北美",
+   "company": "野村投信",
+   "benchmark": "S&P 500 (NR)",
    "returns": {
-    "ytd": 0.03,
-    "m1": -2.81,
-    "m3": -4.81,
-    "m6": -4.98,
-    "y1": 0.54,
-    "y2": 11.24,
-    "y3": 27.35,
-    "y5": 18.75
+    "ytd": 4.88,
+    "m1": -5.2,
+    "m3": -3.29,
+    "m6": -2.62,
+    "y1": 3.88,
+    "y2": 9.08,
+    "y3": 38.01,
+    "y5": 56.03
    },
-   "std_dev": 7.38,
-   "sharpe": -0.02,
-   "beta": 0.58,
+   "std_dev": 12.63,
+   "sharpe": 0.08,
+   "beta": 0.17,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.05778,
-   "dividend_date": "2026-11-16",
+   "dividend_per_unit": 3.43,
+   "dividend_date": "2026-12-02",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.65556,
+   "dividend_12m_per_unit": 20.3,
    "dividend_12m_count": 12,
-   "annual_yield": 0.08065,
-   "annual_yield_12m": 0.076254,
+   "annual_yield": 0.081345,
+   "annual_yield_12m": 0.040119,
    "status": "ok",
    "freq_check": null
   },
@@ -5548,26 +5583,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 8.19,
-   "nav_date": "2026-12-03",
+   "nav": 8.18,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "40%彭博美國高收益率2%發行者限制指數(總報酬總額)避險為美元/35%摩根士丹利資本國際世界指數(總報酬淨額)避險為美元/25%彭博全球信用指數(總報酬總額)避險為美元",
    "returns": {
-    "ytd": 4.69,
-    "m1": -0.43,
-    "m3": -2.82,
-    "m6": -2.18,
-    "y1": 5.37,
-    "y2": 14.19,
-    "y3": 30.68,
-    "y5": 22.86
+    "ytd": 4.56,
+    "m1": -1.26,
+    "m3": -3.17,
+    "m6": -1.96,
+    "y1": 5.24,
+    "y2": 14.05,
+    "y3": 30.02,
+    "y5": 22.71
    },
-   "std_dev": 5.81,
-   "sharpe": 0.21,
-   "beta": 0.47,
+   "std_dev": 6.05,
+   "sharpe": 0.19,
+   "beta": 0.46,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.055,
    "dividend_date": "2026-11-10",
@@ -5576,18 +5611,23 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.635,
    "dividend_12m_count": 12,
-   "annual_yield": 0.080586,
-   "annual_yield_12m": 0.077534,
+   "annual_yield": 0.080685,
+   "annual_yield_12m": 0.077628,
    "status": "ok",
    "freq_check": null
   },
   {
-   "code": "NGE8",
-   "name": "高盛基金III - 高盛美國高股息基金X股美元(月配息)",
-   "short_name": "高盛基金III - 高盛美國高股息基金X股美元(月配息)",
+   "code": "DSP11",
+   "name": "安聯全球收益成長基金-AMg穩定月收總收益類股(美元)",
+   "short_name": "安聯全球收益成長基金-AMg穩定月收總收益類股(美元)",
    "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/32/NGE8",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/25/DSP11",
    "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
     {
      "code": "VCAT",
      "name": "真好利變額年金保險",
@@ -5622,7 +5662,49 @@
      "code": "VCDT",
      "name": "真福利變額年金保險",
      "on_sale": true
-    },
+    }
+   ],
+   "currency": "USD",
+   "nav": 8.5971,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "平衡型",
+   "region": "全球",
+   "company": "安聯投信",
+   "benchmark": "道瓊全球指數",
+   "returns": {
+    "ytd": 0.03,
+    "m1": -2.81,
+    "m3": -4.81,
+    "m6": -4.98,
+    "y1": 0.54,
+    "y2": 11.24,
+    "y3": 27.35,
+    "y5": 18.75
+   },
+   "std_dev": 7.38,
+   "sharpe": -0.02,
+   "beta": 0.58,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.05778,
+   "dividend_date": "2026-11-16",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.65556,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.08065,
+   "annual_yield_12m": 0.076254,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "ABB8",
+   "name": "安本基金-前緣市場債券基金A月配息美元",
+   "short_name": "安本基金-前緣市場債券基金A月配息美元",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/26/ABB8",
+   "products": [
     {
      "code": "VABF",
      "name": "外幣計價真多利變額年金保險",
@@ -5665,36 +5747,36 @@
     }
    ],
    "currency": "USD",
-   "nav": 511.52,
-   "nav_date": "2026-12-03",
+   "nav": 8.8506,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
-   "type": "股票型",
-   "region": "北美",
-   "company": "野村投信",
-   "benchmark": "S&P 500 (NR)",
+   "type": "債券型",
+   "region": "新興市場",
+   "company": "宏利投信",
+   "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unh",
    "returns": {
-    "ytd": 6.02,
-    "m1": -2.67,
-    "m3": -2.5,
-    "m6": -0.82,
-    "y1": 4.84,
-    "y2": 11.32,
-    "y3": 38.98,
-    "y5": 57.74
+    "ytd": 4.06,
+    "m1": -2.25,
+    "m3": -5.46,
+    "m6": -2.77,
+    "y1": 5.33,
+    "y2": 24.13,
+    "y3": 47.12,
+    "y5": 41.99
    },
-   "std_dev": 10.64,
-   "sharpe": 0.11,
-   "beta": 0.18,
+   "std_dev": 7.88,
+   "sharpe": 0.16,
+   "beta": 0.16,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 3.43,
-   "dividend_date": "2026-12-02",
+   "dividend_per_unit": 0.058453,
+   "dividend_date": "2026-12-01",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 20.3,
+   "dividend_12m_per_unit": 0.735442,
    "dividend_12m_count": 12,
-   "annual_yield": 0.080466,
-   "annual_yield_12m": 0.039686,
+   "annual_yield": 0.079253,
+   "annual_yield_12m": 0.083095,
    "status": "ok",
    "freq_check": null
   },
@@ -5782,26 +5864,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 83.14,
-   "nav_date": "2026-12-03",
+   "nav": 83.38,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "債券型",
    "region": "全球",
    "company": "野村投信",
    "benchmark": "Bloomberg Barclays US Aggregate Corporate",
    "returns": {
-    "ytd": -2.89,
-    "m1": -0.31,
-    "m3": -1.52,
-    "m6": -2.59,
-    "y1": -2.97,
-    "y2": 2.28,
-    "y3": 9.08,
-    "y5": -6.2
+    "ytd": -2.61,
+    "m1": -0.64,
+    "m3": -1.2,
+    "m6": -2.43,
+    "y1": -2.5,
+    "y2": 2.19,
+    "y3": 9.97,
+    "y5": -5.93
    },
-   "std_dev": 4.33,
-   "sharpe": -0.28,
-   "beta": 1.1,
+   "std_dev": 4.68,
+   "sharpe": -0.23,
+   "beta": 1.13,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.55,
    "dividend_date": "2026-12-02",
@@ -5810,90 +5892,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 6.6,
    "dividend_12m_count": 12,
-   "annual_yield": 0.079384,
-   "annual_yield_12m": 0.079384,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "ABB8",
-   "name": "安本基金-前緣市場債券基金A月配息美元",
-   "short_name": "安本基金-前緣市場債券基金A月配息美元",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/26/ABB8",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 8.8506,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR4",
-   "type": "債券型",
-   "region": "新興市場",
-   "company": "宏利投信",
-   "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unh",
-   "returns": {
-    "ytd": 4.06,
-    "m1": -2.25,
-    "m3": -5.46,
-    "m6": -2.77,
-    "y1": 5.33,
-    "y2": 24.13,
-    "y3": 47.12,
-    "y5": 41.99
-   },
-   "std_dev": 7.88,
-   "sharpe": 0.16,
-   "beta": 0.16,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.058453,
-   "dividend_date": "2026-12-01",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.735442,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.079253,
-   "annual_yield_12m": 0.083095,
+   "annual_yield": 0.079156,
+   "annual_yield_12m": 0.079156,
    "status": "ok",
    "freq_check": null
   },
@@ -6110,26 +6110,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 81.01,
-   "nav_date": "2026-12-02",
+   "nav": 81.04,
+   "nav_date": "2026-12-03",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "瑞銀投信",
    "benchmark": "ICE BofA EUR High Yield 3% Constrained Index",
    "returns": {
-    "ytd": 0.89,
-    "m1": 0.89,
-    "m3": -1.5,
-    "m6": -0.91,
-    "y1": 1.39,
-    "y2": 9.7,
-    "y3": 23.44,
-    "y5": 28.54
+    "ytd": 0.92,
+    "m1": 0.84,
+    "m3": -1.47,
+    "m6": -0.84,
+    "y1": 1.36,
+    "y2": 9.97,
+    "y3": 23.48,
+    "y5": 28.44
    },
-   "std_dev": 3.86,
-   "sharpe": 0.02,
-   "beta": 0.86,
+   "std_dev": 3.72,
+   "sharpe": 0.01,
+   "beta": 0.81,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.5313,
    "dividend_date": "2026-11-16",
@@ -6138,8 +6138,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 6.6819,
    "dividend_12m_count": 12,
-   "annual_yield": 0.078701,
-   "annual_yield_12m": 0.082482,
+   "annual_yield": 0.078672,
+   "annual_yield_12m": 0.082452,
    "status": "ok",
    "freq_check": null
   },
@@ -6227,26 +6227,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 7.2546,
-   "nav_date": "2026-12-03",
+   "nav": 7.2695,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "債券型海外債券投資等級",
    "region": "全球",
    "company": "野村投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
-    "ytd": -3.43,
-    "m1": -0.22,
-    "m3": -1.76,
-    "m6": -2.89,
-    "y1": -3.47,
-    "y2": 1.59,
-    "y3": 10.1,
-    "y5": -3.81
+    "ytd": -3.23,
+    "m1": -0.55,
+    "m3": -1.55,
+    "m6": -2.77,
+    "y1": -3.11,
+    "y2": 1.52,
+    "y3": 10.38,
+    "y5": -3.61
    },
-   "std_dev": 4.41,
-   "sharpe": -0.3,
-   "beta": 1.08,
+   "std_dev": 4.76,
+   "sharpe": -0.26,
+   "beta": 1.11,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0475,
    "dividend_date": "2026-11-06",
@@ -6255,8 +6255,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.5225,
    "dividend_12m_count": 11,
-   "annual_yield": 0.078571,
-   "annual_yield_12m": 0.072023,
+   "annual_yield": 0.07841,
+   "annual_yield_12m": 0.071876,
    "status": "ok",
    "freq_check": null
   },
@@ -6290,7 +6290,7 @@
    ],
    "currency": "CNY",
    "nav": 6.75,
-   "nav_date": "2026-12-03",
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "",
@@ -6298,17 +6298,17 @@
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
     "ytd": -3.12,
-    "m1": -0.53,
+    "m1": -1.11,
     "m3": -3.08,
     "m6": -3.32,
     "y1": -2.96,
-    "y2": 0.42,
+    "y2": 0.29,
     "y3": 8.43,
     "y5": 2.25
    },
-   "std_dev": 3.47,
-   "sharpe": -0.35,
-   "beta": 0.56,
+   "std_dev": 3.75,
+   "sharpe": -0.32,
+   "beta": 0.63,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0439,
    "dividend_date": "2026-11-30",
@@ -6559,6 +6559,88 @@
    "freq_check": null
   },
   {
+   "code": "MLB8",
+   "name": "貝萊德環球非投資等級債券基金 A6 美元(穩定配息) ",
+   "short_name": "貝萊德環球非投資等級債券基金 A6 美元(穩定配息)",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/27/MLB8",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 5.59,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "非投資等級債券",
+   "region": "全球",
+   "company": "貝萊德投信",
+   "benchmark": "美銀美林環球高收益限制美元避險指數",
+   "returns": {
+    "ytd": -0.39,
+    "m1": -0.61,
+    "m3": -2.63,
+    "m6": -1.86,
+    "y1": 0.2,
+    "y2": 7.19,
+    "y3": 19.96,
+    "y5": 15.14
+   },
+   "std_dev": 3.82,
+   "sharpe": -0.07,
+   "beta": 1.03,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.0355,
+   "dividend_date": "2026-11-30",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.426,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.076208,
+   "annual_yield_12m": 0.076208,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "SCE17",
    "name": "施羅德環球基金系列 - 環球股息基金(澳幣避險)A-月配固定(C)",
    "short_name": "施羅德環球基金系列 - 環球股息基金(澳幣避險)A-月配固定(C)",
@@ -6642,26 +6724,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 7.543,
-   "nav_date": "2026-12-03",
+   "nav": 7.6052,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "股票型",
    "region": "全球",
    "company": "施羅德投信",
    "benchmark": "MSCI World (Net TR) Index；MSCI World Value (Net TR) Index",
    "returns": {
-    "ytd": 14.21,
-    "m1": -1.82,
-    "m3": -3.52,
-    "m6": 4.97,
-    "y1": 16.82,
-    "y2": 35.55,
-    "y3": 46.06,
-    "y5": 48.46
+    "ytd": 15.15,
+    "m1": -2.22,
+    "m3": -2.38,
+    "m6": 5.68,
+    "y1": 17.2,
+    "y2": 37.65,
+    "y3": 46.89,
+    "y5": 49.68
    },
-   "std_dev": 12.27,
-   "sharpe": 0.36,
-   "beta": 0.48,
+   "std_dev": 12.86,
+   "sharpe": 0.35,
+   "beta": 0.61,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.048124,
    "dividend_date": "2026-11-19",
@@ -6670,90 +6752,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.549881,
    "dividend_12m_count": 12,
-   "annual_yield": 0.076559,
-   "annual_yield_12m": 0.0729,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "MLB8",
-   "name": "貝萊德環球非投資等級債券基金 A6 美元(穩定配息) ",
-   "short_name": "貝萊德環球非投資等級債券基金 A6 美元(穩定配息)",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/27/MLB8",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 5.59,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR3",
-   "type": "非投資等級債券",
-   "region": "全球",
-   "company": "貝萊德投信",
-   "benchmark": "美銀美林環球高收益限制美元避險指數",
-   "returns": {
-    "ytd": -0.39,
-    "m1": -0.61,
-    "m3": -2.63,
-    "m6": -1.86,
-    "y1": 0.2,
-    "y2": 7.19,
-    "y3": 19.96,
-    "y5": 15.14
-   },
-   "std_dev": 3.82,
-   "sharpe": -0.07,
-   "beta": 1.03,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0355,
-   "dividend_date": "2026-11-30",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.426,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.076208,
-   "annual_yield_12m": 0.076208,
+   "annual_yield": 0.075933,
+   "annual_yield_12m": 0.072303,
    "status": "ok",
    "freq_check": null
   },
@@ -6806,36 +6806,36 @@
     }
    ],
    "currency": "USD",
-   "nav": 3.915,
-   "nav_date": "2026-12-03",
+   "nav": 3.913,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "債券型非投資等級債券型",
    "region": "亞洲地區",
    "company": "富達投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": 1.62,
-    "m1": -0.18,
-    "m3": -2.65,
-    "m6": -0.61,
-    "y1": 2.19,
-    "y2": 10.23,
-    "y3": 23.46,
-    "y5": -15.05
+    "ytd": 2.21,
+    "m1": -0.44,
+    "m3": -2.13,
+    "m6": -0.09,
+    "y1": 2.7,
+    "y2": 10.18,
+    "y3": 24.98,
+    "y5": -14.57
    },
-   "std_dev": 3.87,
-   "sharpe": 0.08,
+   "std_dev": 3.69,
+   "sharpe": 0.12,
    "beta": 0.85,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0248,
-   "dividend_date": "2026-11-03",
+   "dividend_per_unit": 0.0246,
+   "dividend_date": "2026-12-02",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.2808,
-   "dividend_12m_count": 11,
-   "annual_yield": 0.076015,
-   "annual_yield_12m": 0.071724,
+   "dividend_12m_per_unit": 0.3054,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.075441,
+   "annual_yield_12m": 0.078048,
    "status": "ok",
    "freq_check": null
   },
@@ -6868,26 +6868,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 5.24,
-   "nav_date": "2026-12-03",
+   "nav": 5.25,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "摩根投信",
    "benchmark": "摩根新興市場全球多元債券指數(總報酬總額)避險為澳幣",
    "returns": {
-    "ytd": -1.84,
+    "ytd": -1.66,
     "m1": -1.82,
-    "m3": -4.86,
-    "m6": -4.27,
-    "y1": -1.2,
-    "y2": 9.52,
-    "y3": 22.72,
-    "y5": -0.14
+    "m3": -4.68,
+    "m6": -4.25,
+    "y1": -1.18,
+    "y2": 9.73,
+    "y3": 22.23,
+    "y5": 0.05
    },
-   "std_dev": 6.91,
+   "std_dev": 7.16,
    "sharpe": -0.09,
-   "beta": 1.32,
+   "beta": 1.23,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.033,
    "dividend_date": "2026-11-10",
@@ -6896,8 +6896,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.373,
    "dividend_12m_count": 12,
-   "annual_yield": 0.075573,
-   "annual_yield_12m": 0.071183,
+   "annual_yield": 0.075429,
+   "annual_yield_12m": 0.071048,
    "status": "ok",
    "freq_check": null
   },
@@ -6992,26 +6992,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 5.9468,
-   "nav_date": "2026-12-03",
+   "nav": 5.949,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "全球",
    "company": "瀚亞投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": 0.88,
-    "m1": 0.04,
-    "m3": -0.66,
-    "m6": 0.27,
-    "y1": 1.44,
-    "y2": 2.46,
-    "y3": 13.48,
-    "y5": 13.71
+    "ytd": 0.92,
+    "m1": -0.54,
+    "m3": -0.41,
+    "m6": 0.26,
+    "y1": 1.5,
+    "y2": 2.59,
+    "y3": 13.6,
+    "y5": 13.75
    },
-   "std_dev": 3.28,
-   "sharpe": 0.02,
-   "beta": 0.55,
+   "std_dev": 3.77,
+   "sharpe": 0.03,
+   "beta": 0.7,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.037,
    "dividend_date": "2026-12-01",
@@ -7020,8 +7020,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.444,
    "dividend_12m_count": 12,
-   "annual_yield": 0.074662,
-   "annual_yield_12m": 0.074662,
+   "annual_yield": 0.074634,
+   "annual_yield_12m": 0.074634,
    "status": "ok",
    "freq_check": null
   },
@@ -7328,26 +7328,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 10.99,
-   "nav_date": "2026-12-03",
+   "nav": 10.9,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "美國",
    "company": "野村投信",
    "benchmark": "平衡指數，由60% S&P 500 指數/40%彭博美國綜合債券指數(Bloomberg US Aggregate Bond)所組成",
    "returns": {
-    "ytd": 0.63,
-    "m1": -2.17,
-    "m3": -3.83,
-    "m6": -2.0,
-    "y1": 0.6,
-    "y2": 11.31,
-    "y3": 33.96,
+    "ytd": -0.2,
+    "m1": -4.16,
+    "m3": -4.45,
+    "m6": -3.14,
+    "y1": -0.14,
+    "y2": 9.72,
+    "y3": 33.53,
     "y5": null
    },
-   "std_dev": 7.9,
-   "sharpe": -0.01,
-   "beta": 0.59,
+   "std_dev": 9.13,
+   "sharpe": -0.03,
+   "beta": 0.6,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0663,
    "dividend_date": "2026-11-13",
@@ -7356,8 +7356,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.7956,
    "dividend_12m_count": 12,
-   "annual_yield": 0.072393,
-   "annual_yield_12m": 0.072393,
+   "annual_yield": 0.072991,
+   "annual_yield_12m": 0.072991,
    "status": "ok",
    "freq_check": null
   },
@@ -7390,26 +7390,26 @@
     }
    ],
    "currency": "NZD",
-   "nav": 9.82,
-   "nav_date": "2026-12-03",
+   "nav": 9.83,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "霸菱投顧",
    "benchmark": "ICE BofA Global High Yield Index",
    "returns": {
-    "ytd": -1.31,
-    "m1": -0.42,
-    "m3": -3.04,
-    "m6": -2.57,
-    "y1": -0.94,
-    "y2": 2.99,
+    "ytd": -1.21,
+    "m1": -0.81,
+    "m3": -2.94,
+    "m6": -2.48,
+    "y1": -0.84,
+    "y2": 3.01,
     "y3": 15.52,
-    "y5": 6.64
+    "y5": 6.75
    },
-   "std_dev": 3.45,
-   "sharpe": -0.18,
-   "beta": 0.91,
+   "std_dev": 3.57,
+   "sharpe": -0.16,
+   "beta": 0.97,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.058724,
    "dividend_date": "2026-12-01",
@@ -7418,8 +7418,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.713272,
    "dividend_12m_count": 12,
-   "annual_yield": 0.07176,
-   "annual_yield_12m": 0.072635,
+   "annual_yield": 0.071687,
+   "annual_yield_12m": 0.072561,
    "status": "ok",
    "freq_check": null
   },
@@ -7472,26 +7472,26 @@
     }
    ],
    "currency": "AUD",
-   "nav": 6.78,
-   "nav_date": "2026-12-03",
+   "nav": 6.79,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "ICE美銀美國高收益限制指數(總報酬總額)避險為澳幣",
    "returns": {
-    "ytd": 0.03,
+    "ytd": 0.18,
     "m1": -0.73,
-    "m3": -2.24,
-    "m6": -1.5,
-    "y1": 0.52,
-    "y2": 7.35,
-    "y3": 20.07,
-    "y5": 13.0
+    "m3": -2.1,
+    "m6": -1.35,
+    "y1": 0.67,
+    "y2": 7.21,
+    "y3": 19.89,
+    "y5": 13.17
    },
-   "std_dev": 2.96,
-   "sharpe": -0.06,
-   "beta": 0.77,
+   "std_dev": 3.15,
+   "sharpe": -0.05,
+   "beta": 0.85,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.04,
    "dividend_date": "2026-11-10",
@@ -7500,8 +7500,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.472,
    "dividend_12m_count": 12,
-   "annual_yield": 0.070796,
-   "annual_yield_12m": 0.069617,
+   "annual_yield": 0.070692,
+   "annual_yield_12m": 0.069514,
    "status": "ok",
    "freq_check": null
   },
@@ -7589,26 +7589,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 4.7913,
-   "nav_date": "2026-12-03",
+   "nav": 4.8307,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "股票型",
    "region": "全球",
    "company": "施羅德投信",
    "benchmark": "MSCI World (Net TR) Index；MSCI World Value (Net TR) Index",
    "returns": {
-    "ytd": 14.43,
-    "m1": -1.78,
-    "m3": -3.51,
-    "m6": 4.87,
-    "y1": 17.05,
-    "y2": 38.15,
-    "y3": 51.26,
-    "y5": 60.89
+    "ytd": 15.37,
+    "m1": -2.18,
+    "m3": -2.38,
+    "m6": 5.58,
+    "y1": 17.42,
+    "y2": 40.28,
+    "y3": 52.11,
+    "y5": 62.22
    },
-   "std_dev": 12.23,
-   "sharpe": 0.36,
-   "beta": 0.49,
+   "std_dev": 12.81,
+   "sharpe": 0.35,
+   "beta": 0.61,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.028173,
    "dividend_date": "2026-11-19",
@@ -7617,8 +7617,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.332523,
    "dividend_12m_count": 12,
-   "annual_yield": 0.07056,
-   "annual_yield_12m": 0.069401,
+   "annual_yield": 0.069985,
+   "annual_yield_12m": 0.068835,
    "status": "ok",
    "freq_check": null
   },
@@ -7671,26 +7671,26 @@
     }
    ],
    "currency": "EUR",
-   "nav": 5.15,
-   "nav_date": "2026-12-03",
+   "nav": 5.16,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "摩根投信",
    "benchmark": "摩根新興市場全球多元債券指數(總報酬總額)避險為歐元",
    "returns": {
-    "ytd": -3.71,
-    "m1": -1.91,
-    "m3": -5.43,
-    "m6": -5.34,
-    "y1": -3.21,
-    "y2": 5.65,
-    "y3": 18.04,
-    "y5": -5.64
+    "ytd": -3.52,
+    "m1": -2.09,
+    "m3": -5.24,
+    "m6": -5.33,
+    "y1": -3.02,
+    "y2": 6.04,
+    "y3": 17.6,
+    "y5": -5.46
    },
-   "std_dev": 6.99,
-   "sharpe": -0.18,
-   "beta": 1.36,
+   "std_dev": 7.27,
+   "sharpe": -0.16,
+   "beta": 1.26,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.03,
    "dividend_date": "2026-11-10",
@@ -7699,8 +7699,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.352,
    "dividend_12m_count": 12,
-   "annual_yield": 0.069903,
-   "annual_yield_12m": 0.06835,
+   "annual_yield": 0.069767,
+   "annual_yield_12m": 0.068217,
    "status": "ok",
    "freq_check": null
   },
@@ -8166,26 +8166,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 9.3,
-   "nav_date": "2026-12-03",
+   "nav": 9.32,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "摩根投信",
    "benchmark": "摩根新興市場全球多元債券指數(總報酬總額)",
    "returns": {
-    "ytd": -1.92,
-    "m1": -1.77,
-    "m3": -4.84,
-    "m6": -4.45,
-    "y1": -1.22,
-    "y2": 10.26,
-    "y3": 25.42,
-    "y5": 6.07
+    "ytd": -1.71,
+    "m1": -1.76,
+    "m3": -4.64,
+    "m6": -4.34,
+    "y1": -1.11,
+    "y2": 10.62,
+    "y3": 24.99,
+    "y5": 6.3
    },
-   "std_dev": 6.87,
+   "std_dev": 7.12,
    "sharpe": -0.09,
-   "beta": 1.32,
+   "beta": 1.22,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.053,
    "dividend_date": "2026-11-10",
@@ -8194,8 +8194,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.626,
    "dividend_12m_count": 12,
-   "annual_yield": 0.068387,
-   "annual_yield_12m": 0.067312,
+   "annual_yield": 0.06824,
+   "annual_yield_12m": 0.067167,
    "status": "ok",
    "freq_check": null
   },
@@ -8487,26 +8487,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 4.1388,
-   "nav_date": "2026-12-03",
+   "nav": 4.1414,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "債券型非投資等級債券型",
    "region": "亞洲地區",
    "company": "摩根投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -1.71,
-    "m1": -0.35,
-    "m3": -2.78,
-    "m6": -1.83,
-    "y1": -0.73,
-    "y2": -0.91,
-    "y3": 6.37,
-    "y5": -11.73
+    "ytd": -1.65,
+    "m1": -0.72,
+    "m3": -2.67,
+    "m6": -1.76,
+    "y1": -0.71,
+    "y2": -0.78,
+    "y3": 6.49,
+    "y5": -11.68
    },
-   "std_dev": 3.09,
-   "sharpe": -0.18,
-   "beta": 0.64,
+   "std_dev": 2.88,
+   "sharpe": -0.19,
+   "beta": 0.66,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.023,
    "dividend_date": "2026-11-09",
@@ -8515,49 +8515,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.291,
    "dividend_12m_count": 12,
-   "annual_yield": 0.066686,
-   "annual_yield_12m": 0.07031,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "JF01",
-   "name": "摩根國際債券基金",
-   "short_name": "摩根國際債券基金",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/39/JF01",
-   "products": [],
-   "currency": "USD",
-   "nav": 17.01,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR2",
-   "type": "債券型",
-   "region": "全球",
-   "company": "摩根投信",
-   "benchmark": "摩根全球政府債券總回報指數",
-   "returns": {
-    "ytd": -0.35,
-    "m1": 0.29,
-    "m3": 0.09,
-    "m6": -0.37,
-    "y1": -0.3,
-    "y2": 2.96,
-    "y3": 10.02,
-    "y5": -0.21
-   },
-   "std_dev": 3.17,
-   "sharpe": -0.13,
-   "beta": 0.68,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.5654,
-   "dividend_date": "2026-09-30",
-   "frequency": "半年配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 2,
-   "dividend_12m_per_unit": 1.1397,
-   "dividend_12m_count": 2,
-   "annual_yield": 0.066479,
-   "annual_yield_12m": 0.067002,
+   "annual_yield": 0.066644,
+   "annual_yield_12m": 0.070266,
    "status": "ok",
    "freq_check": null
   },
@@ -8679,6 +8638,47 @@
    "freq_check": null
   },
   {
+   "code": "JF01",
+   "name": "摩根國際債券基金",
+   "short_name": "摩根國際債券基金",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/39/JF01",
+   "products": [],
+   "currency": "USD",
+   "nav": 17.06,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR2",
+   "type": "債券型",
+   "region": "全球",
+   "company": "摩根投信",
+   "benchmark": "摩根全球政府債券總回報指數",
+   "returns": {
+    "ytd": -0.06,
+    "m1": 0.29,
+    "m3": 0.27,
+    "m6": -0.08,
+    "y1": 0.05,
+    "y2": 3.21,
+    "y3": 10.22,
+    "y5": 0.08
+   },
+   "std_dev": 3.47,
+   "sharpe": -0.09,
+   "beta": 0.74,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.5654,
+   "dividend_date": "2026-09-30",
+   "frequency": "半年配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 2,
+   "dividend_12m_per_unit": 1.1397,
+   "dividend_12m_count": 2,
+   "annual_yield": 0.066284,
+   "annual_yield_12m": 0.066805,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "ACB13",
    "name": "聯博-全球非投資等級債券基金AT股紐幣避險",
    "short_name": "聯博-全球非投資等級債券基金AT股紐幣避險",
@@ -8769,26 +8769,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 4.8097,
-   "nav_date": "2026-12-03",
+   "nav": 4.814,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "全球",
    "company": "大都會投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -0.61,
-    "m1": -0.77,
-    "m3": -2.08,
-    "m6": -1.18,
-    "y1": -0.01,
-    "y2": 1.26,
-    "y3": 11.76,
-    "y5": 9.0
+    "ytd": -0.52,
+    "m1": -1.24,
+    "m3": -1.73,
+    "m6": -1.16,
+    "y1": 0.13,
+    "y2": 1.4,
+    "y3": 11.84,
+    "y5": 9.1
    },
-   "std_dev": 4.45,
-   "sharpe": -0.07,
-   "beta": 0.86,
+   "std_dev": 4.87,
+   "sharpe": -0.06,
+   "beta": 1.01,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0265,
    "dividend_date": "2026-12-01",
@@ -8797,8 +8797,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.318,
    "dividend_12m_count": 12,
-   "annual_yield": 0.066116,
-   "annual_yield_12m": 0.066116,
+   "annual_yield": 0.066057,
+   "annual_yield_12m": 0.066057,
    "status": "ok",
    "freq_check": null
   },
@@ -8851,26 +8851,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 0.5296,
-   "nav_date": "2026-12-03",
+   "nav": 0.5299,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "債券型非投資等級債券型",
    "region": "台灣,大陸,香港",
    "company": "富邦投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -5.74,
-    "m1": -1.96,
-    "m3": -5.5,
-    "m6": -5.83,
-    "y1": -5.36,
-    "y2": -0.44,
+    "ytd": -5.69,
+    "m1": -2.02,
+    "m3": -5.43,
+    "m6": -5.74,
+    "y1": -5.37,
+    "y2": -0.38,
     "y3": 16.83,
-    "y5": -21.21
+    "y5": -21.16
    },
-   "std_dev": 4.11,
-   "sharpe": -0.47,
-   "beta": 0.81,
+   "std_dev": 3.94,
+   "sharpe": -0.49,
+   "beta": 0.83,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0029,
    "dividend_date": "2026-11-10",
@@ -8879,8 +8879,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.0359,
    "dividend_12m_count": 12,
-   "annual_yield": 0.06571,
-   "annual_yield_12m": 0.067787,
+   "annual_yield": 0.065673,
+   "annual_yield_12m": 0.067749,
    "status": "ok",
    "freq_check": null
   },
@@ -8913,26 +8913,26 @@
     }
    ],
    "currency": "CNY",
-   "nav": 3.3002,
-   "nav_date": "2026-12-03",
+   "nav": 3.3013,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "債券型非投資等級債券型",
    "region": "台灣,大陸,香港",
    "company": "富邦投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -6.92,
-    "m1": -2.01,
-    "m3": -5.67,
-    "m6": -6.25,
-    "y1": -6.89,
-    "y2": -4.22,
-    "y3": 10.46,
-    "y5": -22.02
+    "ytd": -6.89,
+    "m1": -2.09,
+    "m3": -5.63,
+    "m6": -6.18,
+    "y1": -6.96,
+    "y2": -4.21,
+    "y3": 10.37,
+    "y5": -21.99
    },
-   "std_dev": 3.94,
-   "sharpe": -0.61,
-   "beta": 0.77,
+   "std_dev": 3.75,
+   "sharpe": -0.64,
+   "beta": 0.78,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.018,
    "dividend_date": "2026-11-10",
@@ -8941,8 +8941,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.227,
    "dividend_12m_count": 12,
-   "annual_yield": 0.065451,
-   "annual_yield_12m": 0.068784,
+   "annual_yield": 0.065429,
+   "annual_yield_12m": 0.068761,
    "status": "ok",
    "freq_check": null
   },
@@ -9030,26 +9030,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 81.1941,
-   "nav_date": "2026-12-03",
+   "nav": 81.2179,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "債券型",
    "region": "全球",
    "company": "施羅德投信",
    "benchmark": "Bloomberg Multiverse ex Treasury A+ to B- USD Hedged Index；Bloomberg Global Aggregate Corporate USD Index；Bloomberg Global High Yield USD Index；JP Morgan EMBI Global Total Return Index",
    "returns": {
-    "ytd": -1.43,
-    "m1": -0.36,
+    "ytd": -1.41,
+    "m1": -0.39,
     "m3": -1.95,
-    "m6": -2.06,
-    "y1": -1.18,
-    "y2": 6.03,
-    "y3": 16.92,
-    "y5": 9.01
+    "m6": -2.01,
+    "y1": -1.12,
+    "y2": 6.26,
+    "y3": 16.42,
+    "y5": 9.04
    },
-   "std_dev": 3.32,
-   "sharpe": -0.21,
-   "beta": 0.71,
+   "std_dev": 3.37,
+   "sharpe": -0.2,
+   "beta": 0.64,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.44123,
    "dividend_date": "2026-11-19",
@@ -9058,8 +9058,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 5.550281,
    "dividend_12m_count": 12,
-   "annual_yield": 0.065211,
-   "annual_yield_12m": 0.068358,
+   "annual_yield": 0.065192,
+   "annual_yield_12m": 0.068338,
    "status": "ok",
    "freq_check": null
   },
@@ -9107,26 +9107,26 @@
     }
    ],
    "currency": "JPY",
-   "nav": 9412.0,
-   "nav_date": "2026-12-03",
+   "nav": 9396.0,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "40%彭博美國高收益率2%發行者限制指數(總報酬總額)避險為日圓／35%摩根士丹利資本國際世界指數(總報酬淨額)避險為日圓／25%彭博全球信用指數(總報酬總額)避險為日圓。",
    "returns": {
-    "ytd": 1.56,
-    "m1": -0.72,
-    "m3": -3.45,
-    "m6": -3.64,
-    "y1": 2.02,
-    "y2": 5.81,
+    "ytd": 1.39,
+    "m1": -1.53,
+    "m3": -3.84,
+    "m6": -3.48,
+    "y1": 1.78,
+    "y2": 5.67,
     "y3": null,
     "y5": null
    },
-   "std_dev": 5.64,
-   "sharpe": 0.05,
-   "beta": 0.46,
+   "std_dev": 5.89,
+   "sharpe": 0.03,
+   "beta": 0.45,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 51.0,
    "dividend_date": "2026-11-10",
@@ -9135,8 +9135,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 574.0,
    "dividend_12m_count": 12,
-   "annual_yield": 0.065023,
-   "annual_yield_12m": 0.060986,
+   "annual_yield": 0.065134,
+   "annual_yield_12m": 0.06109,
    "status": "ok",
    "freq_check": null
   },
@@ -9286,118 +9286,36 @@
     }
    ],
    "currency": "USD",
-   "nav": 6.8093,
-   "nav_date": "2026-12-03",
+   "nav": 6.8197,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型海外債券投資等級亞洲新興市場",
    "region": "亞洲地區",
    "company": "富達投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
-    "ytd": -2.19,
-    "m1": -0.76,
-    "m3": -2.82,
-    "m6": -3.17,
-    "y1": -2.03,
-    "y2": 4.63,
-    "y3": 11.6,
-    "y5": 1.92
+    "ytd": -1.52,
+    "m1": -0.9,
+    "m3": -2.14,
+    "m6": -2.51,
+    "y1": -1.32,
+    "y2": 4.58,
+    "y3": 13.03,
+    "y5": 2.63
    },
-   "std_dev": 2.92,
-   "sharpe": -0.32,
-   "beta": 0.58,
+   "std_dev": 2.77,
+   "sharpe": -0.26,
+   "beta": 0.55,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0366,
-   "dividend_date": "2026-11-03",
+   "dividend_date": "2026-12-02",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.4026,
-   "dividend_12m_count": 11,
-   "annual_yield": 0.0645,
-   "annual_yield_12m": 0.059125,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "INB3",
-   "name": "晉達環球策略基金 - 新興市場公司債券基金 C 收益-2 股份",
-   "short_name": "晉達環球策略基金 - 新興市場公司債券基金 C 收益-2 股份",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/32/INB3",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 12.05,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "公司債券",
-   "region": "新興市場",
-   "company": "野村投信",
-   "benchmark": "JP Morgan CEMBI Broad Diversified Index",
-   "returns": {
-    "ytd": -3.56,
-    "m1": -1.27,
-    "m3": -4.58,
-    "m6": -4.56,
-    "y1": -3.13,
-    "y2": 1.71,
-    "y3": 13.03,
-    "y5": -1.51
-   },
-   "std_dev": 5.22,
-   "sharpe": -0.24,
-   "beta": 0.79,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0646,
-   "dividend_date": "2026-11-30",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.9018,
+   "dividend_12m_per_unit": 0.4392,
    "dividend_12m_count": 12,
-   "annual_yield": 0.064332,
-   "annual_yield_12m": 0.074838,
+   "annual_yield": 0.064402,
+   "annual_yield_12m": 0.064402,
    "status": "ok",
    "freq_check": null
   },
@@ -9450,25 +9368,25 @@
     }
    ],
    "currency": "USD",
-   "nav": 125.44,
-   "nav_date": "2026-12-03",
+   "nav": 125.24,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "40%彭博美國高收益率2%發行者限制指數(總報酬總額)避險為美元/35%摩根士丹利資本國際世界指數(總報酬淨額)避險為美元/25%彭博全球信用指數(總報酬總額)避險為美元",
    "returns": {
-    "ytd": 4.62,
-    "m1": -0.48,
-    "m3": -2.79,
-    "m6": -2.13,
-    "y1": 5.41,
-    "y2": 14.15,
-    "y3": 30.77,
-    "y5": 22.93
+    "ytd": 4.46,
+    "m1": -1.28,
+    "m3": -3.18,
+    "m6": -1.99,
+    "y1": 5.14,
+    "y2": 14.0,
+    "y3": 29.94,
+    "y5": 22.74
    },
-   "std_dev": 5.69,
-   "sharpe": 0.21,
+   "std_dev": 5.96,
+   "sharpe": 0.19,
    "beta": 0.46,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.671,
@@ -9478,8 +9396,90 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 7.481,
    "dividend_12m_count": 12,
-   "annual_yield": 0.06419,
-   "annual_yield_12m": 0.059638,
+   "annual_yield": 0.064293,
+   "annual_yield_12m": 0.059733,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "INB3",
+   "name": "晉達環球策略基金 - 新興市場公司債券基金 C 收益-2 股份",
+   "short_name": "晉達環球策略基金 - 新興市場公司債券基金 C 收益-2 股份",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/32/INB3",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 12.06,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "公司債券",
+   "region": "新興市場",
+   "company": "野村投信",
+   "benchmark": "JP Morgan CEMBI Broad Diversified Index",
+   "returns": {
+    "ytd": -3.48,
+    "m1": -1.43,
+    "m3": -4.5,
+    "m6": -4.55,
+    "y1": -3.05,
+    "y2": 1.65,
+    "y3": 13.21,
+    "y5": -1.43
+   },
+   "std_dev": 5.22,
+   "sharpe": -0.23,
+   "beta": 0.69,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.0646,
+   "dividend_date": "2026-11-30",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.9018,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.064279,
+   "annual_yield_12m": 0.074776,
    "status": "ok",
    "freq_check": null
   },
@@ -9594,26 +9594,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 6.0016,
-   "nav_date": "2026-12-03",
+   "nav": 6.0001,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "全球",
    "company": "富蘭克林華美投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -0.58,
-    "m1": -0.16,
-    "m3": -1.93,
-    "m6": -0.78,
-    "y1": -0.03,
-    "y2": 5.7,
-    "y3": 13.97,
-    "y5": 18.9
+    "ytd": -0.61,
+    "m1": -0.69,
+    "m3": -1.65,
+    "m6": -0.87,
+    "y1": 0.01,
+    "y2": 5.68,
+    "y3": 14.02,
+    "y5": 18.87
    },
-   "std_dev": 3.92,
-   "sharpe": -0.09,
-   "beta": 0.78,
+   "std_dev": 4.21,
+   "sharpe": -0.08,
+   "beta": 0.88,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.032,
    "dividend_date": "2026-12-01",
@@ -9622,8 +9622,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.387,
    "dividend_12m_count": 12,
-   "annual_yield": 0.063983,
-   "annual_yield_12m": 0.064483,
+   "annual_yield": 0.063999,
+   "annual_yield_12m": 0.064499,
    "status": "ok",
    "freq_check": null
   },
@@ -9646,26 +9646,26 @@
     }
    ],
    "currency": "EUR",
-   "nav": 5.5,
-   "nav_date": "2026-12-03",
+   "nav": 5.51,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "新興市場",
    "company": "摩根投信",
    "benchmark": "摩根新興市場全球多元債券指數(總報酬總額)避險為歐元",
    "returns": {
-    "ytd": -3.69,
+    "ytd": -3.51,
     "m1": -1.96,
-    "m3": -5.25,
-    "m6": -5.25,
-    "y1": -3.21,
-    "y2": 5.74,
-    "y3": 18.14,
-    "y5": -5.58
+    "m3": -5.08,
+    "m6": -5.23,
+    "y1": -3.03,
+    "y2": 6.11,
+    "y3": 17.71,
+    "y5": -5.41
    },
-   "std_dev": 6.89,
-   "sharpe": -0.18,
-   "beta": 1.33,
+   "std_dev": 7.17,
+   "sharpe": -0.16,
+   "beta": 1.23,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.35,
    "dividend_date": "2026-09-17",
@@ -9674,8 +9674,8 @@
    "periods_per_year": 1,
    "dividend_12m_per_unit": 0.35,
    "dividend_12m_count": 1,
-   "annual_yield": 0.063636,
-   "annual_yield_12m": 0.063636,
+   "annual_yield": 0.063521,
+   "annual_yield_12m": 0.063521,
    "status": "ok",
    "freq_check": null
   },
@@ -9743,26 +9743,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 77.56,
-   "nav_date": "2026-12-03",
+   "nav": 77.57,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "ICE美銀美國高收益限制指數(總報酬總額)",
    "returns": {
-    "ytd": -0.18,
-    "m1": -0.69,
-    "m3": -2.29,
-    "m6": -1.7,
-    "y1": 0.44,
-    "y2": 7.83,
-    "y3": 22.08,
-    "y5": 18.51
+    "ytd": -0.17,
+    "m1": -0.86,
+    "m3": -2.22,
+    "m6": -1.62,
+    "y1": 0.37,
+    "y2": 7.57,
+    "y3": 21.65,
+    "y5": 18.52
    },
-   "std_dev": 3.12,
+   "std_dev": 3.25,
    "sharpe": -0.07,
-   "beta": 0.81,
+   "beta": 0.88,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.409,
    "dividend_date": "2026-11-10",
@@ -9771,8 +9771,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 5.095,
    "dividend_12m_count": 12,
-   "annual_yield": 0.06328,
-   "annual_yield_12m": 0.065691,
+   "annual_yield": 0.063272,
+   "annual_yield_12m": 0.065683,
    "status": "ok",
    "freq_check": null
   },
@@ -10058,123 +10058,6 @@
    "freq_check": null
   },
   {
-   "code": "UBE6",
-   "name": "瑞銀(盧森堡)美國總收益股票基金(美元)(月配息)",
-   "short_name": "瑞銀(盧森堡)美國總收益股票基金(美元)(月配息)",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/37/UBE6",
-   "products": [
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 166.47,
-   "nav_date": "2026-12-02",
-   "risk_level": "RR4",
-   "type": "股票型",
-   "region": "美國",
-   "company": "瑞銀投信",
-   "benchmark": "MSCI USA (net dividend reinvested)",
-   "returns": {
-    "ytd": 15.53,
-    "m1": -3.84,
-    "m3": -3.72,
-    "m6": 1.35,
-    "y1": 17.28,
-    "y2": 21.66,
-    "y3": 50.75,
-    "y5": 60.08
-   },
-   "std_dev": 13.91,
-   "sharpe": 0.33,
-   "beta": 0.91,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.8674,
-   "dividend_date": "2026-11-16",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 9.6768,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.062527,
-   "annual_yield_12m": 0.058129,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "BR012",
    "name": "iShares iBoxx $ High Yield Corporate Bond ETF(iShares iBoxx 非投資等級公司債券 ETF)",
    "short_name": "iShares iBoxx $ High Yield Corporate Bond ETF",
@@ -10263,26 +10146,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 76.2,
-   "nav_date": "2026-12-03",
+   "nav": 76.22,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "iBoxx USD Liquid High Yield Index",
    "returns": {
-    "ytd": -0.01,
-    "m1": -0.33,
-    "m3": -2.2,
-    "m6": -1.31,
-    "y1": 0.39,
-    "y2": 7.78,
-    "y3": 19.98,
-    "y5": 18.17
+    "ytd": 0.02,
+    "m1": -1.0,
+    "m3": -2.11,
+    "m6": -1.47,
+    "y1": 0.34,
+    "y2": 7.55,
+    "y3": 20.32,
+    "y5": 18.2
    },
-   "std_dev": 2.67,
-   "sharpe": -0.37,
-   "beta": 0.64,
+   "std_dev": 2.87,
+   "sharpe": -0.35,
+   "beta": 0.66,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.395001,
    "dividend_date": "2026-12-01",
@@ -10291,8 +10174,125 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 4.710596,
    "dividend_12m_count": 12,
-   "annual_yield": 0.062205,
-   "annual_yield_12m": 0.061819,
+   "annual_yield": 0.062189,
+   "annual_yield_12m": 0.061803,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "UBE6",
+   "name": "瑞銀(盧森堡)美國總收益股票基金(美元)(月配息)",
+   "short_name": "瑞銀(盧森堡)美國總收益股票基金(美元)(月配息)",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/37/UBE6",
+   "products": [
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 167.65,
+   "nav_date": "2026-12-03",
+   "risk_level": "RR4",
+   "type": "股票型",
+   "region": "美國",
+   "company": "瑞銀投信",
+   "benchmark": "MSCI USA (net dividend reinvested)",
+   "returns": {
+    "ytd": 16.35,
+    "m1": -2.63,
+    "m3": -3.99,
+    "m6": 2.86,
+    "y1": 17.32,
+    "y2": 22.85,
+    "y3": 51.82,
+    "y5": 61.9
+   },
+   "std_dev": 12.78,
+   "sharpe": 0.35,
+   "beta": 0.9,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.8674,
+   "dividend_date": "2026-11-16",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 9.6768,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.062086,
+   "annual_yield_12m": 0.05772,
    "status": "ok",
    "freq_check": null
   },
@@ -10394,6 +10394,88 @@
    "freq_check": null
   },
   {
+   "code": "ACB7",
+   "name": "聯博－新興市場債券基金AT股美元",
+   "short_name": "聯博－新興市場債券基金AT股美元",
+   "kind": "境外基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/40/ACB7",
+   "products": [
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 11.14,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "債券型",
+   "region": "新興市場",
+   "company": "聯博投信",
+   "benchmark": "JP摩根全球新興市場債券多元分散指數",
+   "returns": {
+    "ytd": -0.16,
+    "m1": -1.52,
+    "m3": -3.65,
+    "m6": -3.47,
+    "y1": 0.41,
+    "y2": 11.12,
+    "y3": 26.82,
+    "y5": 10.09
+   },
+   "std_dev": 7.1,
+   "sharpe": -0.02,
+   "beta": 1.37,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.0575,
+   "dividend_date": "2026-11-30",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.69,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.061939,
+   "annual_yield_12m": 0.061939,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "SCP1",
    "name": "施羅德傘型基金II-亞洲高息股債基金(美元)A-月配",
    "short_name": "施羅德傘型基金II-亞洲高息股債基金(美元)A-月配",
@@ -10477,36 +10559,36 @@
     }
    ],
    "currency": "USD",
-   "nav": 9.258,
-   "nav_date": "2026-12-03",
+   "nav": 9.1811,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "亞洲",
    "company": "施羅德投信",
    "benchmark": "NASDAQ Asia NTR Index",
    "returns": {
-    "ytd": 10.74,
-    "m1": -1.95,
-    "m3": -6.74,
-    "m6": -8.94,
-    "y1": 12.27,
-    "y2": 26.08,
-    "y3": 45.48,
-    "y5": 25.84
+    "ytd": 10.37,
+    "m1": -2.47,
+    "m3": -7.63,
+    "m6": -8.32,
+    "y1": 11.7,
+    "y2": 25.6,
+    "y3": 44.97,
+    "y5": 25.42
    },
-   "std_dev": 15.28,
+   "std_dev": 14.34,
    "sharpe": 0.22,
-   "beta": 0.76,
+   "beta": 0.72,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.047845,
-   "dividend_date": "2026-11-02",
+   "dividend_per_unit": 0.046375,
+   "dividend_date": "2026-12-01",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.559951,
-   "dividend_12m_count": 11,
-   "annual_yield": 0.062016,
-   "annual_yield_12m": 0.060483,
+   "dividend_12m_per_unit": 0.606326,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.060614,
+   "annual_yield_12m": 0.066041,
    "status": "ok",
    "freq_check": null
   },
@@ -10594,118 +10676,36 @@
     }
    ],
    "currency": "AUD",
-   "nav": 8.4,
-   "nav_date": "2026-12-03",
+   "nav": 8.3299,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "亞洲",
    "company": "施羅德投信",
    "benchmark": "NASDAQ Asia NTR Index",
    "returns": {
-    "ytd": 10.7,
-    "m1": -1.92,
-    "m3": -6.67,
-    "m6": -8.8,
-    "y1": 12.21,
-    "y2": 24.75,
-    "y3": 41.96,
-    "y5": 19.06
+    "ytd": 10.33,
+    "m1": -2.44,
+    "m3": -7.57,
+    "m6": -8.18,
+    "y1": 11.64,
+    "y2": 24.26,
+    "y3": 41.46,
+    "y5": 18.66
    },
-   "std_dev": 15.23,
+   "std_dev": 14.29,
    "sharpe": 0.22,
-   "beta": 0.75,
+   "beta": 0.72,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.043399,
-   "dividend_date": "2026-11-02",
+   "dividend_per_unit": 0.042076,
+   "dividend_date": "2026-12-01",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.475051,
-   "dividend_12m_count": 11,
-   "annual_yield": 0.061999,
-   "annual_yield_12m": 0.056554,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "ACB7",
-   "name": "聯博－新興市場債券基金AT股美元",
-   "short_name": "聯博－新興市場債券基金AT股美元",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/40/ACB7",
-   "products": [
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 11.14,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR3",
-   "type": "債券型",
-   "region": "新興市場",
-   "company": "聯博投信",
-   "benchmark": "JP摩根全球新興市場債券多元分散指數",
-   "returns": {
-    "ytd": -0.16,
-    "m1": -1.52,
-    "m3": -3.65,
-    "m6": -3.47,
-    "y1": 0.41,
-    "y2": 11.12,
-    "y3": 26.82,
-    "y5": 10.09
-   },
-   "std_dev": 7.1,
-   "sharpe": -0.02,
-   "beta": 1.37,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0575,
-   "dividend_date": "2026-11-30",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.69,
+   "dividend_12m_per_unit": 0.517127,
    "dividend_12m_count": 12,
-   "annual_yield": 0.061939,
-   "annual_yield_12m": 0.061939,
+   "annual_yield": 0.060614,
+   "annual_yield_12m": 0.062081,
    "status": "ok",
    "freq_check": null
   },
@@ -10869,133 +10869,6 @@
    "freq_check": null
   },
   {
-   "code": "F0740",
-   "name": "富邦全方位入息ETF傘型證券投資信託基金之富邦彭博10年期(以上)BBB美元息收公司債券ETF證券投資信託基金",
-   "short_name": "富邦全方位入息ETF傘型基金之富邦彭博10年期(以上)BBB美元息收公司債券ETF基金",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0740",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 37.1397,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR2",
-   "type": "公司債券",
-   "region": "全球",
-   "company": "富邦投信",
-   "benchmark": "彭博10年期以上BBB美元息收公司債(中國除外)指數",
-   "returns": {
-    "ytd": -0.33,
-    "m1": 0.07,
-    "m3": 1.11,
-    "m6": -1.39,
-    "y1": -0.58,
-    "y2": -1.26,
-    "y3": 13.3,
-    "y5": 2.01
-   },
-   "std_dev": 7.23,
-   "sharpe": -0.06,
-   "beta": 0.77,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.185,
-   "dividend_date": "2026-12-16",
-   "frequency": "月配",
-   "frequency_source": "依近12個月實際配息次數推算",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 2.377,
-   "dividend_12m_count": 13,
-   "annual_yield": 0.059774,
-   "annual_yield_12m": 0.064002,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "FR03",
    "name": "富蘭克林坦伯頓全球投資系列-歐洲非投資等級債券基金歐元A(Ydis)股",
    "short_name": "富蘭克林坦伯頓全球投資系列-歐洲非投資等級債券基金歐元A(Ydis)股",
@@ -11145,64 +11018,129 @@
    "freq_check": null
   },
   {
-   "code": "JFC1",
-   "name": "摩根多元入息成長證券投資信託基金-月配息型(人民幣)",
-   "short_name": "摩根多元入息成長基金-月配息型(人民幣)",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/19/JFC1",
+   "code": "F0740",
+   "name": "富邦全方位入息ETF傘型證券投資信託基金之富邦彭博10年期(以上)BBB美元息收公司債券ETF證券投資信託基金",
+   "short_name": "富邦全方位入息ETF傘型基金之富邦彭博10年期(以上)BBB美元息收公司債券ETF基金",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0740",
    "products": [
     {
-     "code": "VABC",
-     "name": "人民幣計價真多利變額年金保險",
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
      "on_sale": false
     },
     {
-     "code": "VACC",
-     "name": "人民幣計價真有利變額年金保險",
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
      "on_sale": false
     },
     {
-     "code": "VBBC",
-     "name": "人民幣計價真多利變額年金保險",
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
      "on_sale": false
     },
     {
-     "code": "VBCC",
-     "name": "人民幣計價真有利變額年金保險",
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
      "on_sale": false
     }
    ],
-   "currency": "CNY",
-   "nav": 9.4129,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "全球組合型平衡型",
+   "currency": "TWD",
+   "nav": 37.3672,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR2",
+   "type": "公司債券",
    "region": "全球",
-   "company": "摩根投信",
-   "benchmark": "道瓊全球指數",
+   "company": "富邦投信",
+   "benchmark": "彭博10年期以上BBB美元息收公司債(中國除外)指數",
    "returns": {
-    "ytd": -1.64,
-    "m1": -1.48,
-    "m3": -4.45,
-    "m6": -4.34,
-    "y1": -1.6,
-    "y2": 3.52,
-    "y3": 16.37,
-    "y5": 10.81
+    "ytd": 0.08,
+    "m1": 0.12,
+    "m3": 1.32,
+    "m6": -0.84,
+    "y1": 0.02,
+    "y2": 0.07,
+    "y3": 12.66,
+    "y5": 2.42
    },
-   "std_dev": 5.46,
-   "sharpe": -0.14,
-   "beta": 0.45,
+   "std_dev": 7.6,
+   "sharpe": -0.04,
+   "beta": 0.82,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.046,
-   "dividend_date": "2026-11-09",
+   "dividend_per_unit": 0.185,
+   "dividend_date": "2026-12-16",
    "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
+   "frequency_source": "依近12個月實際配息次數推算",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.547,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.058643,
-   "annual_yield_12m": 0.058112,
+   "dividend_12m_per_unit": 2.377,
+   "dividend_12m_count": 13,
+   "annual_yield": 0.05941,
+   "annual_yield_12m": 0.063612,
    "status": "ok",
    "freq_check": null
   },
@@ -11290,25 +11228,25 @@
     }
    ],
    "currency": "AUD",
-   "nav": 9.21,
-   "nav_date": "2026-12-03",
+   "nav": 9.15,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "亞太不含日本",
    "company": "摩根投信",
    "benchmark": "50%摩根士丹利資本國際亞太不含日本指數(總報酬淨額)/50%J.P.摩根亞洲信用指數(總報酬總額)避險為澳幣",
    "returns": {
-    "ytd": 3.62,
-    "m1": -0.92,
-    "m3": -4.84,
-    "m6": -5.46,
-    "y1": 4.72,
-    "y2": 20.42,
-    "y3": 33.29,
-    "y5": 17.08
+    "ytd": 2.94,
+    "m1": -1.67,
+    "m3": -5.94,
+    "m6": -5.03,
+    "y1": 4.15,
+    "y2": 19.78,
+    "y3": 32.25,
+    "y5": 16.32
    },
    "std_dev": 8.66,
-   "sharpe": 0.12,
+   "sharpe": 0.11,
    "beta": 0.43,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.045,
@@ -11318,8 +11256,70 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.441,
    "dividend_12m_count": 12,
-   "annual_yield": 0.058632,
-   "annual_yield_12m": 0.047883,
+   "annual_yield": 0.059016,
+   "annual_yield_12m": 0.048197,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "JFC1",
+   "name": "摩根多元入息成長證券投資信託基金-月配息型(人民幣)",
+   "short_name": "摩根多元入息成長基金-月配息型(人民幣)",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/19/JFC1",
+   "products": [
+    {
+     "code": "VABC",
+     "name": "人民幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACC",
+     "name": "人民幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBC",
+     "name": "人民幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCC",
+     "name": "人民幣計價真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "CNY",
+   "nav": 9.3866,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "全球組合型平衡型",
+   "region": "全球",
+   "company": "摩根投信",
+   "benchmark": "道瓊全球指數",
+   "returns": {
+    "ytd": -1.91,
+    "m1": -2.46,
+    "m3": -4.75,
+    "m6": -4.31,
+    "y1": -2.01,
+    "y2": 3.1,
+    "y3": 15.81,
+    "y5": 10.5
+   },
+   "std_dev": 5.83,
+   "sharpe": -0.15,
+   "beta": 0.46,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.046,
+   "dividend_date": "2026-11-09",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.547,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.058807,
+   "annual_yield_12m": 0.058275,
    "status": "ok",
    "freq_check": null
   },
@@ -11372,26 +11372,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 8.0472,
-   "nav_date": "2026-12-03",
+   "nav": 8.0327,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "全球組合型平衡型",
    "region": "全球",
    "company": "摩根投信",
    "benchmark": "道瓊全球指數",
    "returns": {
-    "ytd": 1.88,
-    "m1": -1.26,
-    "m3": -2.68,
-    "m6": -1.61,
-    "y1": 2.61,
-    "y2": 8.15,
-    "y3": 19.88,
-    "y5": 11.04
+    "ytd": 1.7,
+    "m1": -2.24,
+    "m3": -2.73,
+    "m6": -1.57,
+    "y1": 2.37,
+    "y2": 7.77,
+    "y3": 19.49,
+    "y5": 10.84
    },
-   "std_dev": 4.92,
-   "sharpe": 0.09,
-   "beta": 0.37,
+   "std_dev": 5.74,
+   "sharpe": 0.06,
+   "beta": 0.41,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.039,
    "dividend_date": "2026-11-09",
@@ -11400,8 +11400,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.454,
    "dividend_12m_count": 12,
-   "annual_yield": 0.058157,
-   "annual_yield_12m": 0.056417,
+   "annual_yield": 0.058262,
+   "annual_yield_12m": 0.056519,
    "status": "ok",
    "freq_check": null
   },
@@ -11509,24 +11509,24 @@
     }
    ],
    "currency": "USD",
-   "nav": 77.0675,
-   "nav_date": "2026-12-03",
+   "nav": 77.0571,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "亞洲不含日本",
    "company": "施羅德投信",
    "benchmark": "JP Morgan Asia Credit Index",
    "returns": {
-    "ytd": -1.15,
-    "m1": -0.35,
-    "m3": -1.85,
-    "m6": -1.91,
-    "y1": -0.83,
-    "y2": 5.36,
-    "y3": 15.75,
-    "y5": 1.62
+    "ytd": -1.16,
+    "m1": -0.49,
+    "m3": -1.79,
+    "m6": -2.11,
+    "y1": -0.82,
+    "y2": 5.79,
+    "y3": 15.27,
+    "y5": 1.61
    },
-   "std_dev": 3.11,
+   "std_dev": 3.12,
    "sharpe": -0.19,
    "beta": 0.04,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
@@ -11537,8 +11537,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 4.702961,
    "dividend_12m_count": 12,
-   "annual_yield": 0.057835,
-   "annual_yield_12m": 0.061024,
+   "annual_yield": 0.057843,
+   "annual_yield_12m": 0.061032,
    "status": "ok",
    "freq_check": null
   },
@@ -11591,26 +11591,26 @@
     }
    ],
    "currency": "EUR",
-   "nav": 113.57,
-   "nav_date": "2026-12-02",
+   "nav": 113.61,
+   "nav_date": "2026-12-03",
    "risk_level": "RR3",
    "type": "非投資等級債券",
    "region": "全球",
    "company": "瑞銀投信",
    "benchmark": "ICE BofA EUR High Yield 3% Constrained Index",
    "returns": {
-    "ytd": -0.5,
-    "m1": 0.81,
-    "m3": -1.8,
-    "m6": -1.57,
-    "y1": -0.18,
-    "y2": 5.72,
-    "y3": 17.22,
-    "y5": 17.35
+    "ytd": -0.46,
+    "m1": 0.76,
+    "m3": -1.77,
+    "m6": -1.48,
+    "y1": -0.2,
+    "y2": 6.0,
+    "y3": 17.26,
+    "y5": 17.25
    },
-   "std_dev": 3.84,
-   "sharpe": -0.1,
-   "beta": 0.84,
+   "std_dev": 3.7,
+   "sharpe": -0.11,
+   "beta": 0.8,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.5464,
    "dividend_date": "2026-11-16",
@@ -11619,8 +11619,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 6.8522,
    "dividend_12m_count": 12,
-   "annual_yield": 0.057734,
-   "annual_yield_12m": 0.060335,
+   "annual_yield": 0.057713,
+   "annual_yield_12m": 0.060313,
    "status": "ok",
    "freq_check": null
   },
@@ -11707,6 +11707,133 @@
    "freq_check": null
   },
   {
+   "code": "F0730",
+   "name": "富邦道瓊臺灣優質高息30ETF證券投資信託基金",
+   "short_name": "富邦道瓊臺灣優質高息30ETF基金",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0730",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 25.56,
+   "nav_date": "2026-12-07",
+   "risk_level": "RR4",
+   "type": "股票型",
+   "region": "台灣",
+   "company": "富邦投信",
+   "benchmark": "道瓊斯台灣優質高股息30指數",
+   "returns": {
+    "ytd": 14.94,
+    "m1": -1.25,
+    "m3": -11.34,
+    "m6": -11.57,
+    "y1": 20.7,
+    "y2": 25.48,
+    "y3": 53.39,
+    "y5": 74.11
+   },
+   "std_dev": 28.27,
+   "sharpe": 0.22,
+   "beta": 0.58,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.12,
+   "dividend_date": "2026-12-16",
+   "frequency": "月配",
+   "frequency_source": "依近12個月實際配息次數推算",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 1.44,
+   "dividend_12m_count": 13,
+   "annual_yield": 0.056338,
+   "annual_yield_12m": 0.056338,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
    "code": "FRC2",
    "name": "富蘭克林華美全球債券組合證券投資信託基金-分配型",
    "short_name": "富蘭克林華美全球債券組合基金-分配型",
@@ -11735,26 +11862,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 6.1797,
-   "nav_date": "2026-12-03",
+   "nav": 6.1837,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "全球組合型債券型",
    "region": "全球",
    "company": "富蘭克林華美投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
-    "ytd": 0.54,
-    "m1": -0.16,
-    "m3": -0.72,
-    "m6": -0.2,
-    "y1": 1.01,
-    "y2": 6.87,
-    "y3": 16.08,
-    "y5": 11.16
+    "ytd": 0.61,
+    "m1": -0.42,
+    "m3": -0.45,
+    "m6": -0.16,
+    "y1": 1.09,
+    "y2": 7.08,
+    "y3": 16.12,
+    "y5": 11.23
    },
-   "std_dev": 3.7,
-   "sharpe": -0.01,
-   "beta": 0.75,
+   "std_dev": 4.04,
+   "sharpe": 0.0,
+   "beta": 0.81,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.029,
    "dividend_date": "2026-12-01",
@@ -11763,8 +11890,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.333,
    "dividend_12m_count": 12,
-   "annual_yield": 0.056313,
-   "annual_yield_12m": 0.053886,
+   "annual_yield": 0.056277,
+   "annual_yield_12m": 0.053851,
    "status": "ok",
    "freq_check": null
   },
@@ -11996,26 +12123,26 @@
     }
    ],
    "currency": "CNY",
-   "nav": 6.0396,
-   "nav_date": "2026-12-03",
+   "nav": 6.0448,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型非投資等級債券型",
    "region": "美國,新興市場,歐洲,新興亞洲",
    "company": "野村投信",
    "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -2.45,
-    "m1": -0.33,
-    "m3": -2.12,
+    "ytd": -2.37,
+    "m1": -0.72,
+    "m3": -1.99,
     "m6": -1.63,
-    "y1": -2.41,
-    "y2": 1.09,
-    "y3": 7.57,
-    "y5": 2.76
+    "y1": -2.38,
+    "y2": 1.24,
+    "y3": 7.59,
+    "y5": 2.85
    },
-   "std_dev": 3.4,
-   "sharpe": -0.31,
-   "beta": 0.81,
+   "std_dev": 3.7,
+   "sharpe": -0.28,
+   "beta": 0.91,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.028,
    "dividend_date": "2026-11-06",
@@ -12024,8 +12151,135 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.308,
    "dividend_12m_count": 11,
-   "annual_yield": 0.055633,
-   "annual_yield_12m": 0.050997,
+   "annual_yield": 0.055585,
+   "annual_yield_12m": 0.050953,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "F0733",
+   "name": "富邦臺灣中小A級動能50ETF證券投資信託基金",
+   "short_name": "富邦臺灣中小A級動能50ETF基金",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0733",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 53.54,
+   "nav_date": "2026-12-07",
+   "risk_level": "RR5",
+   "type": "股票型",
+   "region": "台灣",
+   "company": "富邦投信",
+   "benchmark": "台灣指數公司中小型A級動能50指數",
+   "returns": {
+    "ytd": 20.58,
+    "m1": -1.47,
+    "m3": -19.45,
+    "m6": -24.97,
+    "y1": 20.26,
+    "y2": 3.83,
+    "y3": 12.73,
+    "y5": 63.55
+   },
+   "std_dev": 45.16,
+   "sharpe": 0.18,
+   "beta": 0.85,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 1.487,
+   "dividend_date": "2026-10-19",
+   "frequency": "半年配",
+   "frequency_source": "依近12個月實際配息次數推算",
+   "periods_per_year": 2,
+   "dividend_12m_per_unit": 2.065,
+   "dividend_12m_count": 2,
+   "annual_yield": 0.055547,
+   "annual_yield_12m": 0.038569,
    "status": "ok",
    "freq_check": null
   },
@@ -12120,26 +12374,26 @@
     }
    ],
    "currency": "CNY",
-   "nav": 8.2974,
-   "nav_date": "2026-12-03",
+   "nav": 8.3026,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型海外債券投資等級",
    "region": "台灣,大陸,香港",
    "company": "富邦投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
-    "ytd": -3.41,
-    "m1": -0.46,
+    "ytd": -3.35,
+    "m1": -0.53,
     "m3": -1.32,
     "m6": -2.73,
-    "y1": -3.42,
-    "y2": -0.64,
-    "y3": 2.86,
-    "y5": 1.31
+    "y1": -3.27,
+    "y2": -0.62,
+    "y3": 2.87,
+    "y5": 1.38
    },
-   "std_dev": 3.11,
-   "sharpe": -0.43,
-   "beta": 0.79,
+   "std_dev": 3.21,
+   "sharpe": -0.4,
+   "beta": 0.76,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.038,
    "dividend_date": "2026-11-10",
@@ -12148,8 +12402,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.456,
    "dividend_12m_count": 12,
-   "annual_yield": 0.054957,
-   "annual_yield_12m": 0.054957,
+   "annual_yield": 0.054923,
+   "annual_yield_12m": 0.054923,
    "status": "ok",
    "freq_check": null
   },
@@ -12251,133 +12505,6 @@
    "freq_check": null
   },
   {
-   "code": "F0730",
-   "name": "富邦道瓊臺灣優質高息30ETF證券投資信託基金",
-   "short_name": "富邦道瓊臺灣優質高息30ETF基金",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0730",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 26.36,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR4",
-   "type": "股票型",
-   "region": "台灣",
-   "company": "富邦投信",
-   "benchmark": "道瓊斯台灣優質高股息30指數",
-   "returns": {
-    "ytd": 18.92,
-    "m1": -3.19,
-    "m3": -8.27,
-    "m6": -9.56,
-    "y1": 24.93,
-    "y2": 31.52,
-    "y3": 57.97,
-    "y5": 80.88
-   },
-   "std_dev": 25.74,
-   "sharpe": 0.27,
-   "beta": 0.73,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.12,
-   "dividend_date": "2026-12-16",
-   "frequency": "月配",
-   "frequency_source": "依近12個月實際配息次數推算",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 1.44,
-   "dividend_12m_count": 13,
-   "annual_yield": 0.054628,
-   "annual_yield_12m": 0.054628,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "FBB13",
    "name": "富邦亞太債券傘型證券投資信託基金之富邦亞太優質債券證券投資信託基金-B類型(美元)",
    "short_name": "富邦亞太債券傘型基金之富邦亞太優質債券基金-B類型(美元)",
@@ -12426,26 +12553,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 1.2118,
-   "nav_date": "2026-12-03",
+   "nav": 1.213,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型海外債券投資等級",
    "region": "台灣,大陸,香港",
    "company": "富邦投信",
    "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
    "returns": {
-    "ytd": -2.37,
-    "m1": -0.32,
-    "m3": -1.0,
-    "m6": -2.07,
-    "y1": -2.37,
-    "y2": 2.28,
-    "y3": 8.55,
-    "y5": 1.94
+    "ytd": -2.27,
+    "m1": -0.38,
+    "m3": -0.93,
+    "m6": -2.03,
+    "y1": -2.21,
+    "y2": 2.42,
+    "y3": 8.61,
+    "y5": 2.04
    },
-   "std_dev": 3.11,
-   "sharpe": -0.33,
-   "beta": 0.8,
+   "std_dev": 3.15,
+   "sharpe": -0.31,
+   "beta": 0.75,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0055,
    "dividend_date": "2026-11-10",
@@ -12454,8 +12581,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.066,
    "dividend_12m_count": 12,
-   "annual_yield": 0.054464,
-   "annual_yield_12m": 0.054464,
+   "annual_yield": 0.054411,
+   "annual_yield_12m": 0.054411,
    "status": "ok",
    "freq_check": null
   },
@@ -12508,26 +12635,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 9.2511,
-   "nav_date": "2026-12-03",
+   "nav": 9.2292,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "債券型",
    "region": "全球",
    "company": "富盛投顧",
    "benchmark": "Bloomberg Global Aggregate Index EUR-hedged",
    "returns": {
-    "ytd": -1.18,
-    "m1": 0.4,
-    "m3": -0.46,
-    "m6": -1.73,
-    "y1": -1.21,
-    "y2": 4.07,
-    "y3": 12.03,
-    "y5": 9.2
+    "ytd": -1.42,
+    "m1": -0.14,
+    "m3": -0.93,
+    "m6": -1.93,
+    "y1": -1.36,
+    "y2": 4.15,
+    "y3": 11.12,
+    "y5": 8.94
    },
-   "std_dev": 4.08,
-   "sharpe": -0.17,
-   "beta": 0.97,
+   "std_dev": 4.47,
+   "sharpe": -0.16,
+   "beta": 1.03,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.0418,
    "dividend_date": "2026-11-23",
@@ -12536,8 +12663,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 0.4727,
    "dividend_12m_count": 12,
-   "annual_yield": 0.054221,
-   "annual_yield_12m": 0.051097,
+   "annual_yield": 0.054349,
+   "annual_yield_12m": 0.051218,
    "status": "ok",
    "freq_check": null
   },
@@ -13021,68 +13148,6 @@
    "freq_check": null
   },
   {
-   "code": "NGB8",
-   "name": "野村環球非投資等級債券證券投資信託基金-月配類型新臺幣計價",
-   "short_name": "野村環球非投資等級債券基金-月配類型新臺幣計價",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGB8",
-   "products": [
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 5.862,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR3",
-   "type": "債券型非投資等級債券型",
-   "region": "美國,新興市場,歐洲,新興亞洲",
-   "company": "野村投信",
-   "benchmark": "北方信託高收益價值評分美國公司債指數",
-   "returns": {
-    "ytd": 0.12,
-    "m1": -0.16,
-    "m3": -1.05,
-    "m6": 0.16,
-    "y1": 0.55,
-    "y2": 3.48,
-    "y3": 10.72,
-    "y5": 7.78
-   },
-   "std_dev": 3.8,
-   "sharpe": -0.05,
-   "beta": 0.73,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0255,
-   "dividend_date": "2026-11-06",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.2805,
-   "dividend_12m_count": 11,
-   "annual_yield": 0.052201,
-   "annual_yield_12m": 0.047851,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "DSB5",
    "name": "PIMCO多元收益債券基金-E級類別(收息股份)",
    "short_name": "PIMCO多元收益債券基金-E級類別(收息股份)",
@@ -13225,133 +13290,6 @@
    "freq_check": null
   },
   {
-   "code": "F0733",
-   "name": "富邦臺灣中小A級動能50ETF證券投資信託基金",
-   "short_name": "富邦臺灣中小A級動能50ETF基金",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0733",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 57.01,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR5",
-   "type": "股票型",
-   "region": "台灣",
-   "company": "富邦投信",
-   "benchmark": "台灣指數公司中小型A級動能50指數",
-   "returns": {
-    "ytd": 27.54,
-    "m1": -9.41,
-    "m3": -13.98,
-    "m6": -21.39,
-    "y1": 26.85,
-    "y2": 8.73,
-    "y3": 18.08,
-    "y5": 72.36
-   },
-   "std_dev": 42.18,
-   "sharpe": 0.21,
-   "beta": 0.99,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 1.487,
-   "dividend_date": "2026-10-19",
-   "frequency": "半年配",
-   "frequency_source": "依近12個月實際配息次數推算",
-   "periods_per_year": 2,
-   "dividend_12m_per_unit": 2.065,
-   "dividend_12m_count": 2,
-   "annual_yield": 0.052166,
-   "annual_yield_12m": 0.036222,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
    "code": "JFP6",
    "name": "摩根基金－亞太入息基金 - JPM亞太入息(美元)－ A股(每月派息)",
    "short_name": "摩根基金－亞太入息基金 - JPM亞太入息(美元)－ A股(每月派息)",
@@ -13435,25 +13373,25 @@
     }
    ],
    "currency": "USD",
-   "nav": 115.75,
-   "nav_date": "2026-12-03",
+   "nav": 114.99,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "平衡型",
    "region": "亞太不含日本",
    "company": "摩根投信",
    "benchmark": "50%摩根士丹利資本國際亞太不含日本指數(總報酬淨額)/50%J.P.摩根亞洲信用指數(總報酬總額)",
    "returns": {
-    "ytd": 4.0,
-    "m1": -0.79,
-    "m3": -4.74,
-    "m6": -5.51,
-    "y1": 5.11,
-    "y2": 22.11,
-    "y3": 37.09,
-    "y5": 25.1
+    "ytd": 3.31,
+    "m1": -1.56,
+    "m3": -5.87,
+    "m6": -5.11,
+    "y1": 4.58,
+    "y2": 21.45,
+    "y3": 36.09,
+    "y5": 24.28
    },
-   "std_dev": 8.74,
-   "sharpe": 0.14,
+   "std_dev": 8.81,
+   "sharpe": 0.12,
    "beta": 0.44,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.5,
@@ -13463,17 +13401,17 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 5.093,
    "dividend_12m_count": 12,
-   "annual_yield": 0.051836,
-   "annual_yield_12m": 0.044,
+   "annual_yield": 0.052178,
+   "annual_yield_12m": 0.044291,
    "status": "ok",
    "freq_check": null
   },
   {
-   "code": "PBB2",
-   "name": "大都會新興亞太策略債券證券投資信託基金-B類型",
-   "short_name": "大都會新興亞太策略債券基金-B類型",
+   "code": "NGB8",
+   "name": "野村環球非投資等級債券證券投資信託基金-月配類型新臺幣計價",
+   "short_name": "野村環球非投資等級債券基金-月配類型新臺幣計價",
    "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/61/PBB2",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGB8",
    "products": [
     {
      "code": "VABT",
@@ -13497,36 +13435,36 @@
     }
    ],
    "currency": "TWD",
-   "nav": 6.5985,
-   "nav_date": "2026-12-03",
+   "nav": 5.8677,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
-   "type": "債券型海外債券投資等級亞洲新興市場",
-   "region": "",
-   "company": "大都會投信",
-   "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
+   "type": "債券型非投資等級債券型",
+   "region": "美國,新興市場,歐洲,新興亞洲",
+   "company": "野村投信",
+   "benchmark": "北方信託高收益價值評分美國公司債指數",
    "returns": {
-    "ytd": -0.27,
-    "m1": -0.21,
-    "m3": -0.25,
-    "m6": -0.45,
-    "y1": 0.07,
-    "y2": 1.67,
-    "y3": 11.78,
-    "y5": 7.35
+    "ytd": 0.22,
+    "m1": -0.61,
+    "m3": -0.75,
+    "m6": 0.19,
+    "y1": 0.66,
+    "y2": 3.63,
+    "y3": 10.86,
+    "y5": 7.89
    },
-   "std_dev": 4.08,
-   "sharpe": -0.08,
-   "beta": 0.89,
+   "std_dev": 4.2,
+   "sharpe": -0.03,
+   "beta": 0.87,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.0283,
-   "dividend_date": "2026-12-01",
+   "dividend_per_unit": 0.0255,
+   "dividend_date": "2026-11-06",
    "frequency": "月配",
    "frequency_source": "富邦網站配息頻率欄",
    "periods_per_year": 12,
-   "dividend_12m_per_unit": 0.3396,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.051466,
-   "annual_yield_12m": 0.051466,
+   "dividend_12m_per_unit": 0.2805,
+   "dividend_12m_count": 11,
+   "annual_yield": 0.05215,
+   "annual_yield_12m": 0.047804,
    "status": "ok",
    "freq_check": null
   },
@@ -13644,6 +13582,68 @@
    "dividend_12m_count": 12,
    "annual_yield": 0.051419,
    "annual_yield_12m": 0.042201,
+   "status": "ok",
+   "freq_check": null
+  },
+  {
+   "code": "PBB2",
+   "name": "大都會新興亞太策略債券證券投資信託基金-B類型",
+   "short_name": "大都會新興亞太策略債券基金-B類型",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/61/PBB2",
+   "products": [
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 6.6093,
+   "nav_date": "2026-12-04",
+   "risk_level": "RR3",
+   "type": "債券型海外債券投資等級亞洲新興市場",
+   "region": "",
+   "company": "大都會投信",
+   "benchmark": "Bloomberg US Agg Gov/Credit Total Return Value Unhedged USD",
+   "returns": {
+    "ytd": -0.11,
+    "m1": -0.46,
+    "m3": 0.16,
+    "m6": -0.28,
+    "y1": 0.33,
+    "y2": 1.91,
+    "y3": 12.01,
+    "y5": 7.52
+   },
+   "std_dev": 4.47,
+   "sharpe": -0.05,
+   "beta": 0.92,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "dividend_per_unit": 0.0283,
+   "dividend_date": "2026-12-01",
+   "frequency": "月配",
+   "frequency_source": "富邦網站配息頻率欄",
+   "periods_per_year": 12,
+   "dividend_12m_per_unit": 0.3396,
+   "dividend_12m_count": 12,
+   "annual_yield": 0.051382,
+   "annual_yield_12m": 0.051382,
    "status": "ok",
    "freq_check": null
   },
@@ -13786,26 +13786,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 102.91,
-   "nav_date": "2026-12-03",
+   "nav": 103.24,
+   "nav_date": "2026-12-04",
    "risk_level": "RR2",
    "type": "公司債券",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "iBoxx USD Liquid Investment Grade Index",
    "returns": {
-    "ytd": -2.42,
-    "m1": -0.3,
-    "m3": -1.18,
-    "m6": -2.86,
-    "y1": -2.89,
-    "y2": 2.68,
-    "y3": 10.05,
-    "y5": -5.69
+    "ytd": -2.16,
+    "m1": -0.79,
+    "m3": -0.9,
+    "m6": -2.81,
+    "y1": -2.46,
+    "y2": 2.45,
+    "y3": 10.84,
+    "y5": -5.45
    },
-   "std_dev": 4.75,
-   "sharpe": -0.41,
-   "beta": 1.18,
+   "std_dev": 5.25,
+   "sharpe": -0.34,
+   "beta": 1.25,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "dividend_per_unit": 0.439215,
    "dividend_date": "2026-12-01",
@@ -13814,125 +13814,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 5.072015,
    "dividend_12m_count": 12,
-   "annual_yield": 0.051215,
-   "annual_yield_12m": 0.049286,
-   "status": "ok",
-   "freq_check": null
-  },
-  {
-   "code": "JFE10",
-   "name": "摩根投資基金－歐洲策略股息基金 - JPM歐洲策略股息(美元對沖) - A股(每月派息) ",
-   "short_name": "摩根投資基金－歐洲策略股息基金 - JPM歐洲策略股息(美元對沖) - A股(每月派息)",
-   "kind": "境外基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/WFUND/39/JFE10",
-   "products": [
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 223.94,
-   "nav_date": "2026-12-03",
-   "risk_level": "RR4",
-   "type": "股票型",
-   "region": "歐洲",
-   "company": "摩根投信",
-   "benchmark": "摩根士丹利資本國際歐洲指數(總報酬淨額)避險為美元",
-   "returns": {
-    "ytd": 17.36,
-    "m1": 1.96,
-    "m3": -0.55,
-    "m6": 6.12,
-    "y1": 21.07,
-    "y2": 53.71,
-    "y3": 81.57,
-    "y5": 102.89
-   },
-   "std_dev": 7.69,
-   "sharpe": 0.69,
-   "beta": 0.59,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "dividend_per_unit": 0.938,
-   "dividend_date": "2026-11-10",
-   "frequency": "月配",
-   "frequency_source": "富邦網站配息頻率欄",
-   "periods_per_year": 12,
-   "dividend_12m_per_unit": 10.218,
-   "dividend_12m_count": 12,
-   "annual_yield": 0.050263,
-   "annual_yield_12m": 0.045628,
+   "annual_yield": 0.051052,
+   "annual_yield_12m": 0.049128,
    "status": "ok",
    "freq_check": null
   },
@@ -14054,5 +13937,5 @@
    "freq_check": null
   }
  ],
- "updated_at": "2026-12-07T09:18:51+08:00"
+ "updated_at": "2026-12-08T09:27:54+08:00"
 }

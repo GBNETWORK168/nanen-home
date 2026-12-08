@@ -17,6 +17,136 @@
  "yield_basis": "年化配息率＝最近一次每單位配息 × 年配息次數 ÷ 淨值（毛）；報酬率為富邦網站提供之累積報酬（%）",
  "funds": [
   {
+   "code": "F0892",
+   "name": "富邦台灣核心半導體ETF證券投資信託基金",
+   "short_name": "富邦台灣核心半導體",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0892",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "TWD",
+   "nav": 28.95,
+   "nav_date": "2026-12-07",
+   "risk_level": "RR5",
+   "type": "資訊科技股",
+   "region": "台灣",
+   "company": "富邦投信",
+   "benchmark": "ICE FactSet台灣核心半導體指數",
+   "returns": {
+    "ytd": 58.41,
+    "m1": 1.76,
+    "m3": -22.95,
+    "m6": -20.59,
+    "y1": 62.8,
+    "y2": 103.49,
+    "y3": 171.08,
+    "y5": 138.69
+   },
+   "std_dev": 52.44,
+   "sharpe": 0.33,
+   "beta": 0.81,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "category": "tech",
+   "sub": "半導體ETF",
+   "boundary": null,
+   "origin": "人工審閱",
+   "status": "ok",
+   "dividend_per_unit": 4.0,
+   "dividend_date": "2026-11-17",
+   "frequency": "半年配",
+   "frequency_source": "依近12個月實際配息次數推算",
+   "periods_per_year": 2,
+   "dividend_12m_per_unit": 6.46,
+   "dividend_12m_count": 2,
+   "annual_yield": 0.276339,
+   "annual_yield_12m": 0.223143
+  },
+  {
    "code": "DSE11",
    "name": "安聯台灣科技證券投資信託基金",
    "short_name": "安聯台灣科技",
@@ -190,266 +320,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 608.65,
-   "nav_date": "2026-12-04",
+   "nav": 564.37,
+   "nav_date": "2026-12-07",
    "risk_level": "RR5",
    "type": "國內股票開放型科技類",
    "region": "台灣",
    "company": "安聯投信",
    "benchmark": "台灣資訊科技指數",
    "returns": {
-    "ytd": 57.06,
-    "m1": -8.58,
-    "m3": -19.79,
-    "m6": -24.15,
-    "y1": 79.33,
-    "y2": 167.34,
-    "y3": 266.24,
-    "y5": 333.85
+    "ytd": 45.63,
+    "m1": -2.07,
+    "m3": -27.3,
+    "m6": -27.95,
+    "y1": 62.48,
+    "y2": 148.44,
+    "y3": 239.51,
+    "y5": 307.52
    },
-   "std_dev": 59.79,
-   "sharpe": 0.36,
-   "beta": 1.45,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "category": "tech",
-   "sub": "台灣科技",
-   "boundary": null,
-   "origin": "人工審閱",
-   "status": "ok",
-   "dividend_per_unit": null,
-   "dividend_date": null,
-   "frequency": "無配息（累積型）",
-   "frequency_source": null,
-   "periods_per_year": null,
-   "dividend_12m_per_unit": null,
-   "dividend_12m_count": 0,
-   "annual_yield": null,
-   "annual_yield_12m": null
-  },
-  {
-   "code": "F0892",
-   "name": "富邦台灣核心半導體ETF證券投資信託基金",
-   "short_name": "富邦台灣核心半導體",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/7/F0892",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 30.47,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR5",
-   "type": "資訊科技股",
-   "region": "台灣",
-   "company": "富邦投信",
-   "benchmark": "ICE FactSet台灣核心半導體指數",
-   "returns": {
-    "ytd": 66.81,
-    "m1": -4.6,
-    "m3": -15.85,
-    "m6": -17.89,
-    "y1": 72.65,
-    "y2": 116.38,
-    "y3": 181.66,
-    "y5": 149.54
-   },
-   "std_dev": 49.87,
-   "sharpe": 0.38,
-   "beta": 0.85,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "category": "tech",
-   "sub": "半導體ETF",
-   "boundary": null,
-   "origin": "人工審閱",
-   "status": "ok",
-   "dividend_per_unit": 4.0,
-   "dividend_date": "2026-11-17",
-   "frequency": "半年配",
-   "frequency_source": "依近12個月實際配息次數推算",
-   "periods_per_year": 2,
-   "dividend_12m_per_unit": 6.46,
-   "dividend_12m_count": 2,
-   "annual_yield": 0.262553,
-   "annual_yield_12m": 0.212012
-  },
-  {
-   "code": "NGE5",
-   "name": "野村e科技證券投資信託基金",
-   "short_name": "野村e科技",
-   "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGE5",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "AUT",
-     "name": "聚富變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "FPVA",
-     "name": "卓越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "NUL",
-     "name": "優質理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UL",
-     "name": "靈活理財變額保險",
-     "on_sale": false
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "TWD",
-   "nav": 171.59,
-   "nav_date": "2026-12-04",
-   "risk_level": "RR5",
-   "type": "國內股票開放型科技類",
-   "region": "台灣",
-   "company": "野村投信",
-   "benchmark": "台灣資訊科技指數",
-   "returns": {
-    "ytd": 43.87,
-    "m1": -10.76,
-    "m3": -25.73,
-    "m6": -24.0,
-    "y1": 61.21,
-    "y2": 124.18,
-    "y3": 190.63,
-    "y5": 267.82
-   },
-   "std_dev": 59.82,
+   "std_dev": 62.51,
    "sharpe": 0.3,
-   "beta": 1.39,
+   "beta": 1.45,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "台灣科技",
@@ -560,26 +450,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 56.16,
-   "nav_date": "2026-12-04",
+   "nav": 53.12,
+   "nav_date": "2026-12-07",
    "risk_level": "RR5",
    "type": "資訊科技股",
    "region": "台灣",
    "company": "富邦投信",
    "benchmark": "臺灣資訊科技指數",
    "returns": {
-    "ytd": 51.15,
-    "m1": -3.2,
-    "m3": -10.85,
-    "m6": -10.27,
-    "y1": 60.52,
-    "y2": 112.31,
-    "y3": 246.98,
-    "y5": 269.83
+    "ytd": 43.31,
+    "m1": -0.28,
+    "m3": -16.86,
+    "m6": -13.11,
+    "y1": 50.33,
+    "y2": 101.72,
+    "y3": 231.82,
+    "y5": 253.07
    },
-   "std_dev": 37.9,
-   "sharpe": 0.4,
-   "beta": 1.0,
+   "std_dev": 42.63,
+   "sharpe": 0.33,
+   "beta": 1.05,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "台灣科技ETF",
@@ -593,8 +483,8 @@
    "periods_per_year": 1,
    "dividend_12m_per_unit": 1.199,
    "dividend_12m_count": 1,
-   "annual_yield": 0.02135,
-   "annual_yield_12m": 0.02135
+   "annual_yield": 0.022572,
+   "annual_yield_12m": 0.022572
   },
   {
    "code": "DSE14",
@@ -677,11 +567,11 @@
    "annual_yield_12m": 0.022549
   },
   {
-   "code": "FBE14",
-   "name": "富邦高科技證券投資信託基金",
-   "short_name": "富邦高科技",
+   "code": "NGE5",
+   "name": "野村e科技證券投資信託基金",
+   "short_name": "野村e科技",
    "kind": "境內基金",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBE14",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGE5",
    "products": [
     {
      "code": "UND",
@@ -689,47 +579,87 @@
      "on_sale": true
     },
     {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
+     "code": "AUT",
+     "name": "聚富變額萬能壽險",
+     "on_sale": false
     },
     {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
+     "code": "FPVA",
+     "name": "卓越變額年金保險",
+     "on_sale": false
     },
     {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
+     "code": "NUL",
+     "name": "優質理財變額萬能壽險",
+     "on_sale": false
     },
     {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
+     "code": "UL",
+     "name": "靈活理財變額保險",
+     "on_sale": false
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
     }
    ],
    "currency": "TWD",
-   "nav": 73.41,
-   "nav_date": "2026-12-04",
+   "nav": 158.17,
+   "nav_date": "2026-12-07",
    "risk_level": "RR5",
    "type": "國內股票開放型科技類",
    "region": "台灣",
-   "company": "富邦投信",
+   "company": "野村投信",
    "benchmark": "台灣資訊科技指數",
    "returns": {
-    "ytd": 22.74,
-    "m1": -8.27,
-    "m3": -21.24,
-    "m6": -31.96,
-    "y1": 33.42,
-    "y2": 82.57,
-    "y3": 100.08,
-    "y5": 98.41
+    "ytd": 32.62,
+    "m1": -4.16,
+    "m3": -32.32,
+    "m6": -29.31,
+    "y1": 45.35,
+    "y2": 106.35,
+    "y3": 167.09,
+    "y5": 245.12
    },
-   "std_dev": 53.43,
-   "sharpe": 0.22,
-   "beta": 1.28,
+   "std_dev": 55.79,
+   "sharpe": 0.27,
+   "beta": 1.23,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "台灣科技",
@@ -875,30 +805,100 @@
     }
    ],
    "currency": "USD",
-   "nav": 47.2722,
-   "nav_date": "2026-12-03",
+   "nav": 45.155,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "多重資產型",
    "region": "全球",
    "company": "富邦投信",
    "benchmark": "道瓊全球指數",
    "returns": {
-    "ytd": 28.53,
-    "m1": -5.19,
-    "m3": -16.67,
-    "m6": -32.58,
-    "y1": 30.99,
-    "y2": 82.34,
-    "y3": 165.24,
-    "y5": 130.46
+    "ytd": 22.77,
+    "m1": -8.1,
+    "m3": -22.82,
+    "m6": -34.38,
+    "y1": 24.29,
+    "y2": 70.02,
+    "y3": 156.92,
+    "y5": 120.14
    },
-   "std_dev": 55.05,
-   "sharpe": 0.21,
-   "beta": 3.46,
+   "std_dev": 53.98,
+   "sharpe": 0.18,
+   "beta": 3.07,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "AI主題多重資產",
    "boundary": "名稱含「AI智能新趨勢」，但類型為多重資產型（非純科技股）",
+   "origin": "人工審閱",
+   "status": "ok",
+   "dividend_per_unit": null,
+   "dividend_date": null,
+   "frequency": "無配息（累積型）",
+   "frequency_source": null,
+   "periods_per_year": null,
+   "dividend_12m_per_unit": null,
+   "dividend_12m_count": 0,
+   "annual_yield": null,
+   "annual_yield_12m": null
+  },
+  {
+   "code": "FBE14",
+   "name": "富邦高科技證券投資信託基金",
+   "short_name": "富邦高科技",
+   "kind": "境內基金",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBE14",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "currency": "TWD",
+   "nav": 67.75,
+   "nav_date": "2026-12-07",
+   "risk_level": "RR5",
+   "type": "國內股票開放型科技類",
+   "region": "台灣",
+   "company": "富邦投信",
+   "benchmark": "台灣資訊科技指數",
+   "returns": {
+    "ytd": 13.28,
+    "m1": -2.46,
+    "m3": -28.97,
+    "m6": -35.2,
+    "y1": 20.53,
+    "y2": 68.53,
+    "y3": 83.41,
+    "y5": 86.9
+   },
+   "std_dev": 53.83,
+   "sharpe": 0.17,
+   "beta": 1.2,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "category": "tech",
+   "sub": "台灣科技",
+   "boundary": null,
    "origin": "人工審閱",
    "status": "ok",
    "dividend_per_unit": null,
@@ -930,26 +930,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 148.78,
-   "nav_date": "2026-12-03",
+   "nav": 144.48,
+   "nav_date": "2026-12-04",
    "risk_level": "RR5",
    "type": "資訊科技股",
    "region": "太平洋地區(含日本)",
    "company": "摩根投信",
    "benchmark": "MSCI 綜合亞太科技100等權重淨回報指數",
    "returns": {
-    "ytd": 21.63,
-    "m1": -1.15,
-    "m3": -16.07,
-    "m6": -24.81,
-    "y1": 24.46,
-    "y2": 67.77,
-    "y3": 92.77,
-    "y5": 27.45
+    "ytd": 18.12,
+    "m1": -4.01,
+    "m3": -19.69,
+    "m6": -25.85,
+    "y1": 20.2,
+    "y2": 62.63,
+    "y3": 88.35,
+    "y5": 23.76
    },
-   "std_dev": 47.72,
-   "sharpe": 0.18,
-   "beta": 1.28,
+   "std_dev": 45.61,
+   "sharpe": 0.17,
+   "beta": 1.08,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "資訊科技（亞太）",
@@ -1060,26 +1060,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 23.32,
-   "nav_date": "2026-12-03",
+   "nav": 22.77,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "資訊科技股",
    "region": "美國",
    "company": "富邦投信",
    "benchmark": "NASDAQ-100指數",
    "returns": {
-    "ytd": 13.25,
-    "m1": -1.23,
-    "m3": -1.86,
-    "m6": -6.21,
-    "y1": 12.54,
-    "y2": 30.4,
-    "y3": 80.93,
-    "y5": 103.41
+    "ytd": 11.3,
+    "m1": -3.18,
+    "m3": -5.23,
+    "m6": -7.15,
+    "y1": 10.87,
+    "y2": 28.44,
+    "y3": 77.96,
+    "y5": 99.91
    },
-   "std_dev": 21.89,
-   "sharpe": 0.17,
-   "beta": 0.93,
+   "std_dev": 21.36,
+   "sharpe": 0.15,
+   "beta": 0.9,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "美國科技ETF",
@@ -1910,26 +1910,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 11.35,
-   "nav_date": "2026-12-03",
+   "nav": 11.16,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "多重資產型",
    "region": "台灣,美國,日本,英國,韓國,香港,德國,法國,印度,瑞士,荷蘭,新加坡,大中華地區,芬蘭,西班牙,瑞典,丹麥,奧地利,挪威",
    "company": "安聯投信",
    "benchmark": "道瓊工業",
    "returns": {
-    "ytd": 8.8,
-    "m1": -2.19,
-    "m3": -7.66,
-    "m6": -14.32,
-    "y1": 9.42,
-    "y2": 23.68,
+    "ytd": 6.98,
+    "m1": -2.75,
+    "m3": -9.63,
+    "m6": -15.69,
+    "y1": 6.64,
+    "y2": 20.39,
     "y3": null,
     "y5": null
    },
-   "std_dev": 19.0,
-   "sharpe": 0.14,
-   "beta": 0.55,
+   "std_dev": 19.54,
+   "sharpe": 0.1,
+   "beta": 0.46,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "AI主題多重資產",
@@ -1943,8 +1943,8 @@
    "periods_per_year": 12,
    "dividend_12m_per_unit": 1.018,
    "dividend_12m_count": 12,
-   "annual_yield": 0.102555,
-   "annual_yield_12m": 0.089692
+   "annual_yield": 0.104301,
+   "annual_yield_12m": 0.091219
   },
   {
    "code": "T0757",
@@ -2040,26 +2040,26 @@
     }
    ],
    "currency": "TWD",
-   "nav": 130.95,
-   "nav_date": "2026-12-03",
+   "nav": 127.15,
+   "nav_date": "2026-12-04",
    "risk_level": "RR5",
    "type": "股票型",
    "region": "美國",
    "company": "統一投信",
    "benchmark": "NYSE FANG+ Index",
    "returns": {
-    "ytd": 11.72,
-    "m1": -0.34,
-    "m3": -4.52,
-    "m6": -4.31,
-    "y1": 6.41,
-    "y2": 33.74,
-    "y3": 111.88,
-    "y5": 158.32
+    "ytd": 8.04,
+    "m1": -4.6,
+    "m3": -9.82,
+    "m6": -4.53,
+    "y1": 4.03,
+    "y2": 28.42,
+    "y3": 106.55,
+    "y5": 149.8
    },
-   "std_dev": 27.25,
-   "sharpe": 0.09,
-   "beta": 0.99,
+   "std_dev": 25.49,
+   "sharpe": 0.06,
+   "beta": 0.91,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "美國科技ETF",
@@ -2425,26 +2425,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 133.12,
-   "nav_date": "2026-12-03",
+   "nav": 132.12,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "股票型",
    "region": "美國",
    "company": "摩根投信",
    "benchmark": "羅素1000等權重科技指數(預扣30%所得稅的總報酬淨額)",
    "returns": {
-    "ytd": -2.58,
-    "m1": -2.82,
-    "m3": -9.98,
-    "m6": -18.22,
-    "y1": -1.94,
-    "y2": 12.24,
-    "y3": 57.84,
-    "y5": 37.08
+    "ytd": -3.32,
+    "m1": -4.16,
+    "m3": -11.47,
+    "m6": -17.06,
+    "y1": -3.05,
+    "y2": 8.98,
+    "y3": 56.24,
+    "y5": 36.05
    },
-   "std_dev": 34.81,
-   "sharpe": 0.02,
-   "beta": 1.85,
+   "std_dev": 33.82,
+   "sharpe": 0.01,
+   "beta": 1.54,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "資訊科技（美國）",
@@ -2610,26 +2610,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 1223.05,
-   "nav_date": "2026-12-02",
+   "nav": 1219.7,
+   "nav_date": "2026-12-03",
    "risk_level": "RR4",
    "type": "生物科技",
    "region": "全球",
    "company": "瑞銀投信",
    "benchmark": "MSCI US Investable Market Biotechnology 10/40 Index (r)",
    "returns": {
-    "ytd": 37.82,
-    "m1": 10.68,
-    "m3": 9.32,
-    "m6": 38.25,
-    "y1": 39.06,
-    "y2": 73.4,
-    "y3": 94.3,
-    "y5": 64.18
+    "ytd": 37.44,
+    "m1": 10.14,
+    "m3": 9.15,
+    "m6": 35.88,
+    "y1": 34.79,
+    "y2": 75.86,
+    "y3": 93.77,
+    "y5": 67.36
    },
-   "std_dev": 28.87,
-   "sharpe": 0.36,
-   "beta": 1.09,
+   "std_dev": 28.07,
+   "sharpe": 0.33,
+   "beta": 1.12,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "生技",
@@ -2785,26 +2785,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 226.8,
-   "nav_date": "2026-12-03",
+   "nav": 228.26,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "生物科技",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "NYSE Biotechnology Index",
    "returns": {
-    "ytd": 34.53,
-    "m1": 5.28,
-    "m3": 6.1,
-    "m6": 35.45,
-    "y1": 31.97,
-    "y2": 62.67,
-    "y3": 86.36,
-    "y5": 54.8
+    "ytd": 35.41,
+    "m1": 3.25,
+    "m3": 7.74,
+    "m6": 33.21,
+    "y1": 32.93,
+    "y2": 62.61,
+    "y3": 86.37,
+    "y5": 55.81
    },
-   "std_dev": 24.32,
-   "sharpe": 0.32,
-   "beta": 1.05,
+   "std_dev": 19.8,
+   "sharpe": 0.39,
+   "beta": 1.04,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "生技ETF",
@@ -2818,8 +2818,8 @@
    "periods_per_year": 4,
    "dividend_12m_per_unit": 0.339885,
    "dividend_12m_count": 4,
-   "annual_yield": 0.000197,
-   "annual_yield_12m": 0.001499
+   "annual_yield": 0.000196,
+   "annual_yield_12m": 0.001489
   },
   {
    "code": "PI02",
@@ -2840,26 +2840,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 1369.41,
-   "nav_date": "2026-12-03",
+   "nav": 1389.47,
+   "nav_date": "2026-12-04",
    "risk_level": "RR4",
    "type": "生物科技",
    "region": "全球",
    "company": "百達投顧",
    "benchmark": "MSCI 所有國家世界指數",
    "returns": {
-    "ytd": 21.58,
-    "m1": 10.33,
-    "m3": 1.42,
-    "m6": 24.69,
-    "y1": 23.56,
-    "y2": 66.81,
-    "y3": 110.98,
-    "y5": 79.15
+    "ytd": 23.37,
+    "m1": 12.78,
+    "m3": 3.41,
+    "m6": 23.23,
+    "y1": 24.03,
+    "y2": 70.36,
+    "y3": 108.95,
+    "y5": 81.78
    },
-   "std_dev": 28.56,
-   "sharpe": 0.24,
-   "beta": 1.02,
+   "std_dev": 25.17,
+   "sharpe": 0.27,
+   "beta": 0.92,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "生技",
@@ -3525,25 +3525,25 @@
     }
    ],
    "currency": "USD",
-   "nav": 55.9,
-   "nav_date": "2026-12-03",
+   "nav": 56.74,
+   "nav_date": "2026-12-04",
    "risk_level": "RR3",
    "type": "健康護理股",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "Dow Jones U.S. Select Medical Equipment Index",
    "returns": {
-    "ytd": -9.69,
-    "m1": -0.92,
-    "m3": 3.87,
-    "m6": 15.56,
-    "y1": -11.13,
-    "y2": -7.05,
-    "y3": 11.7,
-    "y5": -7.49
+    "ytd": -8.32,
+    "m1": -5.75,
+    "m3": 6.0,
+    "m6": 14.17,
+    "y1": -9.91,
+    "y2": -6.08,
+    "y3": 13.28,
+    "y5": -6.09
    },
-   "std_dev": 20.99,
-   "sharpe": -0.19,
+   "std_dev": 26.59,
+   "sharpe": -0.12,
    "beta": 1.0,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
@@ -3558,9 +3558,9 @@
    "periods_per_year": 4,
    "dividend_12m_per_unit": 0.262135,
    "dividend_12m_count": 4,
-   "annual_yield": 0.005789,
-   "annual_yield_12m": 0.004689
+   "annual_yield": 0.005703,
+   "annual_yield_12m": 0.00462
   }
  ],
- "updated_at": "2026-12-07T09:18:10+08:00"
+ "updated_at": "2026-12-08T09:27:34+08:00"
 }
