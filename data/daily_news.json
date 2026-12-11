@@ -1,70 +1,70 @@
 {
-  "date": "2026.12.10",
+  "date": "2026.12.11",
   "title": "南恩新聞報報",
-  "date_label": "2026.12.10",
+  "date_label": "2026.12.11",
   "headlines": [
     {
-      "url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
-      "title": "11月出口連37紅寫史上最長紀錄　前11月破8千億美元創高",
+      "url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
+      "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
       "source": "中央社",
-      "time": "2026/12/09"
+      "time": "2026/12/11"
     },
     {
-      "url": "https://www.cw.com.tw/article/5145703",
-      "title": "台幣淪最弱亞幣　撐不起匯價三大主因，還有新的壞消息？何時有轉機？",
-      "source": "天下雜誌",
-      "time": "2026/12/09"
-    },
-    {
-      "url": "https://www.cw.com.tw/article/5145726",
-      "title": "天下晨間新聞：別只看到升息一碼，聯準會真正的鷹派訊號藏在這裡",
-      "source": "天下雜誌",
+      "url": "https://www.ctee.com.tw/news/20261210701309-430501",
+      "title": "AI續旺！台積電前11月營收首破5兆元 Q4財測達陣在望",
+      "source": "工商時報",
       "time": "2026/12/10"
     },
     {
-      "url": "https://www.cna.com.tw/news/ahel/202612090151.aspx",
-      "title": "計程車第三人責任險傷害保障額度　主約、附加超額險擬可併計",
-      "source": "中央社",
+      "url": "https://www.cw.com.tw/article/5145742",
+      "title": "天下晨間新聞：黃仁勳宣布輝達商模巨變，AI設備由售轉租、雲端產業迎變局",
+      "source": "天下雜誌",
+      "time": "2026/12/11"
+    },
+    {
+      "url": "https://www.ctee.com.tw/news/20261209701208-430301",
+      "title": "沒住院就不賠？舊醫療險擬訂通案融通理賠標準 彭金隆：3個月內提報告",
+      "source": "工商時報",
       "time": "2026/12/09"
     },
     {
-      "url": "https://www.cna.com.tw/news/ahel/202612090209.aspx",
-      "title": "搶救腦中風  醫提醒「休息觀望」、「自駕送醫」等NG行為",
+      "url": "https://www.cna.com.tw/news/ahel/202612100078.aspx",
+      "title": "立院攻防癌藥基金　健保署：專款已納20新藥",
       "source": "中央社",
-      "time": "2026/12/09"
+      "time": "2026/12/10"
     }
   ],
   "indices": [
     {
       "name": "道瓊",
-      "value": "50,735.17",
+      "value": "49,148.59",
       "dir": "dn",
-      "change": "-3.63（-0.01%）"
+      "change": "-1,586.58（-3.13%）"
     },
     {
       "name": "標普500",
-      "value": "7,258.07",
-      "dir": "up",
-      "change": "+0.99（+0.01%）"
+      "value": "7,046.57",
+      "dir": "dn",
+      "change": "-211.50（-2.91%）"
     },
     {
       "name": "那斯達克",
-      "value": "24,063.38",
-      "dir": "up",
-      "change": "+37.27（+0.16%）"
+      "value": "23,334.34",
+      "dir": "dn",
+      "change": "-729.04（-3.03%）"
     },
     {
       "name": "台股加權",
-      "value": "38,633.29",
-      "dir": "dn",
-      "change": "-343.52（-0.88%）"
+      "value": "38,880.12",
+      "dir": "up",
+      "change": "+246.83（+0.64%）"
     }
   ],
-  "indices_note": "美股為美東 12/9（週三）收盤（中央社，台北 12/10 見報）；台股為 12/9（週三）收盤（證交所）",
+  "indices_note": "美股為美東 12/10（週四）收盤（中央社，台北 12/11 見報）；台股為 12/10（週四）收盤（證交所）",
   "posters": [
     {
-      "caption": "每日報報 2026.12.10（五大頭條）",
-      "download": "20261210-每日報報-五大頭條.png",
+      "caption": "每日報報 2026.12.11（五大頭條）",
+      "download": "20261211-每日報報-五大頭條.png",
       "thumb": "daily-news/thumb/poster-1-headlines.jpg",
       "full": "daily-news/img/poster-1-headlines.png",
       "download_path": "daily-news/img/poster-1-headlines.png"
@@ -72,143 +72,143 @@
   ],
   "clips": [
     {
-      "caption": "出口連37紅史上最長　前11月破8千億美元",
-      "download": "20261210-剪報-出口連37紅史上最長.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
-      "source": "中央社 2026/12/09",
-      "thumb": "daily-news/thumb/clip-export37.jpg",
-      "full": "daily-news/img/cards/export37.png",
-      "download_path": "daily-news/img/cards/export37.png"
+      "caption": "道瓊重挫1586點　美股四大指數全倒",
+      "download": "20261211-剪報-道瓊重挫1586點.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
+      "source": "中央社 2026/12/11",
+      "thumb": "daily-news/thumb/clip-usstock.jpg",
+      "full": "daily-news/img/cards/usstock.png",
+      "download_path": "daily-news/img/cards/usstock.png"
     },
     {
-      "caption": "台幣淪最弱亞幣　三道買盤消失",
-      "download": "20261210-剪報-台幣淪最弱亞幣.png",
-      "source_url": "https://www.cw.com.tw/article/5145703",
-      "source": "天下雜誌 2026/12/09",
-      "thumb": "daily-news/thumb/clip-twdweak.jpg",
-      "full": "daily-news/img/cards/twdweak.png",
-      "download_path": "daily-news/img/cards/twdweak.png"
+      "caption": "台積電前11月營收首破5兆",
+      "download": "20261211-剪報-台積電前11月營收首破5兆.png",
+      "source_url": "https://www.ctee.com.tw/news/20261210701309-430501",
+      "source": "工商時報 2026/12/10",
+      "thumb": "daily-news/thumb/clip-tsmc5t.jpg",
+      "full": "daily-news/img/cards/tsmc5t.png",
+      "download_path": "daily-news/img/cards/tsmc5t.png"
     },
     {
-      "caption": "Fed升息1碼　點陣圖示明年再升2碼",
-      "download": "20261210-剪報-Fed升息1碼.png",
-      "source_url": "https://www.cw.com.tw/article/5145726",
-      "source": "天下雜誌 2026/12/10",
-      "thumb": "daily-news/thumb/clip-fedhawk.jpg",
-      "full": "daily-news/img/cards/fedhawk.png",
-      "download_path": "daily-news/img/cards/fedhawk.png"
+      "caption": "輝達商模巨變　AI設備由售轉租",
+      "download": "20261211-剪報-輝達商模巨變.png",
+      "source_url": "https://www.cw.com.tw/article/5145742",
+      "source": "天下雜誌 2026/12/11",
+      "thumb": "daily-news/thumb/clip-nvlease.jpg",
+      "full": "daily-news/img/cards/nvlease.png",
+      "download_path": "daily-news/img/cards/nvlease.png"
     },
     {
-      "caption": "張忠謀不認為台積是矽盾　美廠成本約2倍",
-      "download": "20261210-剪報-張忠謀不認為台積是矽盾.png",
-      "source_url": "https://www.ctee.com.tw/news/20261209701966-430501",
+      "caption": "中信金擬逾300億　併安泰銀",
+      "download": "20261211-剪報-中信金擬逾300億.png",
+      "source_url": "https://www.ctee.com.tw/news/20261210701405-430304",
+      "source": "工商時報 2026/12/10",
+      "thumb": "daily-news/thumb/clip-ctbc.jpg",
+      "full": "daily-news/img/cards/ctbc.png",
+      "download_path": "daily-news/img/cards/ctbc.png"
+    },
+    {
+      "caption": "輝達恐因台廠受罰　技嘉一度跌8%",
+      "download": "20261211-剪報-輝達恐因台廠受罰.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202612100013/",
+      "source": "今周刊 2026/12/10",
+      "thumb": "daily-news/thumb/clip-nvtw.jpg",
+      "full": "daily-news/img/cards/nvtw.png",
+      "download_path": "daily-news/img/cards/nvtw.png"
+    },
+    {
+      "caption": "台股漲246點　39K得而復失",
+      "download": "20261211-剪報-台股漲246點.png",
+      "source_url": "https://www.ctee.com.tw/news/20261210701361-430201",
+      "source": "工商時報 2026/12/10",
+      "thumb": "daily-news/thumb/clip-twse.jpg",
+      "full": "daily-news/img/cards/twse.png",
+      "download_path": "daily-news/img/cards/twse.png"
+    },
+    {
+      "caption": "舊醫療險門診手術　擬訂通案融通理賠",
+      "download": "20261211-剪報-舊醫療險門診手術.png",
+      "source_url": "https://www.ctee.com.tw/news/20261209701208-430301",
       "source": "工商時報 2026/12/09",
-      "thumb": "daily-news/thumb/clip-morris.jpg",
-      "full": "daily-news/img/cards/morris.png",
-      "download_path": "daily-news/img/cards/morris.png"
+      "thumb": "daily-news/thumb/clip-oldmed.jpg",
+      "full": "daily-news/img/cards/oldmed.png",
+      "download_path": "daily-news/img/cards/oldmed.png"
     },
     {
-      "caption": "半導體設備估連5年創高　2028年衝2790億美元",
-      "download": "20261210-剪報-半導體設備估連5年創高.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612090301.aspx",
-      "source": "中央社 2026/12/09",
-      "thumb": "daily-news/thumb/clip-semieq.jpg",
-      "full": "daily-news/img/cards/semieq.png",
-      "download_path": "daily-news/img/cards/semieq.png"
+      "caption": "假車禍詐保近4千萬　涉勾結醫師",
+      "download": "20261211-剪報-假車禍詐保近4千萬.png",
+      "source_url": "https://www.cna.com.tw/news/asoc/202612100109.aspx",
+      "source": "中央社 2026/12/10",
+      "thumb": "daily-news/thumb/clip-fraud.jpg",
+      "full": "daily-news/img/cards/fraud.png",
+      "download_path": "daily-news/img/cards/fraud.png"
     },
     {
-      "caption": "台股跌343點　創意逆勢奪回股后",
-      "download": "20261210-剪報-台股跌343點.png",
-      "source_url": "https://www.ctee.com.tw/news/20261209701185-430201",
-      "source": "工商時報 2026/12/09",
-      "thumb": "daily-news/thumb/clip-twse343.jpg",
-      "full": "daily-news/img/cards/twse343.png",
-      "download_path": "daily-news/img/cards/twse343.png"
+      "caption": "高息ETF逆勢吸金　0056月增1.6萬戶",
+      "download": "20261211-剪報-高息ETF逆勢吸金.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612100010/",
+      "source": "今周刊 2026/12/10",
+      "thumb": "daily-news/thumb/clip-hidiv.jpg",
+      "full": "daily-news/img/cards/hidiv.png",
+      "download_path": "daily-news/img/cards/hidiv.png"
     },
     {
-      "caption": "計程車第三人責任險　主約超額險擬併計",
-      "download": "20261210-剪報-計程車第三人責任險.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202612090151.aspx",
-      "source": "中央社 2026/12/09",
-      "thumb": "daily-news/thumb/clip-taxi3rd.jpg",
-      "full": "daily-news/img/cards/taxi3rd.png",
-      "download_path": "daily-news/img/cards/taxi3rd.png"
+      "caption": "以房養老、留房養老　2招讓房產變退休金",
+      "download": "20261211-剪報-以房養老、留房養老.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183012/post/202612100009/",
+      "source": "今周刊 2026/12/10",
+      "thumb": "daily-news/thumb/clip-revmort.jpg",
+      "full": "daily-news/img/cards/revmort.png",
+      "download_path": "daily-news/img/cards/revmort.png"
     },
     {
-      "caption": "壽險業CSM餘額衝2.74兆　獲利大水庫",
-      "download": "20261210-剪報-壽險業CSM餘額衝2.74兆.png",
-      "source_url": "https://www.ctee.com.tw/news/20261209700096-430305",
-      "source": "工商時報 2026/12/09",
-      "thumb": "daily-news/thumb/clip-csm274.jpg",
-      "full": "daily-news/img/cards/csm274.png",
-      "download_path": "daily-news/img/cards/csm274.png"
+      "caption": "老後不敢花錢？　把資產轉成生活品質",
+      "download": "20261211-剪報-老後不敢花錢.png",
+      "source_url": "https://www.cw.com.tw/article/5145700",
+      "source": "天下雜誌 2026/12/08",
+      "thumb": "daily-news/thumb/clip-spend.jpg",
+      "full": "daily-news/img/cards/spend.png",
+      "download_path": "daily-news/img/cards/spend.png"
     },
     {
-      "caption": "TISA租稅優惠挨批排除弱勢　拚明年立法",
-      "download": "20261210-剪報-TISA租稅優惠挨批排除弱勢.png",
-      "source_url": "https://www.ctee.com.tw/news/20261209700684-430301",
-      "source": "工商時報 2026/12/09",
-      "thumb": "daily-news/thumb/clip-tisa.jpg",
-      "full": "daily-news/img/cards/tisa.png",
-      "download_path": "daily-news/img/cards/tisa.png"
+      "caption": "癌藥專款已納20新藥　藥費約70億元",
+      "download": "20261211-剪報-癌藥專款已納20新藥.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612100078.aspx",
+      "source": "中央社 2026/12/10",
+      "thumb": "daily-news/thumb/clip-cancerdrug.jpg",
+      "full": "daily-news/img/cards/cancerdrug.png",
+      "download_path": "daily-news/img/cards/cancerdrug.png"
     },
     {
-      "caption": "00919配息1.25元創新高　12/16除息",
-      "download": "20261210-剪報-00919配息1.25元創新高.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612090022/",
-      "source": "今周刊 2026/12/09",
-      "thumb": "daily-news/thumb/clip-etf919.jpg",
-      "full": "daily-news/img/cards/etf919.png",
-      "download_path": "daily-news/img/cards/etf919.png"
+      "caption": "印度立百病毒6確診5死　疾管署示警",
+      "download": "20261211-剪報-印度立百病毒6確診5死.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612100288.aspx",
+      "source": "中央社 2026/12/10",
+      "thumb": "daily-news/thumb/clip-nipah.jpg",
+      "full": "daily-news/img/cards/nipah.png",
+      "download_path": "daily-news/img/cards/nipah.png"
     },
     {
-      "caption": "60歲想退休別只靠股市　5步驟規劃",
-      "download": "20261210-剪報-60歲想退休別只靠股市.png",
-      "source_url": "https://www.cw.com.tw/article/5145720",
-      "source": "天下雜誌 2026/12/09",
-      "thumb": "daily-news/thumb/clip-retire60.jpg",
-      "full": "daily-news/img/cards/retire60.png",
-      "download_path": "daily-news/img/cards/retire60.png"
+      "caption": "名醫抗癌10年未復發　早餐這樣改",
+      "download": "20261211-剪報-名醫抗癌10年未復發.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612080049/",
+      "source": "今周刊 2026/12/08",
+      "thumb": "daily-news/thumb/clip-lungcancer.jpg",
+      "full": "daily-news/img/cards/lungcancer.png",
+      "download_path": "daily-news/img/cards/lungcancer.png"
     },
     {
-      "caption": "搶救腦中風　別休息觀望、別自駕送醫",
-      "download": "20261210-剪報-搶救腦中風.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202612090209.aspx",
-      "source": "中央社 2026/12/09",
-      "thumb": "daily-news/thumb/clip-stroke.jpg",
-      "full": "daily-news/img/cards/stroke.png",
-      "download_path": "daily-news/img/cards/stroke.png"
-    },
-    {
-      "caption": "私人護理師月薪30萬　健保設專戶抵稅？",
-      "download": "20261210-剪報-私人護理師月薪30萬.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612090051/",
-      "source": "今周刊 2026/12/09",
-      "thumb": "daily-news/thumb/clip-nurse30.jpg",
-      "full": "daily-news/img/cards/nurse30.png",
-      "download_path": "daily-news/img/cards/nurse30.png"
-    },
-    {
-      "caption": "降低失智風險　營養師推10種健腦食物",
-      "download": "20261210-剪報-降低失智風險.png",
-      "source_url": "https://www.cw.com.tw/article/5145476",
-      "source": "天下雜誌 2026/12/09",
-      "thumb": "daily-news/thumb/clip-brainfood.jpg",
-      "full": "daily-news/img/cards/brainfood.png",
-      "download_path": "daily-news/img/cards/brainfood.png"
-    },
-    {
-      "caption": "64歲體脂率10％　名醫：早餐不吃主食",
-      "download": "20261210-剪報-64歲體脂率10％.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612090083/",
-      "source": "今周刊 2026/12/09",
-      "thumb": "daily-news/thumb/clip-heartdoc.jpg",
-      "full": "daily-news/img/cards/heartdoc.png",
-      "download_path": "daily-news/img/cards/heartdoc.png"
+      "caption": "60歲後伏地挺身　目標連續10至15下",
+      "download": "20261211-剪報-60歲後伏地挺身.png",
+      "source_url": "https://www.cw.com.tw/article/5145677",
+      "source": "天下雜誌 2026/12/08",
+      "thumb": "daily-news/thumb/clip-pushup.jpg",
+      "full": "daily-news/img/cards/pushup.png",
+      "download_path": "daily-news/img/cards/pushup.png"
     }
   ],
-  "zip": "daily-news/news-20261210-all.zip",
+  "zip": "daily-news/news-20261211-all.zip",
   "page": "daily-news/",
   "source_repo": "https://dashin-team.github.io/daily-news/",
-  "synced_at": "2026/12/10 08:06"
+  "synced_at": "2026/12/11 08:03"
 }
