@@ -1,70 +1,70 @@
 {
-  "date": "2026.12.11",
+  "date": "2026.12.12",
   "title": "南恩新聞報報",
-  "date_label": "2026.12.11",
+  "date_label": "2026.12.12",
   "headlines": [
     {
-      "url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
-      "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+      "url": "https://www.ctee.com.tw/news/20261211701073-430201",
+      "title": "史上第6大跌點！台股重挫2,065點 ABF載板四雄全躺平",
+      "source": "工商時報",
+      "time": "2026/12/11"
+    },
+    {
+      "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+      "title": "股匯雙殺台股重挫2千點　新台幣收33.096元逾半個月低點",
       "source": "中央社",
       "time": "2026/12/11"
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261210701309-430501",
-      "title": "AI續旺！台積電前11月營收首破5兆元 Q4財測達陣在望",
-      "source": "工商時報",
-      "time": "2026/12/10"
-    },
-    {
-      "url": "https://www.cw.com.tw/article/5145742",
-      "title": "天下晨間新聞：黃仁勳宣布輝達商模巨變，AI設備由售轉租、雲端產業迎變局",
-      "source": "天下雜誌",
+      "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
+      "title": "台化南亞結盟富邦砸300億建AIDC　預計2027年底供水電",
+      "source": "中央社",
       "time": "2026/12/11"
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261209701208-430301",
-      "title": "沒住院就不賠？舊醫療險擬訂通案融通理賠標準 彭金隆：3個月內提報告",
+      "url": "https://www.ctee.com.tw/news/20261211700324-430305",
+      "title": "分紅保單夯 監理聚焦3大方向",
       "source": "工商時報",
-      "time": "2026/12/09"
+      "time": "2026/12/11"
     },
     {
-      "url": "https://www.cna.com.tw/news/ahel/202612100078.aspx",
-      "title": "立院攻防癌藥基金　健保署：專款已納20新藥",
+      "url": "https://www.cna.com.tw/news/ahel/202612110253.aspx",
+      "title": "反對藥品差額負擔「一刀切」  製藥公會：不利公平競爭",
       "source": "中央社",
-      "time": "2026/12/10"
+      "time": "2026/12/11"
     }
   ],
   "indices": [
     {
       "name": "道瓊",
-      "value": "49,148.59",
+      "value": "48,993.88",
       "dir": "dn",
-      "change": "-1,586.58（-3.13%）"
+      "change": "-154.71（-0.31%）"
     },
     {
       "name": "標普500",
-      "value": "7,046.57",
-      "dir": "dn",
-      "change": "-211.50（-2.91%）"
+      "value": "7,066.17",
+      "dir": "up",
+      "change": "+19.60（+0.28%）"
     },
     {
       "name": "那斯達克",
-      "value": "23,334.34",
-      "dir": "dn",
-      "change": "-729.04（-3.03%）"
+      "value": "23,587.96",
+      "dir": "up",
+      "change": "+253.62（+1.09%）"
     },
     {
       "name": "台股加權",
-      "value": "38,880.12",
-      "dir": "up",
-      "change": "+246.83（+0.64%）"
+      "value": "36,814.39",
+      "dir": "dn",
+      "change": "-2,065.73（-5.31%）"
     }
   ],
-  "indices_note": "美股為美東 12/10（週四）收盤（中央社，台北 12/11 見報）；台股為 12/10（週四）收盤（證交所）",
+  "indices_note": "美股為美東 12/11（週五）收盤（中央社，台北 12/12 見報）；台股為 12/11（週五）收盤（證交所）",
   "posters": [
     {
-      "caption": "每日報報 2026.12.11（五大頭條）",
-      "download": "20261211-每日報報-五大頭條.png",
+      "caption": "每日報報 2026.12.12（五大頭條）",
+      "download": "20261212-每日報報-五大頭條.png",
       "thumb": "daily-news/thumb/poster-1-headlines.jpg",
       "full": "daily-news/img/poster-1-headlines.png",
       "download_path": "daily-news/img/poster-1-headlines.png"
@@ -72,143 +72,143 @@
   ],
   "clips": [
     {
-      "caption": "道瓊重挫1586點　美股四大指數全倒",
-      "download": "20261211-剪報-道瓊重挫1586點.png",
-      "source_url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
-      "source": "中央社 2026/12/11",
-      "thumb": "daily-news/thumb/clip-usstock.jpg",
-      "full": "daily-news/img/cards/usstock.png",
-      "download_path": "daily-news/img/cards/usstock.png"
-    },
-    {
-      "caption": "台積電前11月營收首破5兆",
-      "download": "20261211-剪報-台積電前11月營收首破5兆.png",
-      "source_url": "https://www.ctee.com.tw/news/20261210701309-430501",
-      "source": "工商時報 2026/12/10",
-      "thumb": "daily-news/thumb/clip-tsmc5t.jpg",
-      "full": "daily-news/img/cards/tsmc5t.png",
-      "download_path": "daily-news/img/cards/tsmc5t.png"
-    },
-    {
-      "caption": "輝達商模巨變　AI設備由售轉租",
-      "download": "20261211-剪報-輝達商模巨變.png",
-      "source_url": "https://www.cw.com.tw/article/5145742",
-      "source": "天下雜誌 2026/12/11",
-      "thumb": "daily-news/thumb/clip-nvlease.jpg",
-      "full": "daily-news/img/cards/nvlease.png",
-      "download_path": "daily-news/img/cards/nvlease.png"
-    },
-    {
-      "caption": "中信金擬逾300億　併安泰銀",
-      "download": "20261211-剪報-中信金擬逾300億.png",
-      "source_url": "https://www.ctee.com.tw/news/20261210701405-430304",
-      "source": "工商時報 2026/12/10",
-      "thumb": "daily-news/thumb/clip-ctbc.jpg",
-      "full": "daily-news/img/cards/ctbc.png",
-      "download_path": "daily-news/img/cards/ctbc.png"
-    },
-    {
-      "caption": "輝達恐因台廠受罰　技嘉一度跌8%",
-      "download": "20261211-剪報-輝達恐因台廠受罰.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183008/post/202612100013/",
-      "source": "今周刊 2026/12/10",
-      "thumb": "daily-news/thumb/clip-nvtw.jpg",
-      "full": "daily-news/img/cards/nvtw.png",
-      "download_path": "daily-news/img/cards/nvtw.png"
-    },
-    {
-      "caption": "台股漲246點　39K得而復失",
-      "download": "20261211-剪報-台股漲246點.png",
-      "source_url": "https://www.ctee.com.tw/news/20261210701361-430201",
-      "source": "工商時報 2026/12/10",
+      "caption": "台股崩2065點　史上第6大跌點",
+      "download": "20261212-剪報-台股崩2065點.png",
+      "source_url": "https://www.ctee.com.tw/news/20261211701073-430201",
+      "source": "工商時報 2026/12/11",
       "thumb": "daily-news/thumb/clip-twse.jpg",
       "full": "daily-news/img/cards/twse.png",
       "download_path": "daily-news/img/cards/twse.png"
     },
     {
-      "caption": "舊醫療險門診手術　擬訂通案融通理賠",
-      "download": "20261211-剪報-舊醫療險門診手術.png",
-      "source_url": "https://www.ctee.com.tw/news/20261209701208-430301",
-      "source": "工商時報 2026/12/09",
-      "thumb": "daily-news/thumb/clip-oldmed.jpg",
-      "full": "daily-news/img/cards/oldmed.png",
-      "download_path": "daily-news/img/cards/oldmed.png"
+      "caption": "股匯雙殺　新台幣貶至33.096元",
+      "download": "20261212-剪報-股匯雙殺.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+      "source": "中央社 2026/12/11",
+      "thumb": "daily-news/thumb/clip-twd.jpg",
+      "full": "daily-news/img/cards/twd.png",
+      "download_path": "daily-news/img/cards/twd.png"
     },
     {
-      "caption": "假車禍詐保近4千萬　涉勾結醫師",
-      "download": "20261211-剪報-假車禍詐保近4千萬.png",
-      "source_url": "https://www.cna.com.tw/news/asoc/202612100109.aspx",
-      "source": "中央社 2026/12/10",
-      "thumb": "daily-news/thumb/clip-fraud.jpg",
-      "full": "daily-news/img/cards/fraud.png",
-      "download_path": "daily-news/img/cards/fraud.png"
+      "caption": "台化南亞結盟富邦　砸300億建AIDC",
+      "download": "20261212-剪報-台化南亞結盟富邦.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
+      "source": "中央社 2026/12/11",
+      "thumb": "daily-news/thumb/clip-aidc.jpg",
+      "full": "daily-news/img/cards/aidc.png",
+      "download_path": "daily-news/img/cards/aidc.png"
     },
     {
-      "caption": "高息ETF逆勢吸金　0056月增1.6萬戶",
-      "download": "20261211-剪報-高息ETF逆勢吸金.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612100010/",
+      "caption": "升息預期壓頂　聯準會會終結牛市？",
+      "download": "20261212-剪報-升息預期壓頂.png",
+      "source_url": "https://www.cw.com.tw/article/5145752",
+      "source": "天下雜誌 2026/12/11",
+      "thumb": "daily-news/thumb/clip-fedbull.jpg",
+      "full": "daily-news/img/cards/fedbull.png",
+      "download_path": "daily-news/img/cards/fedbull.png"
+    },
+    {
+      "caption": "上市公司11月營收6.35兆　年增52%",
+      "download": "20261212-剪報-上市公司11月營收6.35兆.png",
+      "source_url": "https://www.cna.com.tw/news/afe/202612110205.aspx",
+      "source": "中央社 2026/12/11",
+      "thumb": "daily-news/thumb/clip-rev.jpg",
+      "full": "daily-news/img/cards/rev.png",
+      "download_path": "daily-news/img/cards/rev.png"
+    },
+    {
+      "caption": "預售屋解約破5千筆　創申報以來新高",
+      "download": "20261212-剪報-預售屋解約破5千筆.png",
+      "source_url": "https://www.cw.com.tw/article/5145761",
+      "source": "天下雜誌 2026/12/11",
+      "thumb": "daily-news/thumb/clip-presale.jpg",
+      "full": "daily-news/img/cards/presale.png",
+      "download_path": "daily-news/img/cards/presale.png"
+    },
+    {
+      "caption": "分紅保單夯　監理聚焦3大方向",
+      "download": "20261212-剪報-分紅保單夯.png",
+      "source_url": "https://www.ctee.com.tw/news/20261211700324-430305",
+      "source": "工商時報 2026/12/11",
+      "thumb": "daily-news/thumb/clip-par.jpg",
+      "full": "daily-news/img/cards/par.png",
+      "download_path": "daily-news/img/cards/par.png"
+    },
+    {
+      "caption": "跨年贈與免稅1,034萬　保單怎麼送有眉角",
+      "download": "20261212-剪報-跨年贈與免稅1,034萬.png",
+      "source_url": "https://www.ctee.com.tw/news/20261211701136-430103",
+      "source": "工商時報 2026/12/11",
+      "thumb": "daily-news/thumb/clip-gift.jpg",
+      "full": "daily-news/img/cards/gift.png",
+      "download_path": "daily-news/img/cards/gift.png"
+    },
+    {
+      "caption": "退休金存多少才夠？　4%法則反推目標",
+      "download": "20261212-剪報-退休金存多少才夠.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612100032/",
       "source": "今周刊 2026/12/10",
-      "thumb": "daily-news/thumb/clip-hidiv.jpg",
-      "full": "daily-news/img/cards/hidiv.png",
-      "download_path": "daily-news/img/cards/hidiv.png"
+      "thumb": "daily-news/thumb/clip-withdraw.jpg",
+      "full": "daily-news/img/cards/withdraw.png",
+      "download_path": "daily-news/img/cards/withdraw.png"
     },
     {
-      "caption": "以房養老、留房養老　2招讓房產變退休金",
-      "download": "20261211-剪報-以房養老、留房養老.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183012/post/202612100009/",
-      "source": "今周刊 2026/12/10",
-      "thumb": "daily-news/thumb/clip-revmort.jpg",
-      "full": "daily-news/img/cards/revmort.png",
-      "download_path": "daily-news/img/cards/revmort.png"
+      "caption": "0050、0056暴殺　施昇輝：敢套牢就買",
+      "download": "20261212-剪報-0050、0056暴殺.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612110011/",
+      "source": "今周刊 2026/12/11",
+      "thumb": "daily-news/thumb/clip-etf.jpg",
+      "full": "daily-news/img/cards/etf.png",
+      "download_path": "daily-news/img/cards/etf.png"
     },
     {
-      "caption": "老後不敢花錢？　把資產轉成生活品質",
-      "download": "20261211-剪報-老後不敢花錢.png",
-      "source_url": "https://www.cw.com.tw/article/5145700",
-      "source": "天下雜誌 2026/12/08",
-      "thumb": "daily-news/thumb/clip-spend.jpg",
-      "full": "daily-news/img/cards/spend.png",
-      "download_path": "daily-news/img/cards/spend.png"
+      "caption": "有房卻付不出看護費　退休光有錢不夠",
+      "download": "20261212-剪報-有房卻付不出看護費.png",
+      "source_url": "https://www.ctee.com.tw/news/20261210700004-431001",
+      "source": "工商時報 2026/12/10",
+      "thumb": "daily-news/thumb/clip-care.jpg",
+      "full": "daily-news/img/cards/care.png",
+      "download_path": "daily-news/img/cards/care.png"
     },
     {
-      "caption": "癌藥專款已納20新藥　藥費約70億元",
-      "download": "20261211-剪報-癌藥專款已納20新藥.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202612100078.aspx",
-      "source": "中央社 2026/12/10",
-      "thumb": "daily-news/thumb/clip-cancerdrug.jpg",
-      "full": "daily-news/img/cards/cancerdrug.png",
-      "download_path": "daily-news/img/cards/cancerdrug.png"
+      "caption": "藥品差額負擔　製藥業反對一刀切",
+      "download": "20261212-剪報-藥品差額負擔.png",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612110253.aspx",
+      "source": "中央社 2026/12/11",
+      "thumb": "daily-news/thumb/clip-drugdiff.jpg",
+      "full": "daily-news/img/cards/drugdiff.png",
+      "download_path": "daily-news/img/cards/drugdiff.png"
     },
     {
-      "caption": "印度立百病毒6確診5死　疾管署示警",
-      "download": "20261211-剪報-印度立百病毒6確診5死.png",
-      "source_url": "https://www.cna.com.tw/news/ahel/202612100288.aspx",
-      "source": "中央社 2026/12/10",
-      "thumb": "daily-news/thumb/clip-nipah.jpg",
-      "full": "daily-news/img/cards/nipah.png",
-      "download_path": "daily-news/img/cards/nipah.png"
+      "caption": "產後心理風險被誇大？　多數媽媽更平穩",
+      "download": "20261212-剪報-產後心理風險被誇大.png",
+      "source_url": "https://www.cw.com.tw/article/5145768",
+      "source": "天下雜誌 2026/12/12",
+      "thumb": "daily-news/thumb/clip-postpartum.jpg",
+      "full": "daily-news/img/cards/postpartum.png",
+      "download_path": "daily-news/img/cards/postpartum.png"
     },
     {
-      "caption": "名醫抗癌10年未復發　早餐這樣改",
-      "download": "20261211-剪報-名醫抗癌10年未復發.png",
-      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612080049/",
-      "source": "今周刊 2026/12/08",
-      "thumb": "daily-news/thumb/clip-lungcancer.jpg",
-      "full": "daily-news/img/cards/lungcancer.png",
-      "download_path": "daily-news/img/cards/lungcancer.png"
+      "caption": "沖繩奶奶90多歲還能跳舞　祕訣是打掃",
+      "download": "20261212-剪報-沖繩奶奶90多歲還能跳舞.png",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183029/post/202612110031/",
+      "source": "今周刊 2026/12/11",
+      "thumb": "daily-news/thumb/clip-okinawa.jpg",
+      "full": "daily-news/img/cards/okinawa.png",
+      "download_path": "daily-news/img/cards/okinawa.png"
     },
     {
-      "caption": "60歲後伏地挺身　目標連續10至15下",
-      "download": "20261211-剪報-60歲後伏地挺身.png",
-      "source_url": "https://www.cw.com.tw/article/5145677",
-      "source": "天下雜誌 2026/12/08",
-      "thumb": "daily-news/thumb/clip-pushup.jpg",
-      "full": "daily-news/img/cards/pushup.png",
-      "download_path": "daily-news/img/cards/pushup.png"
+      "caption": "12-3-30健走法　不跑跳也能練腿力",
+      "download": "20261212-剪報-12-3-30健走法.png",
+      "source_url": "https://www.cw.com.tw/article/5143582",
+      "source": "天下雜誌 2026/12/11",
+      "thumb": "daily-news/thumb/clip-walk.jpg",
+      "full": "daily-news/img/cards/walk.png",
+      "download_path": "daily-news/img/cards/walk.png"
     }
   ],
-  "zip": "daily-news/news-20261211-all.zip",
+  "zip": "daily-news/news-20261212-all.zip",
   "page": "daily-news/",
   "source_repo": "https://dashin-team.github.io/daily-news/",
-  "synced_at": "2026/12/11 08:03"
+  "synced_at": "2026/12/12 07:56"
 }
