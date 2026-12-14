@@ -78,16 +78,16 @@
      "on_sale": false
     }
    ],
-   "nav": 34.74,
-   "nav_date": "2026-12-09",
+   "nav": 34.75,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.59,
    "dividend_date": "2026-12-02",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.2038,
+   "annual_yield": 0.203741,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 7.08,
-   "return_1y": "0.75",
+   "return_1y": "0.32",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -170,16 +170,16 @@
      "on_sale": false
     }
    ],
-   "nav": 34.43,
-   "nav_date": "2026-12-09",
+   "nav": 34.28,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.51,
    "dividend_date": "2026-12-02",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.177752,
+   "annual_yield": 0.17853,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 6.12,
-   "return_1y": "-1.80",
+   "return_1y": "-2.28",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -262,16 +262,16 @@
      "on_sale": false
     }
    ],
-   "nav": 6.94,
-   "nav_date": "2026-12-09",
+   "nav": 6.93,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.0623,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.107723,
+   "annual_yield": 0.107879,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.7848,
-   "return_1y": "0.09",
+   "return_1y": "-0.32",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -304,6 +304,26 @@
      "on_sale": true
     },
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -394,16 +414,16 @@
      "on_sale": false
     }
    ],
-   "nav": 69.83,
-   "nav_date": "2026-12-09",
+   "nav": 69.69,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.586,
    "dividend_date": "2026-12-08",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.100702,
+   "annual_yield": 0.100904,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 7.984,
-   "return_1y": "4.82",
+   "return_1y": "4.85",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -430,6 +450,26 @@
    "risk_level": "RR3",
    "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/20/ACC3",
    "products": [
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
     {
      "code": "VCAT",
      "name": "真好利變額年金保險",
@@ -506,16 +546,16 @@
      "on_sale": false
     }
    ],
-   "nav": 8.75,
-   "nav_date": "2026-12-09",
+   "nav": 8.59,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.075,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.102857,
+   "annual_yield": 0.104773,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.8957,
-   "return_1y": "3.26",
+   "return_1y": "0.94",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -548,6 +588,26 @@
      "on_sale": true
     },
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -583,16 +643,16 @@
      "on_sale": true
     }
    ],
-   "nav": 7.1316,
-   "nav_date": "2026-12-09",
+   "nav": 7.0697,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.0607,
    "dividend_date": "2026-12-01",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.102137,
+   "annual_yield": 0.103031,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.7284,
-   "return_1y": "0.06",
+   "return_1y": "-1.00",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -625,6 +685,26 @@
      "on_sale": true
     },
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -660,16 +740,16 @@
      "on_sale": true
     }
    ],
-   "nav": 129.2585,
-   "nav_date": "2026-12-09",
+   "nav": 129.2243,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 1.084531,
    "dividend_date": "2026-11-19",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.100685,
+   "annual_yield": 0.100711,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 13.927128,
-   "return_1y": "6.90",
+   "return_1y": "6.80",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -702,6 +782,26 @@
      "on_sale": true
     },
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -737,16 +837,16 @@
      "on_sale": true
     }
    ],
-   "nav": 10.97,
-   "nav_date": "2026-12-09",
+   "nav": 10.77,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.0928,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.101513,
+   "annual_yield": 0.103398,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 1.1136,
-   "return_1y": "-2.26",
+   "return_1y": "-4.36",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -776,6 +876,26 @@
     {
      "code": "UND",
      "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
      "on_sale": true
     },
     {
@@ -869,16 +989,16 @@
      "on_sale": false
     }
    ],
-   "nav": 9.05,
-   "nav_date": "2026-12-09",
+   "nav": 9.06,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.0622,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.082475,
+   "annual_yield": 0.082384,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.7646,
-   "return_1y": "3.08",
+   "return_1y": "3.09",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -946,16 +1066,16 @@
      "on_sale": false
     }
    ],
-   "nav": 4.15,
-   "nav_date": "2026-12-09",
+   "nav": 4.13,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.034,
    "dividend_date": "2026-12-01",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.098313,
+   "annual_yield": 0.098789,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.408,
-   "return_1y": "4.95",
+   "return_1y": "3.73",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -985,6 +1105,26 @@
     {
      "code": "UND",
      "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
      "on_sale": true
     },
     {
@@ -1078,16 +1218,16 @@
      "on_sale": false
     }
    ],
-   "nav": 7.9153,
-   "nav_date": "2026-12-09",
+   "nav": 7.7847,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.06,
    "dividend_date": "2026-11-16",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.090963,
+   "annual_yield": 0.092489,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.67,
-   "return_1y": "0.47",
+   "return_1y": "-0.98",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1117,6 +1257,16 @@
     {
      "code": "UND",
      "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
      "on_sale": true
     },
     {
@@ -1175,16 +1325,16 @@
      "on_sale": false
     }
    ],
-   "nav": 6.11,
-   "nav_date": "2026-12-09",
+   "nav": 5.99,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.0432,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.084845,
+   "annual_yield": 0.086544,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.5126,
-   "return_1y": "4.77",
+   "return_1y": "2.23",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1252,16 +1402,16 @@
      "on_sale": false
     }
    ],
-   "nav": 100.8367,
-   "nav_date": "2026-12-09",
+   "nav": 100.7686,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.595563,
    "dividend_date": "2026-11-19",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.070875,
+   "annual_yield": 0.070922,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 7.494167,
-   "return_1y": "2.33",
+   "return_1y": "2.42",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1291,6 +1441,26 @@
     {
      "code": "UND",
      "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
      "on_sale": true
     },
     {
@@ -1384,16 +1554,16 @@
      "on_sale": false
     }
    ],
-   "nav": 10.34,
-   "nav_date": "2026-12-09",
+   "nav": 10.29,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.058,
    "dividend_date": "2026-12-01",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.067311,
+   "annual_yield": 0.067638,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 0.684,
-   "return_1y": "2.29",
+   "return_1y": "1.14",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1426,6 +1596,26 @@
      "on_sale": true
     },
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -1461,16 +1651,16 @@
      "on_sale": true
     }
    ],
-   "nav": 65.45,
-   "nav_date": "2026-12-09",
+   "nav": 64.31,
+   "nav_date": "2026-12-11",
    "dividend_per_unit": 0.8322,
    "dividend_date": "2026-11-30",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.152581,
+   "annual_yield": 0.155285,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 9.9864,
-   "return_1y": "-3.87",
+   "return_1y": "-5.75",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1498,6 +1688,26 @@
    "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/10/DST3",
    "products": [
     {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
      "code": "VCAT",
      "name": "真好利變額年金保險",
      "on_sale": true
@@ -1533,16 +1743,16 @@
      "on_sale": true
     }
    ],
-   "nav": 11.06,
-   "nav_date": "2026-12-09",
+   "nav": 10.8,
+   "nav_date": "2026-12-10",
    "dividend_per_unit": 0.097,
    "dividend_date": "2026-11-27",
    "frequency": "月配",
    "periods_per_year": 12,
-   "annual_yield": 0.105244,
+   "annual_yield": 0.107778,
    "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
    "dividend_12m_per_unit": 1.018,
-   "return_1y": "4.85",
+   "return_1y": "1.42",
    "status": "ok",
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
    "numbers": {
@@ -1557,5 +1767,5 @@
    }
   }
  ],
- "updated_at": "2026-12-11T09:21:46+08:00"
+ "updated_at": "2026-12-14T09:26:59+08:00"
 }
