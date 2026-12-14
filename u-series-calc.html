@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8"><script src="auth.js"></script><meta name="robots" content="noindex,nofollow,noarchive"><noscript><style>html{display:none!important}</style></noscript><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>U 系列投資型壽險｜線上試算表</title>
+<meta name="description" content="U 系列投資型壽險（真鑫富 UOS／UOT、真吉富 UOU／UOV）線上試算：保費費用、每月配息、逐年帳戶價值、保險成本與解約金。">
+<link rel="stylesheet" href="style.css">
+<style>
+body,h1,h2,h3,h4,p,td,th,li,dd,dt,button,input,select,summary,label,small{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC","Heiti TC",sans-serif}
+.fin-head h1,.fd-sec h2{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC","Heiti TC",sans-serif;font-weight:700;letter-spacing:2px}
+.u-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.u-grid label,.u-row label{display:flex;flex-direction:column;gap:4px;font-size:.92rem}
+.u-grid input,.u-grid select,.u-row input,.u-row select{padding:8px 10px;border:1px solid #cfd8dc;border-radius:8px;font:inherit;min-width:0}
+.u-grid small,.u-row small{color:#607d8b;font-size:.8rem}
+.u-row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:0 0 10px;padding:10px;border:1px solid #e3e8ec;border-radius:10px}
+.u-row label{flex:1 1 100px}.u-row label.w2{flex:2 1 200px}
+.u-row .u-meta{flex:2 1 200px;font-size:.85rem;color:#546e7a;padding-bottom:8px}
+.u-btn{padding:8px 14px;border-radius:8px;border:1px solid #1565c0;background:#fff;color:#1565c0;font:inherit;cursor:pointer}
+.u-btn.pri{background:#1565c0;color:#fff}
+.u-presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.u-presets button{padding:7px 13px;border-radius:999px;border:1px solid #1565c0;background:#fff;color:#1565c0;font:inherit;font-size:.9rem;cursor:pointer}
+.u-chk{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px}
+.u-chk label{display:flex;align-items:center;gap:6px;font-size:.95rem}
+.u-chk input{width:18px;height:18px}
+.u-warn{margin:12px 0;padding:12px 14px;background:#fff6ef;border-left:4px solid #e65100;border-radius:6px;font-size:.92rem}
+.u-warn li{margin:2px 0}
+.u-note{margin:12px 0;padding:12px 14px;background:#f4fbfa;border-left:4px solid #0e9f9a;border-radius:6px;font-size:.92rem}
+.u-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.u-card{border:1px solid #e3e8ec;border-radius:12px;padding:10px 12px;background:#fff}
+.u-card small{display:block;color:#607d8b;font-size:.82rem}
+.u-card b{display:block;color:#0d47a1;font-size:1.2rem;margin-top:2px;word-break:break-all}
+.u-chart{width:100%;height:auto;display:block;margin:10px 0}
+.u-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:#455a64}
+.u-legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+.u-kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:.95rem}
+.u-kv dt{font-weight:600;color:#0d47a1}.u-kv dd{margin:0}
+@media(max-width:600px){.u-kv{grid-template-columns:1fr}.u-kv dt{margin-top:6px}}
+.fd-tbl td.l,.fd-tbl th.l{text-align:left;white-space:normal;min-width:110px}
+.tbc{color:#e65100;font-weight:600}
+.src{font-size:.82rem;color:#607d8b}
+h3.u-h3{margin:18px 0 8px;color:#0d47a1;font-size:1.1rem}
+.cta{display:inline-block;margin-top:10px;padding:10px 18px;border-radius:999px;background:#1565c0;color:#fff;font-weight:700;text-decoration:none}
+input.bad,select.bad{border-color:#d32f2f!important;background:#fff5f5}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gr" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22"><stop offset="0" stop-color="#1565c0"/><stop offset=".55" stop-color="#0e9f9a"/><stop offset="1" stop-color="#43a047"/></linearGradient>
+<linearGradient id="gd" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22"><stop offset="0" stop-color="#e8cb7a"/><stop offset="1" stop-color="#c9a24a"/></linearGradient>
+<symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="url(#gr)" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 17h16"/></g><path d="M4 12h16" stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</defs></svg>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><img src="img/logo_nav.png" alt="大心團隊" width="46" height="46"><span><b>大心團隊</b><small>台南最大心，服務最用心</small></span></a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" onclick="toggleNav(this)"><svg class="si" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <nav id="menu">
+      <a href="index.html#products">保險商品</a><a href="index.html#tools">線上報價</a><a href="finance.html">每日財經</a><a href="fund.html">配息基金</a><a href="und.html">UND試算</a><a class="cur" href="u-series.html">U系列新商品</a><a href="u-series-calc.html">U系列試算</a><a href="index.html#why">服務特色</a><a href="brand.html#vision">團隊願景</a><a href="index.html#contact">聯絡我們</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="fin-head"><div class="wrap">
+  <h1>U 系列線上試算表</h1>
+  <p>真鑫富變額壽險（UOS／UOT）・真吉富變額壽險（UOU／UOV）｜躉繳</p>
+  <p class="fd-asof">試算結果依您輸入的假設計算，僅供內部業務參考，實際以保單條款、投保規則及公司正式建議書為準</p>
+  <a class="cta" href="u-series.html" style="background:#fff;color:#1565c0">← 回 U 系列商品重點</a>
+</div></section>
+
+<section class="wrap sec fd-sec" id="input">
+  <h2>1. 填寫條件</h2>
+  <div class="fd-panel">
+    <div class="u-grid">
+      <label>商品<select id="prod">
+        <option value="UOS">真鑫富 UOS（台幣・一般件）</option>
+        <option value="UOT">外幣計價真鑫富 UOT（一般件）</option>
+        <option value="UOU">真吉富 UOU（台幣・保戶專案）</option>
+        <option value="UOV">外幣計價真吉富 UOV（保戶專案）</option>
+      </select></label>
+      <label>幣別<select id="cur"></select></label>
+      <label>性別<select id="sex"><option value="M">男性</option><option value="F">女性</option></select></label>
+      <label>投保年齡（保險年齡）<input id="age" type="number" min="0" max="80" step="1" value="40" inputmode="numeric"></label>
+      <label>躉繳保費（萬元）<input id="prem" type="number" min="0" step="1" value="500" inputmode="decimal"><small id="premHint"></small></label>
+      <label>保障型別<select id="typ"><option value="A">甲型（取其大）</option><option value="B">乙型（加起來）</option></select></label>
+      <label>基本保額（萬元）<input id="face" type="number" min="0" step="0.1" value="776" inputmode="decimal"><small id="faceHint"></small></label>
+      <label>試算年數（1～20 年）<input id="years" type="number" min="1" max="20" step="1" value="2" inputmode="numeric"></label>
+      <label>配息方式<select id="divMode"><option value="cash">現金領出（自帳戶撥出）</option><option value="reinv">不再投入計算（留在帳戶）</option></select></label>
+    </div>
+    <div class="u-chk">
+      <label><input type="checkbox" id="enotice" checked> 申請電子服務通知（真吉富免收每月管理費）</label>
+      <label><input type="checkbox" id="health"> 健康管理折扣（第 2 年起保險成本 95 折）</label>
+    </div>
+    <p class="src" style="margin-top:8px">保費與基本保額以外幣商品計價時，單位仍為「萬」，例如 20 萬美元請填 20。</p>
+  </div>
+</section>
+
+<section class="band" id="funds"><div class="wrap sec fd-sec">
+  <h2>2. 投資標的配置</h2>
+  <p class="sub">每列填代號、比例、假設年配息率與假設年報酬率；比例合計須為 100%</p>
+  <div class="fd-panel">
+    <div class="u-presets">
+      <button type="button" data-p="ace">100% ACE17</button>
+      <button type="button" data-p="a8020">80% ACE17＋20% P0050</button>
+      <button type="button" data-p="dsp">100% DSP5</button>
+      <button type="button" data-p="mle">100% MLE24</button>
+      <button type="button" data-p="jfp">100% JFP11</button>
+    </div>
+    <div id="fRows"></div>
+    <button class="u-btn" id="fAdd" type="button">＋ 新增標的</button>
+    <p class="src" id="fSum" style="margin-top:8px"></p>
+    <p class="src">代號只是方便辨識，也可以自己輸入其他代號。假設年配息率預設帶入近期年化配息率；假設年報酬率是「含息」的年報酬（淨值變化＋配息），預設 0%，請依情境自行填寫。近期資料日期：ACE17、DSP5、MLE24、P0050、BR015 為 2026/12/11，JFP11 為 2026/12/10。</p>
+    <datalist id="fundList"></datalist>
+  </div>
+</div></section>
+
+<section class="wrap sec fd-sec" id="result">
+  <h2>3. 試算結果</h2>
+  <div class="fd-panel">
+    <div id="warn"></div>
+    <div class="u-cards" id="cards"></div>
+    <h3 class="u-h3">逐年表</h3>
+    <div class="fd-tblwrap"><table class="fd-tbl" id="rTbl"><thead></thead><tbody></tbody></table></div>
+    <h3 class="u-h3">走勢圖</h3>
+    <svg class="u-chart" id="chart" viewBox="0 0 900 320" role="img" aria-label="逐年帳戶價值與累計配息圖"></svg>
+    <div class="u-legend"><span><i style="background:#1565c0"></i>年末帳戶價值</span><span><i style="background:#90caf9"></i>年末解約金</span><span><i style="background:#c9a24a"></i>帳戶價值＋累計配息</span></div>
+    <div class="u-note" id="assume"></div>
+    <p class="src">※ 配息來源有時包含本金，非保證。<br>※ 投資型保險之投資風險由要保人自行承擔，最大損失為全部本金。<br>※ 外幣計價商品另有匯率風險。</p>
+  </div>
+</section>
+
+<section class="band" id="how"><div class="wrap sec fd-sec">
+  <h2>計算方式說明</h2>
+  <div class="fd-panel">
+    <dl class="u-kv">
+      <dt>保費費用</dt><dd>真鑫富依保費金額 5%／4%／3%／2%；真吉富一律 1.5%。扣掉後的金額才投入投資。</dd>
+      <dt>每月順序</dt><dd>每月先扣保險成本（真吉富另扣管理費），再依假設年報酬率按月成長，最後撥出當月配息。</dd>
+      <dt>保險成本</dt><dd>淨危險保額 ÷ 10,000 × 當月年齡的每萬元月費率。甲型淨危險保額＝基本保額 − 帳戶價值（不小於 0）；乙型＝基本保額。第一次保險成本在投入投資前先扣。</dd>
+      <dt>年齡</dt><dd>每個保單年度保險年齡加 1 歲，費率跟著換。</dd>
+      <dt>配息</dt><dd>每月配息＝當月帳戶價值 × 加權假設年配息率 ÷ 12。選「現金領出」時配息自帳戶撥出；選「留在帳戶」時不扣除，只列出相當的配息金額。</dd>
+      <dt>解約金</dt><dd>年末帳戶價值扣除該年度解約費用。真鑫富第 1 年 2%、第 2 年 1%、第 3 年起 0%；真吉富第 1 年 1%、第 2 年起 0%。</dd>
+      <dt>未計入</dt><dd>ETF 申購手續費與 ETF 帳戶管理費、轉換費、部分提領、匯率變動、稅費、首次投資配置前的利息。</dd>
+      <dt>驗證</dt><dd>用真鑫富說明書範例檢查：50 歲男性、保費 30 萬、甲型基本保額 42 萬、假設報酬 5%，第 1～5 年保險成本與年末帳戶價值全部相同；乙型基本保額 12 萬也相同。</dd>
+    </dl>
+    <p class="src">保險成本從哪裡扣（沒有指定時）：同幣別貨幣帳戶 → 其他幣別貨幣帳戶 → 依比例從各投資標的扣除 → 專屬帳戶。本試算把帳戶當成一個整體計算。</p>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p class="legal" style="border-top:0;margin-top:0;padding-top:0"><b style="color:#fff">僅供內部業務參考，實際以保單條款及公司正式建議書為準。</b><br>投資型保險之投資風險由要保人自行承擔；配息來源有時包含本金，非保證；最大損失為全部本金。<br>本網站為業務人員個人服務網站。　© 2026 大心團隊・業務經理 陳銘旭</p>
+</div></footer>
+<script src="main.js"></script>
+<script>
+function toggleNav(b){const m=document.getElementById('menu');b.setAttribute('aria-expanded',m.classList.toggle('open'))}
+/*COI-START*/
+const COI_M=[2.7e-05, 1.6e-05, 1.4e-05, 1.2e-05, 1e-05, 1e-05, 9e-06, 9e-06, 1e-05, 1e-05, 1e-05, 1.1e-05, 1.3e-05, 1.5e-05, 1.9e-05, 2.5e-05, 2.8e-05, 3.2e-05, 3.4e-05, 3.6e-05, 3.6e-05, 3.7e-05, 3.8e-05, 3.9e-05, 3.9e-05, 4.1e-05, 4.2e-05, 4.3e-05, 4.5e-05, 4.7e-05, 5.5e-05, 5.8e-05, 6.2e-05, 6.7e-05, 7.3e-05, 8.1e-05, 8.9e-05, 9.7e-05, 0.000106, 0.000116, 0.000127, 0.000139, 0.000151, 0.000164, 0.000178, 0.000201, 0.000217, 0.000234, 0.000252, 0.000271, 0.000289, 0.00031, 0.000332, 0.000356, 0.000382, 0.000422, 0.000451, 0.000484, 0.000519, 0.000557, 0.000622, 0.000667, 0.000718, 0.000774, 0.000837, 0.000939, 0.001019, 0.001112, 0.001218, 0.001336, 0.001542, 0.001686, 0.001843, 0.002014, 0.002202, 0.00239, 0.002617, 0.002866, 0.003141, 0.00344, 0.003765, 0.004115, 0.004493, 0.004904, 0.005353, 0.005846, 0.00639, 0.006989, 0.007625, 0.008296, 0.009068, 0.00996, 0.010845, 0.01181, 0.012861, 0.014007, 0.015257, 0.016619, 0.018104, 0.019723, 0.021487, 0.023356, 0.025282, 0.027328, 0.029495, 0.03178, 0.035252, 0.039026, 0.042712, 0.046549, 0.083333];
+const COI_F=[2.1e-05, 1.2e-05, 1e-05, 9e-06, 8e-06, 7e-06, 7e-06, 7e-06, 6e-06, 6e-06, 6e-06, 6e-06, 6e-06, 7e-06, 8e-06, 1.1e-05, 1.2e-05, 1.3e-05, 1.4e-05, 1.5e-05, 1.5e-05, 1.6e-05, 1.6e-05, 1.7e-05, 1.7e-05, 2e-05, 2.1e-05, 2.2e-05, 2.3e-05, 2.4e-05, 2.6e-05, 2.8e-05, 3e-05, 3.2e-05, 3.4e-05, 3.7e-05, 4e-05, 4.3e-05, 4.6e-05, 5e-05, 5.5e-05, 5.9e-05, 6.4e-05, 6.9e-05, 7.4e-05, 8.5e-05, 9.1e-05, 9.8e-05, 0.000105, 0.000113, 0.000119, 0.000127, 0.000137, 0.000146, 0.000156, 0.00018, 0.000192, 0.000206, 0.000222, 0.000241, 0.000277, 0.0003, 0.000327, 0.000357, 0.000391, 0.000467, 0.000512, 0.000566, 0.000627, 0.000697, 0.00081, 0.0009, 0.001004, 0.001121, 0.001254, 0.001361, 0.001526, 0.001712, 0.001918, 0.002147, 0.002399, 0.002676, 0.002982, 0.003322, 0.003701, 0.004128, 0.004609, 0.005151, 0.00576, 0.00644, 0.007199, 0.008042, 0.008976, 0.010011, 0.011153, 0.012414, 0.013804, 0.015331, 0.017005, 0.018836, 0.020832, 0.022999, 0.025343, 0.027866, 0.030567, 0.033439, 0.037403, 0.041561, 0.046377, 0.051622, 0.083333];
+/*COI-END*/
+const PRESET_FUNDS={
+ ACE17:{name:'聯博美國成長 AP總報酬月配',cur:'美元',yld:15.53,r1:-5.75},
+ P0050:{name:'元大台灣卓越50 ETF',cur:'台幣',yld:1.8,r1:null},
+ BR015:{name:'iShares 核心標普500 ETF',cur:'美元',yld:1.2,r1:null},
+ DSP5:{name:'安聯收益成長 AM穩定月收(美元)',cur:'美元',yld:9.25,r1:-0.98},
+ MLE24:{name:'貝萊德世界科技 A10美元(總報酬穩定配息)',cur:'美元',yld:11.93,r1:null},
+ JFP11:{name:'摩根多重收益 A月配',cur:'美元',yld:10.09,r1:4.85}};
+const CURNAME={TWD:'台幣',USD:'美元',AUD:'澳幣',EUR:'歐元',JPY:'日圓'};
+// 外幣保費費用門檻（不含下限）與外幣最低／最高保費
+const FXTH={USD:[66600,166600,333300],AUD:[79900,199900,399900],EUR:[56000,140000,280100],JPY:[10656000,26656000,53328000]};
+const FXMIN={USD:6000,AUD:7200,EUR:5000,JPY:960000};
+const FXMAX={USD:2000000,AUD:2400000,EUR:1680000,JPY:288000000};
+const FXMAXU15={USD:[6000,9000],AUD:[7200,10800],EUR:[5000,7500],JPY:[960000,1300000]};
+const $=id=>document.getElementById(id);
+const num=s=>{const v=parseFloat(String(s).replace(/,/g,''));return isFinite(v)?v:0;};
+const rnd=x=>Math.sign(x)*Math.floor(Math.abs(x)+0.5);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const isXin=p=>p==='UOS'||p==='UOT';
+const isFx=p=>p==='UOT'||p==='UOV';
+function fmt(v,cur){const d=cur==='TWD'||cur==='JPY'?0:2;return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function wan(v){const x=v/10000;return x.toLocaleString('en-US',{maximumFractionDigits:1});}
+
+function frontRate(prod,cur,prem){
+ if(!isXin(prod))return 0.015;
+ if(cur==='TWD')return prem<2000000?0.05:prem<5000000?0.04:prem<10000000?0.03:0.02;
+ const t=FXTH[cur];return prem<t[0]?0.05:prem<t[1]?0.04:prem<t[2]?0.03:0.02;}
+function surrRate(prod,y){return isXin(prod)?(y===1?0.02:y===2?0.01:0):(y===1?0.01:0);}
+// 基本保額倍數（真鑫富 DM）：回傳 [最低甲,最低乙,最高甲,最高乙]，倍數以保費為基準
+function faceMul(age,fr){
+ if(age<15)return [3,2,3,2];
+ if(age<=30)return [1.9,0.9,2,1];
+ if(age<=40)return [1.6,0.6,2,1];
+ if(age<=50)return [1.4,0.4,2,1];
+ if(age<=60)return [1.2,0.2,2,1];
+ if(age<=64)return [1.1,0.1,2,1];
+ if(age<=70)return [1.1*(1-fr),0.1*(1-fr),1.1*(1-fr),0.1*(1-fr)];
+ return [1.02*(1-fr),0.02*(1-fr),1.02*(1-fr),0.02*(1-fr)];}
+function corridor(a){return a<=30?1.9:a<=40?1.6:a<=50?1.4:a<=60?1.2:a<=70?1.1:a<=90?1.02:1;}
+
+/*ENGINE-START*/
+// o: prod, cur, sex, age, prem(元), typ('A'/'B'), face(元), years, ret(含息年報酬), yld(年配息率), cash(bool), enotice, health
+function runU(o){
+ const fr=frontRate(o.prod,o.cur,o.prem),fee=o.prem*fr,net=o.prem-fee;
+ const coi=o.sex==='M'?COI_M:COI_F,A=o.typ==='A';
+ const mg=(!isXin(o.prod)&&!o.enotice)?100:0;
+ const g=Math.pow(1+o.ret,1/12);
+ let C=net;const rows=[];let cumDiv=0,zero=null;
+ for(let y=1;y<=o.years;y++){
+  const a=o.age+y-1;let yc=0,ym=0,yd=0;
+  for(let m=1;m<=12;m++){
+   if(C<=0){C=0;if(zero===null)zero=y;break;}
+   const nar=A?Math.max(o.face-C,0):o.face;
+   let c=rnd(nar*coi[Math.min(a,110)]);
+   if(o.health&&y>=2)c=rnd(c*0.95);
+   const mm=Math.min(mg,Math.max(C-c,0));
+   yc+=c;ym+=mm;C=C-c-mm;
+   C=Math.max(C,0)*g;
+   const d=C*o.yld/12;yd+=d;if(o.cash)C-=d;
+  }
+  cumDiv+=yd;
+  const sr=surrRate(o.prod,y);
+  rows.push({y,age:a,av:C,div:yd,cumDiv,coi:yc,mgmt:ym,surrRate:sr,cv:C*(1-sr),death:A?Math.max(o.face,C):o.face+C,total:C+cumDiv});
+  if(C<=0)break;
+ }
+ return {fr,fee,net,rows,zero,monthlyDiv:net*o.yld/12};
+}
+/*ENGINE-END*/
+
+let frs=[{code:'ACE17',w:100,y:PRESET_FUNDS.ACE17.yld,r:0}];
+function renderF(){
+ $('fRows').innerHTML=frs.map((f,i)=>{const p=PRESET_FUNDS[String(f.code).toUpperCase()];
+  return '<div class="u-row" data-i="'+i+'"><label class="w2">基金代號<input data-k="code" list="fundList" value="'+esc(f.code)+'"></label>'+
+  '<label>比例 %<input type="number" data-k="w" value="'+esc(f.w)+'" inputmode="decimal"></label>'+
+  '<label>假設年配息率 %<input type="number" step="0.01" data-k="y" value="'+esc(f.y)+'" inputmode="decimal"></label>'+
+  '<label>假設年報酬率 %（含息）<input type="number" step="0.01" data-k="r" value="'+esc(f.r)+'" inputmode="decimal"></label>'+
+  '<span class="u-meta">'+(p?esc(p.name)+'｜'+esc(p.cur)+(p.r1!=null?'｜近一年報酬 '+p.r1+'%':''):'')+'</span>'+
+  '<button class="u-btn" type="button" data-del="'+i+'">移除</button></div>';}).join('');
+}
+$('fundList').innerHTML=Object.keys(PRESET_FUNDS).map(k=>'<option value="'+k+'">'+esc(PRESET_FUNDS[k].name)+'</option>').join('');
+$('fRows').addEventListener('input',e=>{const r=e.target.closest('.u-row');const k=e.target.dataset.k;if(!r||!k)return;const f=frs[+r.dataset.i];
+ if(k==='code'){f.code=e.target.value;const p=PRESET_FUNDS[f.code.toUpperCase()];if(p){f.y=p.yld;renderF();}}else f[k]=e.target.value;calc();});
+$('fRows').addEventListener('click',e=>{if(e.target.dataset.del!=null){frs.splice(+e.target.dataset.del,1);renderF();calc();}});
+$('fAdd').onclick=()=>{frs.push({code:'',w:0,y:0,r:0});renderF();calc();};
+const mk=(code,w)=>({code,w,y:PRESET_FUNDS[code].yld,r:0});
+document.querySelector('.u-presets').onclick=e=>{const b=e.target.closest('button');if(!b)return;const p=b.dataset.p;
+ frs=p==='ace'?[mk('ACE17',100)]:p==='a8020'?[mk('ACE17',80),mk('P0050',20)]:p==='dsp'?[mk('DSP5',100)]:p==='mle'?[mk('MLE24',100)]:[mk('JFP11',100)];
+ renderF();calc();};
+
+function fillCur(){const p=$('prod').value,s=$('cur'),old=s.value;
+ const list=isFx(p)?['USD','AUD','EUR','JPY']:['TWD'];
+ s.innerHTML=list.map(c=>'<option value="'+c+'">'+CURNAME[c]+'</option>').join('');
+ if(list.includes(old))s.value=old;}
+
+function calc(){
+ fillCur();
+ const prod=$('prod').value,cur=$('cur').value,sex=$('sex').value,typ=$('typ').value;
+ const age=Math.floor(num($('age').value)),premW=num($('prem').value),prem=premW*10000,face=num($('face').value)*10000;
+ let years=Math.floor(num($('years').value));const cash=$('divMode').value==='cash';
+ const warn=[],tbc=[];
+ ['age','prem','face','years'].forEach(id=>$(id).classList.remove('bad'));
+ if(age<0||age>80){warn.push('投保年齡須為 0～80 歲。');$('age').classList.add('bad');}
+ if(years<1||years>20){warn.push('試算年數須為 1～20 年，已自動調整。');years=Math.min(20,Math.max(1,years||1));}
+ if(prem<=0){warn.push('請輸入躉繳保費。');$('prem').classList.add('bad');}
+ // 保費範圍
+ let lo,hi;
+ if(cur==='TWD'){lo=age<15?(typ==='A'?200000:300000):200000;hi=age<15?(typ==='A'?200000:300000):60000000;}
+ else{lo=FXMIN[cur];hi=age<15?FXMAXU15[cur][typ==='A'?0:1]:FXMAX[cur];}
+ const unit=CURNAME[cur];
+ $('premHint').textContent='範圍 '+wan(lo)+'～'+wan(hi)+' 萬'+unit;
+ if(prem>0&&(prem<lo-0.5||prem>hi+0.5)){warn.push('躉繳保費須介於 '+wan(lo)+'～'+wan(hi)+' 萬'+unit+'。');$('prem').classList.add('bad');}
+ if(!isXin(prod))tbc.push('真吉富的保費範圍與基本保額倍數尚待正式文件確認，本頁暫用真鑫富的規定檢查。');
+ const fr=frontRate(prod,cur,prem),net=prem*(1-fr);
+ const mu=faceMul(age,fr),i=typ==='A'?0:1;
+ let fLo=prem*mu[i],fHi=prem*mu[i+2];
+ if(age<=64){fLo=Math.ceil(fLo-1e-6);fHi=Math.floor(fHi+1e-6);}else{fLo=Math.round(fLo);fHi=Math.round(fHi);}
+ $('faceHint').textContent=prem>0?'參考範圍 '+wan(fLo)+'～'+wan(fHi)+' 萬'+unit:'';
+ if(prem>0&&face>0&&(face<fLo-0.5||face>fHi+0.5)){warn.push('基本保額參考範圍為 '+wan(fLo)+'～'+wan(fHi)+' 萬'+unit+'（依真鑫富 DM 的保費倍數）。');$('face').classList.add('bad');}
+ if(face<=0){warn.push('請輸入基本保額。');$('face').classList.add('bad');}
+ if(prem>0&&face>0){const cr=corridor(age),alt=net*cr;
+  if(Math.abs(fLo-alt)>1&&age<65)tbc.push('基本保額下限：DM 以「保險費 × 倍數」列為 '+wan(fLo)+' 萬；若以條款「最低比率 '+Math.round(cr*100)+'%」乘上扣費後金額計算則為 '+wan(alt)+' 萬。兩者算法不同，以投保規則與建議書為準（待確認）。');
+  if(age<15&&typ==='A')tbc.push('未滿 15 足歲甲型：DM 最低基本保額印為保險費 × 3，同頁最低比率為 190%，兩者不一致（待確認）。');}
+ // 配置
+ const ws=frs.reduce((s,f)=>s+num(f.w),0);
+ const yld=ws>0?frs.reduce((s,f)=>s+num(f.w)*num(f.y),0)/ws/100:0;
+ const ret=ws>0?frs.reduce((s,f)=>s+num(f.w)*num(f.r),0)/ws/100:0;
+ $('fSum').textContent='比例合計 '+Math.round(ws*100)/100+'%｜加權假設年配息率 '+(yld*100).toFixed(2)+'%｜加權假設年報酬率（含息） '+(ret*100).toFixed(2)+'%';
+ if(Math.abs(ws-100)>0.01)warn.push('投資標的比例合計 '+Math.round(ws*100)/100+'%，須為 100%（目前以各列比例的相對比重計算）。');
+ if(ret<=-1)warn.push('假設年報酬率須大於 -100%。');
+ if(!isXin(prod)&&!$('enotice').checked&&cur!=='TWD')tbc.push('真吉富外幣保單的每月管理費是否為 100 元外幣，待確認；本頁暫以 100 計。');
+
+ const res=runU({prod,cur,sex,age:Math.max(0,Math.min(age,80)),prem:Math.max(prem,0),typ,face:Math.max(face,0),years,ret:Math.max(ret,-0.99),yld,cash,enotice:$('enotice').checked,health:$('health').checked});
+ if(res.zero)warn.push('帳戶價值在第 '+res.zero+' 年用完，之後不再計算。');
+ const all=warn.map(w=>'<li>'+esc(w)+'</li>').join('')+tbc.map(w=>'<li class="tbc">'+esc(w)+'</li>').join('');
+ $('warn').innerHTML=all?'<div class="u-warn"><b>提醒</b><ul>'+all+'</ul></div>':'';
+ const rows=res.rows,last=rows[rows.length-1]||{av:0,cumDiv:0,total:0,cv:0};
+ const f=v=>fmt(v,cur);
+ const mgTot=rows.reduce((s,r)=>s+r.mgmt,0),coiTot=rows.reduce((s,r)=>s+r.coi,0);
+ const card=(t,v,s)=>'<div class="u-card"><small>'+t+'</small><b>'+v+'</b>'+(s?'<small>'+s+'</small>':'')+'</div>';
+ $('cards').innerHTML=
+  card('躉繳保費',f(prem)+' '+unit)+
+  card('保費費用（'+(res.fr*100).toFixed(1).replace('.0','')+'%）',f(res.fee)+' '+unit)+
+  card('扣費後投入金額',f(res.net)+' '+unit)+
+  card('預估每月配息',f(res.monthlyDiv)+' '+unit,'以扣費後金額 × 年配息率 ÷ 12')+
+  card(rows.length+' 年累計配息',f(last.cumDiv)+' '+unit,cash?'現金領出':'留在帳戶（未扣除）')+
+  card('第 '+rows.length+' 年末帳戶價值',f(last.av)+' '+unit)+
+  card('第 '+rows.length+' 年末解約金',f(last.cv)+' '+unit)+
+  card('帳戶價值＋累計配息',f(last.av+(cash?last.cumDiv:0))+' '+unit,'共扣保險成本 '+f(coiTot)+(mgTot?'、管理費 '+f(mgTot):''));
+ const heads=['保單年度','保險年齡','年末帳戶價值','當年配息','累計配息','當年保險成本','當年管理費','解約費用率','年末解約金','帳戶價值＋累計配息','年末身故保障'];
+ $('rTbl').tHead.innerHTML='<tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr>';
+ $('rTbl').tBodies[0].innerHTML=rows.map(r=>'<tr><td>'+r.y+'</td><td>'+r.age+'</td><td>'+f(r.av)+'</td><td>'+f(r.div)+'</td><td>'+f(r.cumDiv)+'</td><td>'+f(r.coi)+'</td><td>'+f(r.mgmt)+'</td><td>'+(r.surrRate*100)+'%</td><td>'+f(r.cv)+'</td><td>'+f(r.av+(cash?r.cumDiv:0))+'</td><td>'+f(r.death)+'</td></tr>').join('');
+ chart(rows,cash,prem);
+ $('assume').innerHTML='<b>假設說明：</b>以上數字是依您填的假設年報酬率（含息，加權 '+(ret*100).toFixed(2)+'%）與假設年配息率（加權 '+(yld*100).toFixed(2)+'%）逐年推算，不是保證，也不是過去實際績效。實際報酬會上下波動，保險成本也會隨年齡增加。';
+ window.__uLast={res,yld,ret};
+}
+function chart(rows,cash,prem){
+ const W=900,Hh=320,L=76,R=20,T=16,B=36;
+ const pts=[{y:0,av:prem,cv:prem,tot:prem}].concat(rows.map(r=>({y:r.y,av:r.av,cv:r.cv,tot:r.av+(cash?r.cumDiv:0)})));
+ const mx=Math.max(1,...pts.map(p=>Math.max(p.av,p.tot)))*1.05;
+ const x=i=>L+(pts.length<=1?0:i*(W-L-R)/(pts.length-1)),yy=v=>T+(Hh-T-B)*(1-Math.max(v,0)/mx);
+ const line=(k,c,dash)=>'<polyline fill="none" stroke="'+c+'" stroke-width="2.6"'+(dash?' stroke-dasharray="6 4"':'')+' points="'+pts.map((p,i)=>x(i).toFixed(1)+','+yy(p[k]).toFixed(1)).join(' ')+'"/>';
+ let g='';for(let k=0;k<=4;k++){const v=mx*k/4;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy(v)+'" y2="'+yy(v)+'" stroke="#e3e8ec"/><text x="'+(L-8)+'" y="'+(yy(v)+4)+'" text-anchor="end" font-size="12" fill="#78909c">'+wan(v)+'萬</text>';}
+ const st=Math.max(1,Math.ceil(pts.length/8));pts.forEach((p,i)=>{if(i%st===0||i===pts.length-1)g+='<text x="'+x(i)+'" y="'+(Hh-12)+'" text-anchor="middle" font-size="12" fill="#78909c">'+(p.y===0?'投保時':p.y+'年')+'</text>';});
+ $('chart').innerHTML=g+line('tot','#c9a24a')+line('cv','#90caf9',true)+line('av','#1565c0');
+}
+['prod','cur','sex','age','prem','typ','face','years','divMode','enotice','health'].forEach(id=>{$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+renderF();calc();
+</script>
+</body>
+</html>
