@@ -1,0 +1,3121 @@
+{
+ "title": "全權委託帳戶（月撥回）",
+ "source": "https://invest.fubonlife.com.tw",
+ "source_note": "富邦人壽投資型保險專區公開資料（/api/asset/getAssets、/api/discretionary/*）",
+ "scope": "月月收益／月月享利／月月興利／月月豐利系列全權委託投資帳戶（含原級別與 N1 級別、現金撥回與單位數撥回）",
+ "window_note": "近 12 個月＝最新一次撥回日所在月份往前共 12 個月份",
+ "fetch_failed": [],
+ "accounts": [
+  {
+   "code": "FRD11",
+   "name": "富邦人壽月月收益月提解全權委託投資帳戶-N1級別(現金撥回)",
+   "series": "月月收益",
+   "class_name": "N1級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": true,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.39,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富蘭克林華美證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/46/FRD11",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV≧10.25美元時",
+     "amount": "0.08337美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "10.25美元>提解基準日之NAV≧8.5美元時",
+     "amount": "0.0417美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "8.5美元>提解基準日之NAV≧8美元時",
+     "amount": "0.025美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV<8美元時",
+     "amount": "不提解"
+    }
+   ],
+   "last_amount": 0.0417,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.08337,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.08337,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.08337,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0417,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.08337,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.08337,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.08337,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.08337,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.08337,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.08337,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0417,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0417,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.87543,
+   "count_12m": 12,
+   "annual_rate_latest": 0.053291,
+   "rate_12m": 0.09323,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -1.39,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FRD1",
+   "name": "富邦人壽月月收益月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月收益",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 5.67,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富蘭克林華美證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/46/FRD1",
+   "products": [
+    {
+     "code": "ULF",
+     "name": "外幣計價富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULG",
+     "name": "富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULS",
+     "name": "外幣計價多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULT",
+     "name": "多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNB",
+     "name": "富貴雙收變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNC",
+     "name": "多富利變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNG",
+     "name": "富貴雙收變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNT",
+     "name": "多富利變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VAET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBEF",
+     "name": "外幣計價雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0417美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV>10.5美元時",
+     "amount": "0.0584美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "10.5美元≧提解基準日之NAV>10.2美元時",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≦10.2美元時",
+     "amount": "0.0417美元"
+    }
+   ],
+   "last_amount": 0.0417,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0417,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0417,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0417,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0417,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0417,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0417,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0417,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0417,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0417,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0417,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0417,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0417,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5004,
+   "count_12m": 12,
+   "annual_rate_latest": 0.088254,
+   "rate_12m": 0.088254,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -1.43,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FRD10",
+   "name": "富邦人壽月月收益月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月收益",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 5.67,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富蘭克林華美證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/46/FRD10",
+   "products": [
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0417美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV>10.5美元時",
+     "amount": "0.0584美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "10.5美元≧提解基準日之NAV>10.2美元時",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≦10.2美元時",
+     "amount": "0.0417美元"
+    }
+   ],
+   "last_amount": 0.0417,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0417,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0417,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0417,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0417,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0417,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0417,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0417,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0417,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0417,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0417,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0417,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0417,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5004,
+   "count_12m": 12,
+   "annual_rate_latest": 0.088254,
+   "rate_12m": 0.088254,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -1.43,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "ACD11",
+   "name": "富邦人壽月月享利月提解全權委託投資帳戶-N1級別(現金撥回)",
+   "series": "月月享利",
+   "class_name": "N1級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": true,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.48,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "聯博證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/47/ACD11",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV≧10.2美元時",
+     "amount": "0.0959美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "10.2美元>提解基準日之NAV≧8.5美元時",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "8.5美元>提解基準日之NAV≧8美元時",
+     "amount": "0.025美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV<8美元時",
+     "amount": "不提解"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0959,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0959,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0959,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0959,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0959,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0959,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0959,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0959,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0959,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 1.0008,
+   "count_12m": 12,
+   "annual_rate_latest": 0.058101,
+   "rate_12m": 0.10557,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 1.85,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "ACD1",
+   "name": "富邦人壽月月享利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月享利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.16,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "聯博證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/47/ACD1",
+   "products": [
+    {
+     "code": "ULF",
+     "name": "外幣計價富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULG",
+     "name": "富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULS",
+     "name": "外幣計價多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULT",
+     "name": "多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNB",
+     "name": "富貴雙收變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNC",
+     "name": "多富利變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNG",
+     "name": "富貴雙收變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNT",
+     "name": "多富利變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VAET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBEF",
+     "name": "外幣計價雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≧10.5美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "10.5美元>提解基準日之NAV≧10.2美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV<10.2美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.060131,
+   "rate_12m": 0.060131,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 1.68,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "ACD10",
+   "name": "富邦人壽月月享利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月享利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.16,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "聯博證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/47/ACD10",
+   "products": [
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≧10.5美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "10.5美元>提解基準日之NAV≧10.2美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV<10.2美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.060131,
+   "rate_12m": 0.060131,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 1.68,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "ACD7",
+   "name": "富邦人壽月月享利月提解全權委託投資帳戶(單位數撥回)",
+   "series": "月月享利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "單位數撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.16,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "聯博證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/47/ACD7",
+   "products": [
+    {
+     "code": "ULF",
+     "name": "外幣計價富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULG",
+     "name": "富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULS",
+     "name": "外幣計價多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULT",
+     "name": "多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNB",
+     "name": "富貴雙收變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNC",
+     "name": "多富利變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNG",
+     "name": "富貴雙收變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNT",
+     "name": "多富利變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VBEF",
+     "name": "外幣計價雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≧10.5美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "10.5美元>提解基準日之NAV≧10.2美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV<10.2美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.060131,
+   "rate_12m": 0.060131,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 1.68,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD61",
+   "name": "富邦人壽月月興利月提解全權委託投資帳戶-N1級別(現金撥回)",
+   "series": "月月興利",
+   "class_name": "N1級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": true,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "TWD",
+   "currency_name": "新臺幣",
+   "nav": 9.6326,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD61",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "frequency": "每月一次及每年一次加碼",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV≧新臺幣10.2元時",
+     "amount": "新臺幣0.0968元"
+    },
+    {
+     "month": "1~12",
+     "condition": "新臺幣10.2元>提解基準日之NAV≧新臺幣8.5元時",
+     "amount": "新臺幣0.0468元"
+    },
+    {
+     "month": "1~12",
+     "condition": "新臺幣8.5元>提解基準日之NAV≧新臺幣8元時",
+     "amount": "新臺幣0.025元"
+    },
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV<新臺幣8元時",
+     "amount": "不提解"
+    }
+   ],
+   "last_amount": 0.0468,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0468,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0968,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0468,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0968,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0968,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0968,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0968,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0968,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0968,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0968,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0468,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0468,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.9616,
+   "count_12m": 12,
+   "annual_rate_latest": 0.058302,
+   "rate_12m": 0.099828,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 6.71,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD6",
+   "name": "富邦人壽月月興利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月興利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "TWD",
+   "currency_name": "新臺幣",
+   "nav": 8.3467,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD6",
+   "products": [
+    {
+     "code": "VAKA",
+     "name": "富貴集利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAKT",
+     "name": "富貴鑫利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VALA",
+     "name": "集富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VALT",
+     "name": "鑫富利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次及每年一次加碼",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "-",
+     "amount": "新臺幣0.0468元"
+    },
+    {
+     "month": "12年度加碼",
+     "condition": "12月最後一個營業日之NAV>新臺幣10.1元時",
+     "amount": "12月最後一個營業日之NAV-新臺幣10.1元"
+    }
+   ],
+   "last_amount": 0.0468,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0468,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0468,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0468,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0468,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0468,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0468,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0468,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0468,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0468,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0468,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0468,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0468,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5616,
+   "count_12m": 12,
+   "annual_rate_latest": 0.067284,
+   "rate_12m": 0.067284,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 6.54,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD60",
+   "name": "富邦人壽月月興利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月興利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "TWD",
+   "currency_name": "新臺幣",
+   "nav": 8.3467,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD60",
+   "products": [
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次及每年一次加碼",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "-",
+     "amount": "新臺幣0.0468元"
+    },
+    {
+     "month": "12年度加碼",
+     "condition": "12月最後一個營業日之NAV>新臺幣10.1元時",
+     "amount": "12月最後一個營業日之NAV-新臺幣10.1元"
+    }
+   ],
+   "last_amount": 0.0468,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0468,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0468,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0468,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0468,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0468,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0468,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0468,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0468,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0468,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0468,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0468,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0468,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5616,
+   "count_12m": 12,
+   "annual_rate_latest": 0.067284,
+   "rate_12m": 0.067284,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 6.54,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD7",
+   "name": "富邦人壽月月興利月提解全權委託投資帳戶(單位數撥回)",
+   "series": "月月興利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "單位數撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "TWD",
+   "currency_name": "新臺幣",
+   "nav": 8.3467,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD7",
+   "products": [
+    {
+     "code": "UL",
+     "name": "靈活理財變額保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAKA",
+     "name": "富貴集利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAKT",
+     "name": "富貴鑫利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VALA",
+     "name": "集富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VALT",
+     "name": "鑫富利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次及每年一次加碼",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "-",
+     "amount": "新臺幣0.0468元"
+    },
+    {
+     "month": "12年度加碼",
+     "condition": "12月最後一個營業日之NAV>新臺幣10.1元時",
+     "amount": "12月最後一個營業日之NAV-新臺幣10.1元"
+    }
+   ],
+   "last_amount": 0.0468,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0468,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0468,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0468,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0468,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0468,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0468,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0468,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0468,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0468,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0468,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0468,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0468,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5616,
+   "count_12m": 12,
+   "annual_rate_latest": 0.067284,
+   "rate_12m": 0.067284,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": 6.54,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD21",
+   "name": "富邦人壽月月豐利月提解全權委託投資帳戶-N1級別(現金撥回)",
+   "series": "月月豐利",
+   "class_name": "N1級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": true,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 9.1391,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD21",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV≧10.5美元時",
+     "amount": "0.0959美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "10.5美元>提解基準日之NAV≧8.5美元時",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "8.5美元>提解基準日之NAV≧8美元時",
+     "amount": "0.025美元"
+    },
+    {
+     "month": "1~12",
+     "condition": "提解基準日之NAV<8美元時",
+     "amount": "不提解"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0959,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0959,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0959,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0959,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0959,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0959,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.8508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.060269,
+   "rate_12m": 0.093095,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -1.78,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD1",
+   "name": "富邦人壽月月豐利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月豐利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 6.748,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD1",
+   "products": [
+    {
+     "code": "ULF",
+     "name": "外幣計價富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULG",
+     "name": "富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULS",
+     "name": "外幣計價多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULT",
+     "name": "多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNB",
+     "name": "富貴雙收變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNC",
+     "name": "多富利變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNG",
+     "name": "富貴雙收變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNT",
+     "name": "多富利變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VAET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VAHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBEF",
+     "name": "外幣計價雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV>11.0美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "11.0美元≧提解基準日之NAV>10.5美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≦10.5美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.081624,
+   "rate_12m": 0.081624,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -2.0,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD10",
+   "name": "富邦人壽月月豐利月提解全權委託投資帳戶(現金撥回)",
+   "series": "月月豐利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "現金撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 6.748,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD10",
+   "products": [
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV>11.0美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "11.0美元≧提解基準日之NAV>10.5美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≦10.5美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.081624,
+   "rate_12m": 0.081624,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -2.0,
+   "status": "ok",
+   "note": null
+  },
+  {
+   "code": "FBD17",
+   "name": "富邦人壽月月豐利月提解全權委託投資帳戶(單位數撥回)",
+   "series": "月月豐利",
+   "class_name": "原級別",
+   "class_source": "diaCenter",
+   "income_type": "單位數撥回",
+   "featured": false,
+   "warning": "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率或撥回金額非固定)",
+   "currency": "USD",
+   "currency_name": "美元",
+   "nav": 6.748,
+   "nav_date": "2026-12-14",
+   "risk_level": "RR3",
+   "company": "富邦證券投資信託股份有限公司",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD17",
+   "products": [
+    {
+     "code": "ULF",
+     "name": "外幣計價富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULG",
+     "name": "富貴雙收變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULS",
+     "name": "外幣計價多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULT",
+     "name": "多富利變額壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNB",
+     "name": "富貴雙收變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNC",
+     "name": "多富利變額壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNG",
+     "name": "富貴雙收變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNT",
+     "name": "多富利變額壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VBEF",
+     "name": "外幣計價雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBET",
+     "name": "雙富利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBFT",
+     "name": "富貴豐收變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBHT",
+     "name": "富貴豐利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "frequency": "每月一次",
+   "payout_method": "現金/轉投入",
+   "policy": [
+    {
+     "month": "1、2、4、5、7、8、10、11",
+     "condition": "-",
+     "amount": "0.0459美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV>11.0美元時",
+     "amount": "0.0600美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "11.0美元≧提解基準日之NAV>10.5美元時",
+     "amount": "0.0500美元"
+    },
+    {
+     "month": "3、6、9、12",
+     "condition": "提解基準日之NAV≦10.5美元時",
+     "amount": "0.0459美元"
+    }
+   ],
+   "last_amount": 0.0459,
+   "last_date": "2026-12-10",
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "history_12m": [
+    {
+     "month": "2026-01",
+     "amount": 0.0459,
+     "dates": [
+      "2026-01-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-02",
+     "amount": 0.0459,
+     "dates": [
+      "2026-02-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-03",
+     "amount": 0.0459,
+     "dates": [
+      "2026-03-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-04",
+     "amount": 0.0459,
+     "dates": [
+      "2026-04-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-05",
+     "amount": 0.0459,
+     "dates": [
+      "2026-05-11"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-06",
+     "amount": 0.0459,
+     "dates": [
+      "2026-06-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-07",
+     "amount": 0.0459,
+     "dates": [
+      "2026-07-13"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-08",
+     "amount": 0.0459,
+     "dates": [
+      "2026-08-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-09",
+     "amount": 0.0459,
+     "dates": [
+      "2026-09-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-10",
+     "amount": 0.0459,
+     "dates": [
+      "2026-10-12"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-11",
+     "amount": 0.0459,
+     "dates": [
+      "2026-11-10"
+     ],
+     "paid": true
+    },
+    {
+     "month": "2026-12",
+     "amount": 0.0459,
+     "dates": [
+      "2026-12-10"
+     ],
+     "paid": true
+    }
+   ],
+   "sum_12m": 0.5508,
+   "count_12m": 12,
+   "annual_rate_latest": 0.081624,
+   "rate_12m": 0.081624,
+   "annual_rate_basis": "最近一次每單位撥回金額 × 12 ÷ 最新淨值",
+   "return_1y": -2.0,
+   "status": "ok",
+   "note": null
+  }
+ ],
+ "updated_at": "2026-12-16T11:21:19+08:00"
+}
