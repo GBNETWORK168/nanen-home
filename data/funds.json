@@ -1765,6 +1765,610 @@
     "annual_estimate_per_million": null,
     "fee_factor": null
    }
+  },
+  {
+   "code": "DSC1",
+   "list_code": "DSC1",
+   "site_code": "DSC1",
+   "short_name": "安聯四季豐收債券組合 B月配(台幣)",
+   "name": "安聯四季豐收債券組合證券投資信託基金-B類型(月配息)-新臺幣",
+   "currency": "TWD",
+   "type": "全球組合型債券型",
+   "region": "全球國際",
+   "company": "安聯投信",
+   "risk_level": "RR3",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/10/DSC1",
+   "products": [
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 6.7432,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.0277,
+   "dividend_date": "2026-11-27",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.049294,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.3324,
+   "return_1y": "1.67",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "MNT1",
+   "list_code": "MNT1",
+   "site_code": "MNT1",
+   "short_name": "宏利實質多重資產 B(台幣)",
+   "name": "宏利實質多重資產證券投資信託基金B類型(新臺幣)",
+   "currency": "TWD",
+   "type": "多重資產型",
+   "region": "全球",
+   "company": "宏利投信",
+   "risk_level": "RR3",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/11/MNT1",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    }
+   ],
+   "nav": 7.689,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.0291,
+   "dividend_date": "2026-12-07",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.045416,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.3645,
+   "return_1y": "0.53",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "FBB5",
+   "list_code": "FBB5",
+   "site_code": "FBB5",
+   "short_name": "富邦全球投資等級債券 B(台幣)",
+   "name": "富邦全球投資等級債券證券投資信託基金-B類型(新台幣)",
+   "currency": "TWD",
+   "type": "債券型海外債券投資等級",
+   "region": "全球",
+   "company": "富邦投信",
+   "risk_level": "RR2",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/15/FBB5",
+   "products": [
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 7.405,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.027,
+   "dividend_date": "2026-12-09",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.043754,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.316,
+   "return_1y": "0.97",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "ESP1",
+   "list_code": "ESP1",
+   "site_code": "ESP1",
+   "short_name": "瀚亞亞太豐收平衡 B(台幣)",
+   "name": "瀚亞亞太豐收平衡證券投資信託基金B類型-新臺幣",
+   "currency": "TWD",
+   "type": "股票債券平衡型跨國投資型",
+   "region": "亞太國家地區",
+   "company": "瀚亞投信",
+   "risk_level": "RR4",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/21/ESP1",
+   "products": [
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 7.6209,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.025,
+   "dividend_date": "2026-12-01",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.039365,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.3,
+   "return_1y": "7.99",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "NGE12",
+   "list_code": "NGE12",
+   "site_code": "NGE12",
+   "short_name": "野村全球不動產證券化 月配(台幣)",
+   "name": "野村全球不動產證券化證券投資信託基金月配型新臺幣計價",
+   "currency": "TWD",
+   "type": "不動產證券化型",
+   "region": "全球",
+   "company": "野村投信",
+   "risk_level": "RR4",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGE12",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 9.47,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.027,
+   "dividend_date": "2026-12-07",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.034213,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.279,
+   "return_1y": "9.35",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "DSC2",
+   "list_code": "DSC2",
+   "site_code": "DSC2",
+   "short_name": "安聯四季雙收入息組合 B月配(台幣)",
+   "name": "安聯四季雙收入息組合證券投資信託基金-B類型(月配息)-新臺幣",
+   "currency": "TWD",
+   "type": "全球組合型平衡型",
+   "region": "全球",
+   "company": "安聯投信",
+   "risk_level": "RR3",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/10/DSC2",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 13.72,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.0174,
+   "dividend_date": "2026-11-27",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.015219,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.2372,
+   "return_1y": "8.34",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
+  },
+  {
+   "code": "NGP1",
+   "list_code": "NGP1",
+   "site_code": "NGP1",
+   "short_name": "野村動態配置多重資產 月配(台幣)",
+   "name": "野村動態配置多重資產證券投資信託基金-月配類型新臺幣計價",
+   "currency": "TWD",
+   "type": "多重資產型",
+   "region": "全球",
+   "company": "野村投信",
+   "risk_level": "RR4",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/FUND/14/NGP1",
+   "products": [
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "nav": 11.3495,
+   "nav_date": "2026-12-15",
+   "dividend_per_unit": 0.01,
+   "dividend_date": "2026-12-07",
+   "frequency": "月配",
+   "periods_per_year": 12,
+   "annual_yield": 0.010573,
+   "annual_yield_basis": "最近一次每單位配息 × 年配息次數 ÷ 淨值（毛，未含手續費係數）",
+   "dividend_12m_per_unit": 0.12,
+   "return_1y": "1.01",
+   "status": "ok",
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets）",
+   "numbers": {
+    "base_date": "20250228",
+    "nav": null,
+    "dividend_per_unit": null,
+    "annual_yield_sheet": null,
+    "monthly_dividend_per_million": null,
+    "units_per_million": null,
+    "annual_estimate_per_million": null,
+    "fee_factor": null
+   }
   }
  ],
  "updated_at": "2026-12-17T09:26:07+08:00"
