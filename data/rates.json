@@ -1,54 +1,54 @@
 {
   "source": "臺灣銀行牌告匯率",
   "source_url": "https://rate.bot.com.tw/xrt",
-  "listed_at": "2026/12/18 07:31",
+  "listed_at": "2026/12/19 06:11",
   "listed_note": "牌價最新掛牌時間（台北時間）",
-  "fetched_at": "2026/12/18 07:58",
+  "fetched_at": "2026/12/19 08:03",
   "currencies": [
     {
       "code": "USD",
       "name": "美元",
       "unit": 1,
-      "spot_buy": 33.045,
-      "spot_sell": 33.195,
-      "cash_buy": 32.72,
-      "cash_sell": 33.39
+      "spot_buy": 33.025,
+      "spot_sell": 33.175,
+      "cash_buy": 32.7,
+      "cash_sell": 33.37
     },
     {
       "code": "AUD",
       "name": "澳幣",
       "unit": 1,
-      "spot_buy": 21.185,
-      "spot_sell": 21.53,
-      "cash_buy": 20.97,
-      "cash_sell": 21.75
+      "spot_buy": 21.215,
+      "spot_sell": 21.56,
+      "cash_buy": 21.0,
+      "cash_sell": 21.78
     },
     {
       "code": "JPY",
       "name": "日圓",
       "unit": 1,
-      "spot_buy": 0.2027,
-      "spot_sell": 0.2077,
-      "cash_buy": 0.1959,
-      "cash_sell": 0.2087
+      "spot_buy": 0.2022,
+      "spot_sell": 0.2072,
+      "cash_buy": 0.1954,
+      "cash_sell": 0.2082
     },
     {
       "code": "EUR",
       "name": "歐元",
       "unit": 1,
-      "spot_buy": 35.225,
-      "spot_sell": 35.825,
-      "cash_buy": 34.71,
-      "cash_sell": 36.05
+      "spot_buy": 35.015,
+      "spot_sell": 35.615,
+      "cash_buy": 34.5,
+      "cash_sell": 35.84
     },
     {
       "code": "CNY",
       "name": "人民幣",
       "unit": 1,
-      "spot_buy": 4.905,
-      "spot_sell": 4.965,
-      "cash_buy": 4.838,
-      "cash_sell": 5.0
+      "spot_buy": 4.904,
+      "spot_sell": 4.964,
+      "cash_buy": 4.837,
+      "cash_sell": 4.999
     }
   ]
 }
