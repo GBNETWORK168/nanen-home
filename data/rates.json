@@ -1,9 +1,9 @@
 {
   "source": "臺灣銀行牌告匯率",
   "source_url": "https://rate.bot.com.tw/xrt",
-  "listed_at": "2026/12/19 06:11",
+  "listed_at": "2026/12/20 05:31",
   "listed_note": "牌價最新掛牌時間（台北時間）",
-  "fetched_at": "2026/12/19 08:03",
+  "fetched_at": "2026/12/20 08:02",
   "currencies": [
     {
       "code": "USD",
@@ -45,10 +45,10 @@
       "code": "CNY",
       "name": "人民幣",
       "unit": 1,
-      "spot_buy": 4.904,
-      "spot_sell": 4.964,
-      "cash_buy": 4.837,
-      "cash_sell": 4.999
+      "spot_buy": 4.903,
+      "spot_sell": 4.963,
+      "cash_buy": 4.836,
+      "cash_sell": 4.998
     }
   ]
 }
