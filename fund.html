@@ -65,14 +65,11 @@
 
 <section class="band" id="calc"><div class="wrap sec fd-sec">
   <h2>投資金額試算</h2>
-  <p class="sub">輸入投資金額與手續費用，計算每檔基金可買單位數、每月配息、年預估與年化配息率（公式同原試算表）</p>
+  <p class="sub">輸入投資金額（美元），依換算成台幣後的金額自動套用階梯手續費，計算每檔基金可買單位數、每月配息、年預估與年化配息率</p>
   <div class="fd-panel">
     <div class="fd-form">
       <label>投資金額<input type="number" id="amt" value="1000000" min="0" step="10000" inputmode="decimal"></label>
-      <label><span id="feeLbl">手續費用％（原試算表係數）</span><input type="number" id="fee" value="0.95" min="0" step="0.01" inputmode="decimal"></label>
-      <label>計算方式<select id="mode">
-        <option value="sheet">同原試算表（金額 × 係數 ÷ 淨值）</option>
-        <option value="rate">費率法（金額 ×（1－費率）÷ 淨值）</option></select></label>
+      <label><span id="feeLbl">手續費率（階梯，自動）</span><input type="text" id="feeInfo" readonly tabindex="-1" value=""><input type="hidden" id="fee" value="0.95"><input type="hidden" id="mode" value="rate"></label>
       <label>淨值／配息採用<select id="src">
         <option value="live">最新資料（富邦網站）</option>
         <option value="sheet">試算表基準日資料</option></select></label>
@@ -124,7 +121,7 @@
 </div></section>
 <section class="wrap sec fd-sec" id="portfolio">
   <h2>投資組合試算</h2>
-  <p class="sub">挑選 1～10 檔基金搭配、調整各檔比例，計算每月配息合計與組合年化配息率（買到單位數公式同「投資金額試算」，手續費與計算方式共用該區設定）</p>
+  <p class="sub">挑選 1～10 檔基金搭配、調整各檔比例，計算每月配息合計與組合年化配息率（買到單位數公式同「投資金額試算」，手續費依總投資金額換算台幣後的階梯自動計算）</p>
   <div class="fd-panel">
     <div class="fd-form">
       <label>總投資金額<input type="number" id="pfAmt" value="1000000" min="0" step="10000" inputmode="decimal"></label>
@@ -175,6 +172,11 @@ function pick(f,src){
   if(src==='sheet'||f.status!=='ok'){const n=f.numbers||{};return{nav:n.nav,div:n.dividend_per_unit,per:12,from:'sheet'}}
   return{nav:f.nav,div:f.dividend_per_unit,per:f.periods_per_year,from:'live'}
 }
+/* 階梯手續費（一般投資商品標準，以台幣金額判斷）：1,000 萬以上 2%、500～1,000 萬 3%、200～500 萬 4%、200 萬以下 5% */
+function tierFeeRate(twdAmt){return twdAmt>=1e7?0.02:twdAmt>=5e6?0.03:twdAmt>=2e6?0.04:0.05}
+function usdFx(){const e=$('pfFx');const v=e?+e.value:0;return v>0?v:((D&&D.fx_usd_twd_default)||32)}
+const TIER_TXT='階梯手續費：1,000 萬以上（含）2%、500～1,000 萬（含 500 萬）3%、200～500 萬（含 200 萬）4%、200 萬以下 5%（以台幣金額判斷）';
+function applyTier(twdAmt){const r=tierFeeRate(twdAmt);$('fee').value=String(r*100);$('mode').value='rate';return r}
 function calc(nav,div,per,amt,fee,mode){
   const k=mode==='rate'?(1-fee/100):fee;
   const units=nav>0?amt*k/nav:NaN, yearly=units*div*per, monthly=yearly/12;
@@ -206,11 +208,9 @@ function renderList(){
   $('tbl').querySelectorAll('th').forEach(th=>{const go=()=>{const k=th.dataset.k;if(sortKey===k)sortDir=-sortDir;else{sortKey=k;sortDir=(k==='code'||k==='name'||k==='cur'||k==='nav_date'||k==='freq')?1:-1}renderList()};th.onclick=go;th.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
 function renderCalc(){
-  const amt=+$('amt').value,fee=+$('fee').value,mode=$('mode').value,src=$('src').value;
-  $('feeLbl').textContent=mode==='rate'?'手續費率（%）':'手續費用％（原試算表係數）';
-  $('formula').innerHTML=(mode==='rate'
-   ?'買到單位數＝投資金額 ×（1－手續費率）÷ 淨值；'
-   :'買到單位數＝投資金額 × 欄位值 ÷ 淨值（原試算表為 1,000,000 × 0.95 ÷ 淨值）；')+'每月配息＝單位數 × 每單位配息；年預估＝每月配息 × 12；年化配息率＝年預估 ÷ 投資金額。'+(mode==='rate'?'':'<br>此處年化配息率已含手續費係數，因此會低於上方基金列表的「毛」年化配息率。');
+  const amt=+$('amt').value,src=$('src').value,fx=usdFx(),twdAmt=amt*fx,tr=applyTier(twdAmt),fee=+$('fee').value,mode=$('mode').value;
+  $('feeInfo').value=(tr*100)+'%（'+nf(amt,0)+' 美元 ≈ 台幣 '+nf(twdAmt,0)+'，匯率 '+nf(fx,3)+'）';
+  $('formula').innerHTML='手續費率 '+Math.round(tr*100)+'%（投資金額 '+nf(amt,0)+' 美元 × 匯率 '+nf(fx,3)+' ≈ 台幣 '+nf(twdAmt,0)+'；手續費 '+nf(twdAmt*tr,0)+' 台幣，實際投入 '+nf(twdAmt*(1-tr),0)+' 台幣）。買到單位數＝投資金額 ×（1－手續費率）÷ 淨值；每月配息＝單位數 × 每單位配息；年預估＝每月配息 × 12；年化配息率＝年預估 ÷ 投資金額。<br>'+TIER_TXT+'。';
   $('ctbl').querySelector('thead').innerHTML='<tr><th>代號</th><th>基金名稱</th><th class="num">淨值</th><th class="num">每單位配息</th><th class="num">買到單位數</th><th class="num">每月配息</th><th class="num">年預估</th><th class="num">年化配息率</th></tr>';
   const rows=F.map(f=>{const p=pick(f,src);const ok=p.nav&&p.div!=null&&p.per!=null&&f.status==='ok'||(src==='sheet'&&p.nav&&p.div!=null);return{f,p,ok,r:ok?calc(p.nav,p.div,p.per,amt,fee,mode):null}});
   rows.sort((a,b)=>(b.r?b.r.yld:-1)-(a.r?a.r.yld:-1));
@@ -223,6 +223,7 @@ function fillOne(){
   $('oneNav').value=p.nav==null?'':p.nav;$('oneDiv').value=p.div==null?'':p.div;$('onePer').value=p.per==null?12:p.per;renderOne();
 }
 function renderOne(){
+  applyTier(+$('amt').value*usdFx());
   const amt=+$('amt').value,fee=+$('fee').value,mode=$('mode').value,nav=+$('oneNav').value,div=+$('oneDiv').value,per=+$('onePer').value;
   const f=F.find(x=>x.code===$('one').value)||{};const cur=f.currency||'USD';
   if(!(nav>0)){$('oneRes').innerHTML='<p class="fd-note">此檔目前沒有淨值資料，請手動輸入淨值與配息。</p>';return}
@@ -323,8 +324,9 @@ function draw(){
   calcAll();
 }
 function calcAll(){
-  const amt=+g('pfAmt').value||0,cur=g('pfCur').value,fee=+$('fee').value,mode=$('mode').value,src=$('src').value,ic=twd(cur);
-  g('pfFeeInfo').value=(mode==='rate'?'費率 '+fee+'%':'係數 '+fee)+'（'+($('src').value==='sheet'?'試算表基準日':'最新資料')+'）';
+  const amt=+g('pfAmt').value||0,cur=g('pfCur').value,src=$('src').value,ic=twd(cur);
+  const pfTwd=amt*(ic>0?ic:0),ptr=tierFeeRate(pfTwd),fee=ptr*100,mode='rate';
+  g('pfFeeInfo').value='階梯手續費 '+Math.round(ptr*100)+'%（總額 ≈ 台幣 '+nf(pfTwd,0)+'，手續費 '+nf(pfTwd*ptr,0)+'，實際投入 '+nf(pfTwd*(1-ptr),0)+'）';
   const sum=rows.reduce((s,r)=>s+(+r.pct||0),0);
   g('pfSum').textContent='比例合計：'+(+sum.toFixed(2))+'%'+(Math.abs(sum-100)>0.001?'（⚠ 未等於 100%）':' ✓');g('pfSum').className='pf-sum'+(Math.abs(sum-100)>0.001?' bad':'');
   let totM=0,totY=0,used=0,bad=false;
@@ -363,7 +365,7 @@ Promise.all([J('data/funds.json'),J('data/theme_funds.json'),J('data/new_high_yi
   g('pfAdd').onclick=()=>{if(rows.length<MAX){rows.push({code:'',pct:0});draw()}};
   g('pfEven').onclick=()=>{const n=rows.length,b=Math.floor(1000/n)/10;rows.forEach((r,i)=>r.pct=i===n-1?+(100-b*(n-1)).toFixed(1):b);draw()};
   g('pfFill').onclick=()=>{const s=rows.reduce((t,r)=>t+(+r.pct||0),0),d=100-s;if(Math.abs(d)<1e-9)return;let i=rows.length-1;if(d<0){for(;i>=0&&rows[i].pct<-d;i--);if(i<0)i=rows.length-1}rows[i].pct=Math.max(0,+(rows[i].pct+d).toFixed(2));draw()};
-  ['pfAmt','pfFx'].forEach(k=>g(k).addEventListener('input',calcAll));g('pfCur').onchange=calcAll;
+  ['pfAmt','pfFx'].forEach(k=>g(k).addEventListener('input',()=>{calcAll();renderCalc();renderOne()}));g('pfCur').onchange=calcAll;g('pfFxList').addEventListener('input',calcAll);
   ['fee','mode','src'].forEach(k=>{$(k).addEventListener('input',calcAll);$(k).addEventListener('change',calcAll)});
 });
 })();
