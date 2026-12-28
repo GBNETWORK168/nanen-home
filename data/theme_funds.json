@@ -379,7 +379,7 @@
    },
    "std_dev": 36.64,
    "sharpe": 0.34,
-   "beta": 0.89,
+   "beta": 0.93,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "台灣科技ETF",
@@ -1610,26 +1610,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 1367.02,
-   "nav_date": "2026-12-23",
+   "nav": 1369.63,
+   "nav_date": "2026-12-24",
    "risk_level": "RR4",
    "type": "資訊科技股",
    "region": "全球",
    "company": "聯博投信",
    "benchmark": "摩根史坦利世界資訊科技指數",
    "returns": {
-    "ytd": 16.29,
-    "m1": 5.86,
-    "m3": -14.89,
-    "m6": -21.48,
-    "y1": 14.8,
-    "y2": 47.21,
-    "y3": 100.06,
-    "y5": 72.36
+    "ytd": 16.51,
+    "m1": 9.87,
+    "m3": -14.77,
+    "m6": -16.88,
+    "y1": 14.84,
+    "y2": 45.58,
+    "y3": 100.44,
+    "y5": 72.69
    },
-   "std_dev": 33.02,
+   "std_dev": 34.85,
    "sharpe": 0.15,
-   "beta": 1.09,
+   "beta": 1.12,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "資訊科技",
@@ -2020,26 +2020,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 82.36,
-   "nav_date": "2026-12-23",
+   "nav": 83.64,
+   "nav_date": "2026-12-24",
    "risk_level": "RR4",
    "type": "資訊科技股",
    "region": "全球",
    "company": "富達投信",
    "benchmark": "MSCI AC World Information Technology Index",
    "returns": {
-    "ytd": 9.65,
-    "m1": 2.36,
-    "m3": -5.62,
-    "m6": 0.72,
-    "y1": 10.28,
-    "y2": 35.3,
-    "y3": 60.77,
-    "y5": 76.85
+    "ytd": 11.36,
+    "m1": 5.91,
+    "m3": -2.87,
+    "m6": 2.12,
+    "y1": 11.52,
+    "y2": 36.4,
+    "y3": 63.26,
+    "y5": 79.6
    },
-   "std_dev": 20.89,
-   "sharpe": 0.15,
-   "beta": 0.69,
+   "std_dev": 21.99,
+   "sharpe": 0.16,
+   "beta": 0.65,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "tech",
    "sub": "資訊科技",
@@ -2642,201 +2642,6 @@
    "annual_yield_12m": null
   },
   {
-   "code": "BR010",
-   "name": "iShares Biotechnology ETF(iShares 生技 ETF)",
-   "short_name": "iShares生技",
-   "kind": "ETF",
-   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/2/BR010",
-   "products": [
-    {
-     "code": "UND",
-     "name": "年年吉祥變額萬能壽險",
-     "on_sale": true
-    },
-    {
-     "code": "UOS",
-     "name": "真鑫富變額壽險",
-     "on_sale": true
-    },
-    {
-     "code": "UOT",
-     "name": "外幣計價真鑫富變額壽險",
-     "on_sale": true
-    },
-    {
-     "code": "UOU",
-     "name": "真吉富變額壽險",
-     "on_sale": true
-    },
-    {
-     "code": "UOV",
-     "name": "外幣計價真吉富變額壽險",
-     "on_sale": true
-    },
-    {
-     "code": "VCAT",
-     "name": "真好利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBF",
-     "name": "外幣計價真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCBT",
-     "name": "真吉利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCF",
-     "name": "外幣計價真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCCT",
-     "name": "真豐利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDF",
-     "name": "外幣計價真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "VCDT",
-     "name": "真福利變額年金保險",
-     "on_sale": true
-    },
-    {
-     "code": "ULN",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULO",
-     "name": "吉祥理財變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "ULV",
-     "name": "富貴吉祥變額萬能壽險",
-     "on_sale": false
-    },
-    {
-     "code": "UNA",
-     "name": "富貴吉祥變額萬能壽險(V2)",
-     "on_sale": false
-    },
-    {
-     "code": "UNO",
-     "name": "吉祥理財變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "UNV",
-     "name": "富貴吉祥變額萬能壽險(V1)",
-     "on_sale": false
-    },
-    {
-     "code": "VABF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VABT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VACT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADF",
-     "name": "外幣計價優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VADT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBF",
-     "name": "外幣計價真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBBT",
-     "name": "真多利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCF",
-     "name": "外幣計價真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBCT",
-     "name": "真有利變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDF",
-     "name": "外幣計價優越變額年金保險",
-     "on_sale": false
-    },
-    {
-     "code": "VBDT",
-     "name": "優越變額年金保險",
-     "on_sale": false
-    }
-   ],
-   "currency": "USD",
-   "nav": 221.29,
-   "nav_date": "2026-12-23",
-   "risk_level": "RR4",
-   "type": "生物科技",
-   "region": "美國",
-   "company": "iShares（BlackRock）",
-   "benchmark": "NYSE Biotechnology Index",
-   "returns": {
-    "ytd": 31.43,
-    "m1": 6.19,
-    "m3": 7.27,
-    "m6": 24.45,
-    "y1": 28.89,
-    "y2": 66.45,
-    "y3": 66.71,
-    "y5": 45.04
-   },
-   "std_dev": 18.39,
-   "sharpe": 0.37,
-   "beta": 1.07,
-   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
-   "category": "health",
-   "sub": "生技ETF",
-   "boundary": null,
-   "origin": "人工審閱",
-   "status": "ok",
-   "dividend_per_unit": 0.143173,
-   "dividend_date": "2026-12-15",
-   "frequency": "季配",
-   "frequency_source": "依近12個月實際配息次數推算",
-   "periods_per_year": 4,
-   "dividend_12m_per_unit": 0.299959,
-   "dividend_12m_count": 4,
-   "annual_yield": 0.002588,
-   "annual_yield_12m": 0.001356
-  },
-  {
    "code": "UBE2",
    "name": "瑞銀(盧森堡)生化股票基金(美元)",
    "short_name": "瑞銀生化股票",
@@ -3022,6 +2827,201 @@
    "annual_yield_12m": null
   },
   {
+   "code": "BR010",
+   "name": "iShares Biotechnology ETF(iShares 生技 ETF)",
+   "short_name": "iShares生技",
+   "kind": "ETF",
+   "detail_url": "https://invest.fubonlife.com.tw/funds/overview/ETF/2/BR010",
+   "products": [
+    {
+     "code": "UND",
+     "name": "年年吉祥變額萬能壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOS",
+     "name": "真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOT",
+     "name": "外幣計價真鑫富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOU",
+     "name": "真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "UOV",
+     "name": "外幣計價真吉富變額壽險",
+     "on_sale": true
+    },
+    {
+     "code": "VCAT",
+     "name": "真好利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBF",
+     "name": "外幣計價真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCBT",
+     "name": "真吉利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCF",
+     "name": "外幣計價真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCCT",
+     "name": "真豐利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDF",
+     "name": "外幣計價真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "VCDT",
+     "name": "真福利變額年金保險",
+     "on_sale": true
+    },
+    {
+     "code": "ULN",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULO",
+     "name": "吉祥理財變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "ULV",
+     "name": "富貴吉祥變額萬能壽險",
+     "on_sale": false
+    },
+    {
+     "code": "UNA",
+     "name": "富貴吉祥變額萬能壽險(V2)",
+     "on_sale": false
+    },
+    {
+     "code": "UNO",
+     "name": "吉祥理財變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "UNV",
+     "name": "富貴吉祥變額萬能壽險(V1)",
+     "on_sale": false
+    },
+    {
+     "code": "VABF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VABT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VACT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADF",
+     "name": "外幣計價優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VADT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBF",
+     "name": "外幣計價真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBBT",
+     "name": "真多利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCF",
+     "name": "外幣計價真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBCT",
+     "name": "真有利變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDF",
+     "name": "外幣計價優越變額年金保險",
+     "on_sale": false
+    },
+    {
+     "code": "VBDT",
+     "name": "優越變額年金保險",
+     "on_sale": false
+    }
+   ],
+   "currency": "USD",
+   "nav": 222.07,
+   "nav_date": "2026-12-24",
+   "risk_level": "RR4",
+   "type": "生物科技",
+   "region": "美國",
+   "company": "iShares（BlackRock）",
+   "benchmark": "NYSE Biotechnology Index",
+   "returns": {
+    "ytd": 31.77,
+    "m1": 1.22,
+    "m3": 6.18,
+    "m6": 22.4,
+    "y1": 28.36,
+    "y2": 66.44,
+    "y3": 67.13,
+    "y5": 45.41
+   },
+   "std_dev": 18.43,
+   "sharpe": 0.36,
+   "beta": 1.01,
+   "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
+   "category": "health",
+   "sub": "生技ETF",
+   "boundary": null,
+   "origin": "人工審閱",
+   "status": "ok",
+   "dividend_per_unit": 0.143173,
+   "dividend_date": "2026-12-15",
+   "frequency": "季配",
+   "frequency_source": "依近12個月實際配息次數推算",
+   "periods_per_year": 4,
+   "dividend_12m_per_unit": 0.299959,
+   "dividend_12m_count": 4,
+   "annual_yield": 0.002579,
+   "annual_yield_12m": 0.001351
+  },
+  {
    "code": "FRE8",
    "name": "富蘭克林坦伯頓全球投資系列-生技領航基金A(acc)股",
    "short_name": "富蘭克林生技領航",
@@ -3105,26 +3105,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 70.19,
-   "nav_date": "2026-12-23",
+   "nav": 70.28,
+   "nav_date": "2026-12-24",
    "risk_level": "RR4",
    "type": "生物科技",
    "region": "全球",
    "company": "富蘭克林投顧",
    "benchmark": "那斯達克生技指數",
    "returns": {
-    "ytd": 18.32,
-    "m1": 8.77,
-    "m3": 5.07,
-    "m6": 6.85,
-    "y1": 16.89,
-    "y2": 76.71,
-    "y3": 89.04,
-    "y5": 84.23
+    "ytd": 18.48,
+    "m1": 2.45,
+    "m3": 5.54,
+    "m6": 5.81,
+    "y1": 16.22,
+    "y2": 76.45,
+    "y3": 89.28,
+    "y5": 84.46
    },
-   "std_dev": 21.45,
-   "sharpe": 0.22,
-   "beta": 0.93,
+   "std_dev": 22.0,
+   "sharpe": 0.21,
+   "beta": 0.94,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "生技",
@@ -3450,25 +3450,25 @@
     }
    ],
    "currency": "USD",
-   "nav": 663.71,
-   "nav_date": "2026-12-23",
+   "nav": 669.07,
+   "nav_date": "2026-12-24",
    "risk_level": "RR3",
    "type": "健康護理股",
    "region": "全球",
    "company": "聯博投信",
    "benchmark": "摩根史坦利世界醫療指數",
    "returns": {
-    "ytd": 11.95,
-    "m1": 0.59,
-    "m3": 6.26,
-    "m6": 16.59,
-    "y1": 11.24,
-    "y2": 21.57,
-    "y3": 21.03,
-    "y5": 18.4
+    "ytd": 12.85,
+    "m1": -1.31,
+    "m3": 6.49,
+    "m6": 14.81,
+    "y1": 11.81,
+    "y2": 22.43,
+    "y3": 22.0,
+    "y5": 19.36
    },
-   "std_dev": 15.09,
-   "sharpe": 0.2,
+   "std_dev": 13.96,
+   "sharpe": 0.23,
    "beta": 0.99,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
@@ -3570,26 +3570,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 27.36,
-   "nav_date": "2026-12-23",
+   "nav": 27.64,
+   "nav_date": "2026-12-24",
    "risk_level": "RR3",
    "type": "健康護理股",
    "region": "全球",
    "company": "富達投信",
    "benchmark": "MSCI AC World Health Care Index(非ESG績效指標)",
    "returns": {
-    "ytd": 4.75,
-    "m1": 1.15,
-    "m3": 8.57,
-    "m6": 15.44,
-    "y1": 4.71,
-    "y2": 9.97,
-    "y3": 9.62,
-    "y5": -0.36
+    "ytd": 5.82,
+    "m1": 0.29,
+    "m3": 9.47,
+    "m6": 14.74,
+    "y1": 5.66,
+    "y2": 10.21,
+    "y3": 10.74,
+    "y5": 0.73
    },
-   "std_dev": 15.37,
-   "sharpe": 0.08,
-   "beta": 0.98,
+   "std_dev": 14.34,
+   "sharpe": 0.11,
+   "beta": 0.97,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "醫療／健康護理",
@@ -3765,26 +3765,26 @@
     }
    ],
    "currency": "USD",
-   "nav": 57.11,
-   "nav_date": "2026-12-23",
+   "nav": 57.57,
+   "nav_date": "2026-12-24",
    "risk_level": "RR3",
    "type": "健康護理股",
    "region": "美國",
    "company": "iShares（BlackRock）",
    "benchmark": "Dow Jones U.S. Select Medical Equipment Index",
    "returns": {
-    "ytd": -7.55,
-    "m1": 1.29,
-    "m3": 10.54,
-    "m6": 16.71,
-    "y1": -8.27,
-    "y2": -2.06,
-    "y3": 7.97,
-    "y5": -10.69
+    "ytd": -6.77,
+    "m1": 0.41,
+    "m3": 12.42,
+    "m6": 16.5,
+    "y1": -7.64,
+    "y2": -1.95,
+    "y3": 8.88,
+    "y5": -9.94
    },
-   "std_dev": 21.15,
+   "std_dev": 20.41,
    "sharpe": -0.14,
-   "beta": 1.0,
+   "beta": 1.03,
    "source": "https://invest.fubonlife.com.tw（/api/asset/getAssets ＋ getFundInfo/getEtfInfo ＋ getFundDividends/getEtfDividends）",
    "category": "health",
    "sub": "醫療設備ETF",
@@ -3798,9 +3798,9 @@
    "periods_per_year": 4,
    "dividend_12m_per_unit": 0.341841,
    "dividend_12m_count": 4,
-   "annual_yield": 0.010002,
-   "annual_yield_12m": 0.005986
+   "annual_yield": 0.009922,
+   "annual_yield_12m": 0.005938
   }
  ],
- "updated_at": "2026-12-25T09:26:15+08:00"
+ "updated_at": "2026-12-28T09:23:49+08:00"
 }
